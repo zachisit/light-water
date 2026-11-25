@@ -1,0 +1,52 @@
+SHARDUL MEHETAR - SIX MONTHS OF RESEARCH - LinkedIn copy
+Article: https://lightwaterdispatch.com/dispatch/2026-11-25-shardul-mehetar-six-months-of-research/
+Image:   celebrate.png (1080x1080, feed post). og-preview.png is the 1200x630 link card. Navy card, matching Angad. Sources in announcements/shardul-mehetar/ (shardul-navy.html).
+
+========================================================================
+COMPANY ACCOUNT - Light Water
+========================================================================
+Six months ago, Shardul Mehetar made his first commit to our codebase. Today we want to celebrate what he's built since. 🎉
+
+Since June, Shardul has:
+
+- Taken about a dozen strategies and research lines through our review process: regime-switching and volatility-targeted portfolios for U.S. equities, residual momentum, single-stock patterns, and intraday futures breakouts tested on one-minute data back to 2010. Some now run as paper forward tests, with review and kill rules written down before they start.
+- Retired the ideas that didn't hold up, and kept every dead end, rejected variant and bug in the record so nobody repeats them
+- Published point-in-time S&P 500 and Nasdaq-100 membership datasets (2004-2026) as open data, and built them into our backtests so they only trade companies that were in the index at the time
+- Opened 17 pull requests in our private strategy repository: strategy submissions with full reproduction bundles, a live-vs-backtest reconciler backed by 58 tests, and one-minute Nasdaq-100 and gold futures data back to 2010
+- Reconciled live trading against backtest, matching a live strategy on all four fill cohorts and on 61 of 61 replayable signals
+
+He's also been one of the biggest contributors to July Backtester, our open-source backtesting engine. He's merged 20 pull requests there, from point-in-time universe support in his first week to the "edge" entry trigger that's now the default, along with a merged Norgate and Polygon data provider, stronger data-quality checks and futures margin sizing. It's all public on GitHub for anyone to use.
+
+Every research package he writes opens with what goes against the strategy, and that's now the standard for our whole research team.
+
+Congratulations on six excellent months, Shardul. 👏
+
+First comment: Read the full post: https://lightwaterdispatch.com/dispatch/2026-11-25-shardul-mehetar-six-months-of-research/
+
+
+========================================================================
+FOUNDER ACCOUNT - REPOST COMMENTARY (2 sentences, @mention Shardul)
+========================================================================
+@Shardul Mehetar has taken about a dozen strategies through review since June, and the ones he retired taught us as much as the ones he moved forward. He built the data and checks that make that work honest, and I'm grateful for six months of it.
+
+
+========================================================================
+PERSONAL REPOST CAPTION (Shardul - draft, he should edit and approve)
+========================================================================
+Six months in at Light Water. Thank you to Zach and the team for the trust and for the hard reviews; they made the work better.
+
+Most of my work has been taking strategies from idea to forward test, and building the data and checks that keep a backtest honest. The S&P 500 and Nasdaq-100 point-in-time datasets are open on my GitHub if they're useful to anyone.
+
+https://lightwaterdispatch.com/dispatch/2026-11-25-shardul-mehetar-six-months-of-research/
+
+
+========================================================================
+POSTING NOTES
+========================================================================
+- Best window is Tue-Thu, 8:00-10:00am ET. @mention Shardul (linkedin.com/in/shardul-mehetar-a4764a193) in the company post and the founder repost.
+- Link goes in the first comment, not the body (LinkedIn throttles external links).
+- Counts are from git as of 2026-11-25: 174 unique non-merge commits (75 in july-backtester, 99 in july-backtester-private-strategies); 29 merged PRs (20 + 9). First commit 2026-06-03.
+- Disclosure: process only. Strategy families are described generically (regime switch, vol-targeted blend, residual momentum, double bottom, weekly RSI bounce + GBM, weekly resistance detector, MNQ opening-range / vol-squeeze). No internal names, rules, parameters, backtest or live performance figures. "Paper forward tests" rests on S8 (paper since ~2026-06-09, SignalDeck #1370 target-book export) and AQR-A (live on paper per private PR #184). "About a dozen" counts S8, B1, AQR blend, AQR-A, DB_B4, RSI bounce, lines-in-sand, ORB v3, Sleeve A, OPEN_TR_COMBO, MR_VG12, F19-M. The 528-stop-exit audit is described without its findings on purpose (they concern live execution quality).
+- 61/61 and "four fill cohorts" are from private-strategies PR #127 (Bull Flag reconciliation); the strategy is not named publicly.
+- The pull quote is Shardul's own line from private-strategies PR #52. Fine to quote, but give him a heads-up.
+- "Interns who joined after him learn from his examples" is a characterization; cut it if it doesn't match how you see it.
