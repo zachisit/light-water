@@ -416,6 +416,13 @@ h1.article-title {
 .comment-cta-button svg { transition: transform 0.2s; }
 .comment-cta-button:hover svg { transform: translateX(2px); }
 
+/* Inline CTA card placed inside .article-body: undo body-copy link/paragraph styles */
+.article-body .comment-cta-inline { margin: 2.6em 0; }
+.article-body .comment-cta-inline .comment-cta-title { margin-bottom: 14px; }
+.article-body .comment-cta-inline p.comment-cta-text { font-size: 15px; line-height: 1.65; margin: 0 auto 24px; }
+.article-body .comment-cta-inline a.comment-cta-button { color: var(--navy); text-decoration: none; }
+.article-body .comment-cta-inline a.comment-cta-button:hover { color: var(--navy); }
+
 /* Back link */
 .article-back-wrap { padding-top: 16px; padding-bottom: clamp(56px, 8vw, 96px); }
 .article-back {
