@@ -3,7 +3,7 @@
    before the page-specific stylesheet (dispatch/article.css, careers/careers.css). */
 
 :root {
-  color-scheme: light;
+  color-scheme: only light; /* "only" opts out of Chrome's forced auto-dark, which inverted text but not the teal cards */
 
   /* Brand palette (see documentation/LightWater_BrandGuide.html) */
   --navy:       #1E3A5F;
