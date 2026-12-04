@@ -7,7 +7,7 @@ Length of Term: 12 weeks (option to extend)
 
 THE MISSION
 
-We are a private family office managing internal capital across multiple asset classes. Our research runs on July Backtester, the Python backtesting engine we built in-house and open-sourced (github.com/zachisit/july-backtester). Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. We are looking for one engineer to own that problem, working directly with the Founder and alongside our quant intern cohort.
+We are a private family office managing internal capital across multiple asset classes. Our research runs on July Backtester, the Python backtesting engine we built in-house and open-sourced (github.com/zachisit/july-backtester). It is a mature product, a year and a half in development, so you are not starting from scratch. Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. We are looking for one engineer to own that problem: very proficient as a developer, and either experienced in quantitative finance development or genuinely passionate about it. You report to the Engineering Manager and work alongside our quant intern cohort. Most of the work is not planned up front: it comes up during live quant development and the team hands it to you.
 
 THE WORK
 
@@ -17,7 +17,7 @@ Data Integrity: Point-in-time index membership, split and dividend adjustment, c
 
 Tests & Releases: Every fix starts with a failing test. Large pytest suite, CI on every pull request, versioned releases with written notes.
 
-Signal Scanner: Port strategies that clear the cohort's review into the SignalDeck scanner, our production job that runs every morning, and verify its signals match the backtest on the same bars.
+Signal Scanner & Strategy Checks: Port strategies that clear the cohort's review into the SignalDeck scanner, our production job that runs every morning, and verify its signals match the backtest on the same bars. You are in charge of checking every promoted strategy through the scanner logs and manual checks in SignalDeck (sgnldk.com), confirming there are no errors or gaps in fills, stops, or model requirements.
 
 High Ownership: Your pull requests merge into a public repository under your own name, in the engine the firm trusts with real capital.
 
@@ -27,15 +27,15 @@ Strong in Python: Comfortable with pandas, NumPy, and pytest, and able to find y
 
 Fluent with Git: Branches, small focused pull requests, and code review.
 
-Suspicious of Good Results: You know what look-ahead bias and survivorship bias are, and why a backtest that looks too good usually is. No finance degree needed; we teach the market side.
+Suspicious of Good Results: You know what look-ahead bias and survivorship bias are, and why a backtest that looks too good usually is. No finance degree needed, but you need real experience with quantitative finance development or a genuine passion for it.
 
-AI-Native: Experience with Claude or Codex, and hold at least the $20/month plan in either. You can explain every line you ship.
+AI-Native: Experience with Claude or Codex, and hold at least the $20/month plan in either, paid for yourself. You can explain every line you ship.
 
 High Agency: Point you at a module and you can find what is wrong with it, prove it, and fix it without a manual.
 
 WHAT YOU GET
 
-Direct Access: Work directly with the Founder on engine design and live execution architecture.
+Direct Access: Work directly with the Engineering Manager on engine design and live execution architecture.
 
 Open-Source Track Record: Merged pull requests in a public repository that any future employer can read.
 

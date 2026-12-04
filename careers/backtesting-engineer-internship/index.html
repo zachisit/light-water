@@ -33,7 +33,7 @@
     "@context": "https://schema.org",
     "@type": "JobPosting",
     "title": "Backtesting Engineer Intern",
-    "description": "Join a private investment firm and family office as the engineer responsible for the correctness of July Backtester, its open-source Python backtesting engine. Find and fix the execution, sizing, cost and data bugs that make a backtest look better than reality, writing a regression test for each, and help port validated strategies into the production signal scanner that drives forward testing. Remote, 20 hours per week, 12-week term with the option to extend.",
+    "description": "Join a private investment firm and family office as the engineer responsible for the correctness of July Backtester, its open-source Python backtesting engine. Find and fix the execution, sizing, cost and data bugs that make a backtest look better than reality, writing a regression test for each, help port validated strategies into the production signal scanner that drives forward testing, and check that promoted strategies run without errors or gaps in fills and stops. Remote, 20 hours per week, 12-week term with the option to extend.",
     "url": "https://lightwaterdispatch.com/careers/backtesting-engineer-internship/",
     "hiringOrganization": {
       "@type": "Organization",
@@ -47,7 +47,7 @@
     "datePosted": "2026-12-04",
     "validThrough": "2027-03-31",
     "skills": "Python, pandas, NumPy, pytest, Git, code review, backtesting, data quality",
-    "jobBenefits": "Direct mentorship from the founder, merged open-source contributions under your own name, production experience on a scheduled AWS signal pipeline, paid vendor market data, public acknowledgment on the firm's LinkedIn and bylined publishing in The Dispatch",
+    "jobBenefits": "Direct mentorship from the engineering manager, merged open-source contributions under your own name, production experience on a scheduled AWS signal pipeline, paid vendor market data, public acknowledgment on the firm's LinkedIn and bylined publishing in The Dispatch",
     "baseSalary": {
       "@type": "MonetaryAmount",
       "currency": "USD",
@@ -127,9 +127,9 @@
         <section aria-labelledby="role-heading">
           <div class="section-rule" aria-hidden="true"></div>
           <h2 id="role-heading">The role</h2>
-          <p class="lead">Light Water Capital is a private investment firm and family office. Our research runs on <a href="https://github.com/zachisit/july-backtester" target="_blank" rel="noopener noreferrer">July Backtester</a>, the Python engine we built in-house and <a href="../../dispatch/july-backtester/index.html">open-sourced</a>.</p>
-          <p>Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. A fill on the wrong bar, a commission charged on the wrong share count, or a delisted name that quietly stays in the universe can turn a losing strategy into a winning backtest. We are looking for one engineer to own that problem.</p>
-          <p>Most of your time goes into July Backtester. A smaller share goes into the SignalDeck scanner, the production job that runs our validated strategies every morning and records their signals for forward testing. You would work directly with the founder and alongside the quant intern cohort, who are the engine's heaviest users.</p>
+          <p class="lead">Light Water Capital is a private investment firm and family office. Our research runs on <a href="https://github.com/zachisit/july-backtester" target="_blank" rel="noopener noreferrer">July Backtester</a>, the Python engine we built in-house and <a href="../../dispatch/july-backtester/index.html">open-sourced</a>. It is a mature product, a year and a half in development, with a large test suite, versioned releases and a team that depends on it every day. You are not starting from scratch.</p>
+          <p>Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. A fill on the wrong bar, a commission charged on the wrong share count, or a delisted name that quietly stays in the universe can turn a losing strategy into a winning backtest. We are looking for one engineer to own that problem: someone very proficient as a developer who is either experienced in quantitative finance development or genuinely passionate about it.</p>
+          <p>Most of the work is not planned at the start of the term. It comes up during live quant development: the team hits a wrong number, a strange fill or a scanner signal that doesn't match its backtest, and hands it to you. Most of your time goes into July Backtester. A smaller share goes into the <a href="https://sgnldk.com" target="_blank" rel="noopener noreferrer">SignalDeck</a> scanner, the production job that runs our promoted strategies every morning and records their signals for forward testing, and into checking that those strategies run cleanly. You would report to the engineering manager and work alongside the quant intern cohort, who are the engine's heaviest users.</p>
         </section>
 
         <section aria-labelledby="work-heading">
@@ -149,8 +149,8 @@
               <p>Every fix starts with a test that fails. You will work in a large pytest suite, with continuous integration on every pull request and versioned releases with written notes, and you will add to all three.</p>
             </li>
             <li>
-              <strong>Signal scanner</strong>
-              <p>When a strategy clears the cohort's review, port it into the SignalDeck scanner, then check that the scanner's signals match the backtest on the same bars. That way the forward test measures the strategy, not a translation error.</p>
+              <strong>Signal scanner and strategy checks</strong>
+              <p>When a strategy clears the cohort's review, port it into the SignalDeck scanner, then check that the scanner's signals match the backtest on the same bars. You are also in charge of checking every promoted strategy that is running: review the scanner logs and check them by hand in SignalDeck to confirm there are no errors or gaps in fills, stops or the strategy's model requirements. That way the forward test measures the strategy, not a translation error or a missed fill.</p>
             </li>
             <li>
               <strong>Real ownership</strong>
@@ -173,11 +173,11 @@
             </li>
             <li>
               <strong>Suspicious of good results</strong>
-              <p>You know what look-ahead bias and survivorship bias are, and why a backtest that looks too good usually is. You do not need a finance degree: we teach the market side.</p>
+              <p>You know what look-ahead bias and survivorship bias are, and why a backtest that looks too good usually is. You do not need a finance degree, but you do need real experience with quantitative finance development or a genuine passion for it.</p>
             </li>
             <li>
               <strong>Fluent with AI tools</strong>
-              <p>Experienced with Claude or Codex, with an active paid plan at the $20 a month tier or above. We have a second AI agent review every pull request, and you must be able to explain every line yourself.</p>
+              <p>Experienced with Claude or Codex, with an active paid plan at the $20 a month tier or above, which you pay for yourself. We have a second AI agent review every pull request, and you must be able to explain every line yourself.</p>
             </li>
             <li>
               <strong>High agency</strong>
@@ -192,7 +192,7 @@
           <ul class="points">
             <li>
               <strong>Direct access</strong>
-              <p>You work with the founder on the engine's design and on the execution architecture behind our live strategies, not at two removes from either.</p>
+              <p>You work with the engineering manager on the engine's design and on the execution architecture behind our live strategies, not at two removes from either.</p>
             </li>
             <li>
               <strong>Open-source work under your name</strong>
@@ -223,7 +223,7 @@
             </li>
             <li>
               <strong>3. Interview</strong>
-              <p>A call with the founder, where your take-home is the main topic. Strong candidates are invited back for a second round.</p>
+              <p>A call with the engineering manager, where your take-home is the main topic. Strong candidates are invited back for a second round.</p>
             </li>
           </ul>
         </section>
