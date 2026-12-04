@@ -7,13 +7,15 @@ Length of Term: 12 weeks (option to extend)
 
 THE MISSION
 
-We are a private family office managing internal capital across multiple asset classes. Our research runs on July Backtester, the Python backtesting engine we built in-house and open-sourced (github.com/zachisit/july-backtester). It is a mature product, a year and a half in development, so you are not starting from scratch. Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. We are looking for one engineer to own that problem: very proficient as a developer, and either experienced in quantitative finance development or genuinely passionate about it. You report to the Engineering Manager and work alongside our quant intern cohort. Most of the work is not planned up front: it comes up during live quant development and the team hands it to you.
+We are a private family office managing internal capital across multiple asset classes. Our research runs on July Backtester, the Python backtesting engine we built in-house and open-sourced (github.com/zachisit/july-backtester). It is a mature product, a year and a half in development, so you are not starting from scratch. Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. We are looking for one engineer to own that problem: very proficient as a developer, and either experienced in quantitative finance development or genuinely passionate about it. You report to the Engineering Manager and work alongside our quant intern cohort. Most of the work is not planned up front: bug fixes, improvements, and new features the quants need as they build more advanced strategies come up during live quant development and the team hands them to you. Longer-term features are planned with the PM.
 
 THE WORK
 
 Engine Correctness: Hunt down and fix the bugs in execution timing, position sizing, trading costs, and margin that make a backtest look better than it is. The issue tracker is public, so you can see the work before you apply.
 
 Data Integrity: Point-in-time index membership, split and dividend adjustment, cache keys, and gaps in vendor data from Norgate, Massive (Polygon.io), Databento, and EODHD.
+
+New Features: As the quants build more advanced strategies, they need things the engine does not do yet. You build those features, and plan the longer-term ones with the PM.
 
 Tests & Releases: Every fix starts with a failing test. Large pytest suite, CI on every pull request, versioned releases with written notes.
 

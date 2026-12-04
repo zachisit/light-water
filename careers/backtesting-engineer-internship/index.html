@@ -129,7 +129,7 @@
           <h2 id="role-heading">The role</h2>
           <p class="lead">Light Water Capital is a private investment firm and family office. Our research runs on <a href="https://github.com/zachisit/july-backtester" target="_blank" rel="noopener noreferrer">July Backtester</a>, the Python engine we built in-house and <a href="../../dispatch/july-backtester/index.html">open-sourced</a>. It is a mature product, a year and a half in development, with a large test suite, versioned releases and a team that depends on it every day. You are not starting from scratch.</p>
           <p>Every strategy our quant interns build, and every dollar we put behind one, depends on that engine telling the truth. A fill on the wrong bar, a commission charged on the wrong share count, or a delisted name that quietly stays in the universe can turn a losing strategy into a winning backtest. We are looking for one engineer to own that problem: someone very proficient as a developer who is either experienced in quantitative finance development or genuinely passionate about it.</p>
-          <p>Most of the work is not planned at the start of the term. It comes up during live quant development: the team hits a wrong number, a strange fill or a scanner signal that doesn't match its backtest, and hands it to you. Most of your time goes into July Backtester. A smaller share goes into the <a href="https://sgnldk.com" target="_blank" rel="noopener noreferrer">SignalDeck</a> scanner, the production job that runs our promoted strategies every morning and records their signals for forward testing, and into checking that those strategies run cleanly. You would report to the engineering manager and work alongside the quant intern cohort, who are the engine's heaviest users.</p>
+          <p>Most of the work is not planned at the start of the term. It comes up during live quant development, and it comes in three kinds: bug fixes, when the team hits a wrong number, a strange fill or a scanner signal that doesn't match its backtest; improvements to how the engine already works; and new features the quants need as they build more advanced strategies. Alongside that, you plan longer-term features for the engine with the PM. Most of your time goes into July Backtester. A smaller share goes into the <a href="https://sgnldk.com" target="_blank" rel="noopener noreferrer">SignalDeck</a> scanner, the production job that runs our promoted strategies every morning and records their signals for forward testing, and into checking that those strategies run cleanly. You would report to the engineering manager and work alongside the quant intern cohort, who are the engine's heaviest users.</p>
         </section>
 
         <section aria-labelledby="work-heading">
@@ -143,6 +143,10 @@
             <li>
               <strong>Data integrity</strong>
               <p>Point-in-time index membership, split and dividend adjustment, cache keys and gaps in vendor data. The engine reads survivorship-free S&amp;P 500 and Nasdaq-100 universes and data from Norgate, Massive (formerly Polygon.io), Databento and EODHD. Wherever that data can lie, your job is to catch it.</p>
+            </li>
+            <li>
+              <strong>New features</strong>
+              <p>As the quants build more advanced strategies, they need things the engine does not do yet. You build those features, and plan the longer-term ones with the PM.</p>
             </li>
             <li>
               <strong>Tests and releases</strong>
