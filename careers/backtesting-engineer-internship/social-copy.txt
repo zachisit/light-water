@@ -10,19 +10,21 @@ https://lightwaterdispatch.com/careers/backtesting-engineer-internship/
 ------------------------------------------------------------------------
 1) BRAND ACCOUNT - Light Water (LinkedIn)
 ------------------------------------------------------------------------
-We're hiring an engineer to make our backtests honest.
+We're hiring an engineer to keep our backtests honest.
 
-The role is Backtesting Engineer Intern on our Research Engineering team. Our research runs on July Backtester, the open-source Python engine we built in-house. Every strategy our quant interns build, and every dollar we put behind one, depends on it telling the truth. A fill on the wrong bar or a commission charged on the wrong share count can turn a losing strategy into a winning backtest.
+Our research runs on July Backtester, the open-source Python engine we built in-house. Every strategy our quant interns build, and every dollar we put behind one, depends on it telling the truth. A fill on the wrong bar, or a commission charged on the wrong share count, can turn a losing strategy into a winning backtest.
 
-The job: find those bugs, write the test that proves each one, and fix it. Point-in-time universes, split adjustment, execution timing, position sizing, trading costs. A smaller share of the role ports validated strategies into SignalDeck, the production scanner that runs every morning, and checks its signals match the backtest bar for bar.
+So we're opening a new role: Backtesting Engineer Intern on our Research Engineering team.
+
+The job is to find those bugs, write the test that proves each one, and fix it. That means execution timing, position sizing, trading costs, point-in-time universes and split adjustment. A smaller share of the role ports validated strategies into SignalDeck, our production scanner that runs every morning, and checks that its signals match the backtest bar for bar.
 
 What we're looking for:
-- Strong Python: pandas, NumPy, pytest, and a large codebase you didn't write
-- Fluent with Git, small pull requests, and code review
-- You know why a backtest that looks too good usually is
-- Hands-on with Claude or Codex, on a paid plan
+• Strong Python: pandas, NumPy, pytest, and the ability to find your way around a large codebase you didn't write
+• Fluency with Git, small pull requests and code review
+• You know why a backtest that looks too good usually is
+• Hands-on experience with Claude or Codex, on a paid plan
 
-Remote, 20 hours a week, 12-week term with the option to extend. Unpaid mentorship internship. Your pull requests merge into a public repo under your own name.
+The role is remote, 20 hours a week, for a 12-week term with the option to extend. It's an unpaid mentorship internship, and your pull requests merge into a public repo under your own name.
 
 Full listing and application:
 https://lightwaterdispatch.com/careers/backtesting-engineer-internship/
