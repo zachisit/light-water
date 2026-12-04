@@ -43,7 +43,12 @@ Open-Source Track Record: Merged pull requests in a public repository that any f
 
 Production Experience: Your code runs in production, in a scanner on AWS that runs every morning and informs decisions about real capital. Learn how monitoring, alerts, and versioned releases keep a system like that reliable.
 
-Public Recognition: We publish on our marketing channels about our interns and their work, and you can publish blog articles under your own byline.
+Public Recognition, routinely and all through the engagement:
+- When you start: a welcome announcement on our blog, The Dispatch, and a Light Water LinkedIn post that tags you, reshared by Zach.
+- Every release: our release articles name the people whose fixes and features shipped, with a link to their profile.
+- Every merged pull request stays in the public July Backtester history under your own GitHub name.
+- Milestones: when your work makes a real difference to our research, and at milestones such as the end of a sprint or six months on the team, we publish a post about it and tag you.
+- Your own byline: publish write-ups of your work on The Dispatch.
 
 HOW HIRING WORKS
 
