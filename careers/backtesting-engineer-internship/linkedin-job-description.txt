@@ -39,7 +39,7 @@ Direct Access: Work directly with the Founder on engine design and live executio
 
 Open-Source Track Record: Merged pull requests in a public repository that any future employer can read.
 
-Production Experience: A scheduled AWS pipeline with real money downstream, alerting, and a release process.
+Production Experience: Your code runs in production, in a scanner on AWS that runs every morning and informs decisions about real capital. Learn how monitoring, alerts, and versioned releases keep a system like that reliable.
 
 Public Recognition: We publish on our marketing channels about our interns and their work, and you can publish blog articles under your own byline.
 
