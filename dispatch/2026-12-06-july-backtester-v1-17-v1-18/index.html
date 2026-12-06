@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTK7L0CNSR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZTK7L0CNSR');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="darkreader-lock">
+  <title>July Backtester v1.17 and v1.18: Honest Sizing | Light Water Capital</title>
+  <meta name="description" content="Two releases of our open-source Python backtester remove look-ahead from universe screens, opening-order sizing and whole-share rounding, and make risk-based sizing honest about slippage and cash at the open.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/">
+  <meta property="og:title" content="July Backtester v1.17 and v1.18: Size the Trade You Could Have Placed | Light Water Capital">
+  <meta property="og:description" content="Two releases remove look-ahead from universe screens, opening-order sizing and whole-share rounding, and make risk-based sizing honest about slippage and the cash available at the open.">
+  <meta property="og:site_name" content="Light Water Capital">
+  <meta property="og:image" content="https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="July Backtester v1.17 and v1.18 - honest sizing and execution. Light Water Capital.">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:author" content="Zach Smith">
+  <meta property="article:section" content="Engineering">
+  <meta property="article:tag" content="Open Source">
+  <meta property="article:tag" content="Python">
+  <meta property="article:tag" content="Backtesting">
+  <meta property="article:tag" content="Quantitative Research">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="July Backtester v1.17 and v1.18: Size the Trade You Could Have Placed">
+  <meta name="twitter:description" content="Two releases make our open-source backtester size every trade from what a trader could have known when the order went in.">
+  <meta name="twitter:image" content="https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/og-preview.png">
+  <meta name="keywords" content="July Backtester, backtesting, open source, Python, backtest integrity, walk-forward analysis, Monte Carlo, survivorship bias, point-in-time universes, position sizing">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "July Backtester v1.17 and v1.18: Size the Trade You Could Have Placed",
+    "description": "Two releases of our open-source Python backtester remove look-ahead from universe screens, opening-order sizing and whole-share rounding, and make risk-based sizing honest about slippage and cash at the open.",
+    "image": "https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/og-preview.png",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {
+      "@type": "Person",
+      "name": "Zach Smith",
+      "url": "https://github.com/zachisit"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Light Water Capital",
+      "logo": { "@type": "ImageObject", "url": "https://lightwaterdispatch.com/assets/light-water-transparent-cropped-logo.PNG" }
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/" },
+    "articleSection": "Engineering",
+    "keywords": ["July Backtester", "backtesting", "open source", "Python", "backtest integrity", "walk-forward analysis", "Monte Carlo", "survivorship bias"],
+    "wordCount": 1700
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lightwaterdispatch.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "The Dispatch",
+        "item": "https://lightwaterdispatch.com/dispatch/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "July Backtester v1.17 and v1.18",
+        "item": "https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1E3A5F">
+
+  <link rel="stylesheet" href="../../assets/site.css">
+
+  <link rel="stylesheet" href="../article.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="nav-home" href="../../index.html"><img class="nav-logo" src="../../assets/light-water-transparent-cropped-logo.PNG" alt="Light Water Capital"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span class="bar" aria-hidden="true"></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../../index.html#about">About</a></li>
+        <li><a href="../../dispatch/index.html" class="active" aria-current="page">Dispatch</a></li>
+        <li><a href="../../careers/index.html">Careers</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- NAVY HEADER BAND -->
+    <header class="article-header">
+      <div class="article-header-inner">
+        <nav class="article-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">The Dispatch</a>
+          <span aria-hidden="true">→</span>
+          <span class="crumb-current">Engineering</span>
+        </nav>
+        <div class="article-meta">
+          <span class="article-tag">Engineering</span>
+          <span class="article-meta-dot" aria-hidden="true"></span>
+          <time class="article-meta-date" datetime="2026-12-06">December 2026</time>
+          <span class="article-meta-dot" aria-hidden="true"></span>
+          <span class="article-meta-read">7 min read</span>
+        </div>
+        <div class="article-tags">
+          <span class="article-tag-chip">Open Source</span>
+          <span class="article-tag-chip">Python</span>
+          <span class="article-tag-chip">Backtesting</span>
+          <span class="article-tag-chip">Release</span>
+          <span class="article-tag-chip">Position Sizing</span>
+        </div>
+        <h1 class="article-title">July Backtester v1.17 and v1.18:<br>Size the Trade You Could Have Placed</h1>
+        <p class="article-dek">Two releases in a week make July Backtester size every trade from what a trader could have known when the order went in: the price it filled at, the cash in the account at the open, and the shares the stock actually traded in.</p>
+
+        <!-- BYLINE -->
+        <div class="byline">
+          <div class="byline-avatar" aria-hidden="true">
+            <img src="../../assets/zach-smith-avatar.jpg" alt="Zach Smith" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+          <div class="byline-text">
+            <div class="byline-name">Zach Smith</div>
+            <div class="byline-role">Engineering, Light Water Capital</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- BODY ON WARM WHITE CARD -->
+    <div class="article-body-wrap">
+      <article class="article-body" aria-label="Article content">
+
+        <div class="article-stat-box">
+          <div class="article-stat-label"><strong>Summary:</strong> July Backtester shipped two releases in a week. v1.17.0 (November 30, 2026) removed a look-ahead from the default universe price screen, sized opening orders from equity marked at the open, and added a target-weight portfolio engine and new sizing tools. v1.18.0 (December 6, 2026) makes risk-based sizing honest about the price a trade actually fills at, the cash a portfolio actually has at the open, and the shares a stock actually traded in. Both releases change results for the runs they affect, so backtests should be re-run before they are compared with earlier ones.</div>
+        </div>
+
+        <figure>
+          <img src="og-preview.png" alt="July Backtester v1.17 and v1.18 - size the trade you could have placed" />
+        </figure>
+
+        <p>In our <a href="../2026-10-24-july-backtester-v1-16/">v1.16 review</a> we went looking for the bugs that make a strategy look better than it is. The two releases since then follow one thread further: a backtest should only use what a trader could have known when the order went in. That covers which stocks were in the universe, how much equity was in the account at the open, and what the stock was trading at that day. When a backtester quietly uses information from later in the day, or later in history, the results drift away from anything a real account could have earned.</p>
+
+        <div class="article-stat-box">
+          <div class="article-stat-number">2 releases, 42 pull requests</div>
+          <div class="article-stat-label">Merged across v1.17.0 and v1.18.0. Every pull request in v1.18.0 was reviewed by someone other than its author, and the release passes 5,096 tests with none failing.</div>
+        </div>
+
+        <h2>v1.17: Only What You Knew at the Open</h2>
+
+        <p><strong>The default price screen looked ahead.</strong> Rule-based universes dropped stocks under $5 by default, but they judged price on retrospectively adjusted closes. A stock that later split looked cheaper in the past than it really was and got dropped, while a stock that later reverse-split looked more expensive and got kept. The screen now defaults to off. Setting it explicitly still works and logs a warning, and v1.18 adds a screen on the price the stock actually traded at that day.</p>
+
+        <p><strong>Opening orders were sized from the close.</strong> Under open execution, new entries were sized from the portfolio marked at that bar&rsquo;s close, a price no one knows when an opening order is placed. They are now sized, and checked against portfolio heat, from equity marked at the open. On 10 large-cap US stocks from 2010 to 2026, the change was small, lowering CAGR by between 0.0003 and 0.17 points a year, but it no longer depends on information from later in the day.</p>
+
+        <p><strong>Two more timing fixes.</strong> A position stopped out during a bar can no longer re-enter at that same bar&rsquo;s open. An entry whose fill is already through its stop is now skipped by default, where before it was taken with no stop or stopped out on the first bar.</p>
+
+        <p><strong>The report could double your CAGR.</strong> Given a trade log with no saved configuration, the report generator assumed $50,000 of starting capital without saying so. A trade log from a $1 million backtest reported roughly twice its true CAGR. Capital is now resolved from what the run saved, and the default comes with a warning.</p>
+
+        <p>v1.17 also added new tools:</p>
+
+        <ul>
+          <li><strong>A target-weight portfolio engine</strong> for fully funded multi-asset baskets. It models trade settlement, including the cash-account free-riding rule, and reports the result under every settlement mode.</li>
+          <li><strong>A rotation entry gate</strong> that blocks new buys in a bad regime while keeping existing holdings.</li>
+          <li><strong>Fixed-risk sizing</strong>, a stop below the signal bar&rsquo;s low and a time stop counted in sessions.</li>
+          <li><strong>Score-based entry priority</strong> with per-bar limits on new positions and new risk, so the trades a strategy likes best are the ones it takes when cash runs short.</li>
+        </ul>
+
+        <h2>v1.18: Honest Sizing and Execution</h2>
+
+        <p>Risk-based sizing makes a promise: if the stop is hit, the trade loses the budget you set and no more. v1.18 found three ways the engine broke that promise.</p>
+
+        <p><strong>Sizing ignored slippage.</strong> The stop distance was measured from the raw bar price, but the trade filled at the slippage-adjusted price. Every short, and several long configurations, risked more than configured: 5% more on a future with one tick of slippage and 20% more on an equity short with 1% slippage. A related case, a long with an ATR stop, put $1,333 at risk against a $1,000 budget after a 2-point gap. Distances are now measured from the fill. Most affected runs now take smaller positions, but some take larger ones, and every position now risks what it was configured to.</p>
+
+        <p><strong>Exits later in the day funded the morning&rsquo;s buys.</strong> Under open execution, entries fill at the open, but the engine processed the day&rsquo;s exits first. Cash from a stop-out at noon could pay for a purchase at 9:30. In one reproduction, a fully invested portfolio that was stopped out intraday still bought 1,900 shares at that day&rsquo;s open with no cash. Opening entries now see only the buying power that existed at the open. On five synthetic 20-stock portfolios, annual return moved by between &minus;3.7 and +2.9 points, which is why we don&rsquo;t quote one number for this fix.</p>
+
+        <p><strong>Reverse splits decided which trades happened.</strong> The engine prices history on split-adjusted data, so a stock that later reverse-split 900-to-1 shows a $27,000 bar on a day it traded at $30. With a $5,000 position limit, the engine computed zero shares and refused a trade that would really have bought 166. Whether a trade happened depended on corporate actions after the trade date, and it fell mostly on stocks that later lost value, which is exactly where a backtest most needs to see the losses. Whole-share sizing now uses the price the stock actually traded at, and every refusal the engine still can&rsquo;t place on that basis is counted in the run&rsquo;s report.</p>
+
+        <h2>Data That Was Quietly Wrong</h2>
+
+        <ul>
+          <li><strong>The VIX was a stock.</strong> On the Parquet data provider, a request for the VIX index fell back to a file named VIX, which in our corpus is an unrelated stock trading around $150. The default VIX dependency hit this on every Parquet run with no warning. Index requests now load the index, or get no data and a warning.</li>
+          <li><strong>Recycled tickers swapped companies.</strong> Point-in-time universes followed ticker renames without checking dates. Bed Bath &amp; Beyond&rsquo;s BBBY years traded Beyond Inc., and Paramount&rsquo;s 2022&ndash;2025 PARA years traded the company that took the PARA ticker in 2026. A rename now applies only from the date it happened.</li>
+          <li><strong>Whole shares stayed whole.</strong> Entries cut down to fit available cash could come out as fractional shares and drain cash to exactly zero, blocking every other trade that bar. They now round to whole units.</li>
+          <li><strong>Delisted trades recorded no adverse move.</strong> Positions closed by a delisting logged their worst and best excursions as 0%. They now record the real path, so a long held into a delisting at zero shows its full &minus;100%.</li>
+        </ul>
+
+        <p>v1.18 also adds a stop level a strategy can supply itself, a return on idle cash in rotation strategies, month-end, quarter-end and custom rebalance schedules, and support for cash-funded instruments with contract multipliers. Tearsheet headline returns now come from the equity curve, so cash interest and borrow costs that never appear in the trade log are counted.</p>
+
+        <h2>Your Results Will Change</h2>
+
+        <p>v1.18 changes no defaults, but both releases change results for the runs they affect, in either direction. <strong>Re-run a backtest before you compare it with an older one.</strong> Each release&rsquo;s notes include a compatibility table that lists every behavior that changed and, where one exists, the setting that restores the old behavior.</p>
+
+        <h2>How It Was Checked</h2>
+
+        <p>Every pull request in v1.18 was reviewed by someone other than its author before it merged, and the sizing changes in v1.18 had to pass an integration checklist with all of them merged together. The v1.18.0 release passes 5,096 tests with none failing. Of the 26 golden-master scenarios that pin the engine&rsquo;s exact output, three changed, all from the slippage fix, and each was reviewed and re-approved. The release notes themselves went through review: one reviewer reproduced a case where the slippage fix makes a position larger, not smaller, and the notes were corrected before the release went out.</p>
+
+        <h2>Who Did the Work</h2>
+
+        <p>Four members of Light Water&rsquo;s team shipped these releases, along with an open-source contributor.</p>
+
+        <p><strong><a href="https://www.linkedin.com/in/candy-qu-9a15251ba/" target="_blank" rel="noopener noreferrer">Candy Qu</a></strong>, Quantitative Research Intern, made her first code contributions in v1.18. She built the calendar and custom rebalance schedules for rotation strategies, including a gate that can act every day, and made the engine suggest a workable start date when point-in-time membership can&rsquo;t be resolved. She also reviewed most of v1.18&rsquo;s sizing fixes, including the slippage, whole-share, cash-collateral and strategy-supplied stop changes.</p>
+
+        <p><strong><a href="https://www.linkedin.com/in/shardul-mehetar-a4764a193/" target="_blank" rel="noopener noreferrer">Shardul Mehetar</a></strong>, Lead Quantitative Research Intern, corrected a point-in-time mapping in v1.17 so that ATGE&rsquo;s 2009&ndash;2012 S&amp;P 500 years resolve to DeVry. He reviewed more of the two releases than anyone, from the gap-stop labels and fixed-risk sizing to the cash-timing fix and the release notes, where he caught the sizing case described above.</p>
+
+        <p><strong><a href="https://www.linkedin.com/in/whizikem/" target="_blank" rel="noopener noreferrer">Chinedu &ldquo;Whiz&rdquo; Ikem</a></strong>, Quantitative Research Intern, reviewed many of the changes across both releases, including the target-weight portfolio engine, open-marked sizing, the report capital fix, the VIX data fix and the slippage fix.</p>
+
+        <p><strong><a href="https://www.linkedin.com/in/zachisit/" target="_blank" rel="noopener noreferrer">Zach Smith</a></strong>, Engineering, wrote most of the engine changes in both releases.</p>
+
+        <h3>Open-Source Contributors</h3>
+
+        <p><strong><a href="https://github.com/elajeff" target="_blank" rel="noopener noreferrer">elajeff</a></strong> contributed the fix that records adverse and favorable excursions on delisting exits. Thank you.</p>
+
+        <h2>Get It</h2>
+
+        <p>July Backtester is open source and MIT-licensed. The <a href="https://github.com/zachisit/july-backtester/releases/tag/v1.17.0" target="_blank" rel="noopener noreferrer">v1.17.0</a> and <a href="https://github.com/zachisit/july-backtester/releases/tag/v1.18.0" target="_blank" rel="noopener noreferrer">v1.18.0</a> release notes list every merged change and the compatibility table for each. Use the pinned requirements in a fresh Python 3.12 environment. Contributions are welcome: open an issue or a pull request on <a href="https://github.com/zachisit/july-backtester" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+
+        <p>A position size is a promise about how much you can lose. These two releases make the engine keep it.</p>
+
+
+        <div class="article-end">
+          <div class="article-end-mark"></div>
+          <span class="article-end-text">Light Water Capital &nbsp;·&nbsp; December 2026</span>
+        </div>
+
+      </article>
+    </div>
+
+    <!-- SHARE SECTION -->
+    <div class="article-body-wrap">
+      <div class="article-share">
+        <span class="article-share-label">Share this article</span>
+        <a href="https://twitter.com/intent/tweet?text=July%20Backtester%20v1.17%20and%20v1.18%3A%20Size%20the%20Trade%20You%20Could%20Have%20Placed&url=https://lightwaterdispatch.com/dispatch/2026-12-06-july-backtester-v1-17-v1-18/" target="_blank" rel="noopener noreferrer" class="article-share-button" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          Share on X
+        </a>
+      </div>
+    </div>
+
+    <!-- AUTHOR CARD -->
+    <div class="author-card-wrap">
+      <div class="author-card" role="complementary" aria-label="About the author">
+        <div class="author-card-avatar" aria-hidden="true">
+          <img src="../../assets/zach-smith-avatar.jpg" alt="Zach Smith" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div class="author-card-body">
+          <span class="author-card-label">About the author</span>
+          <div class="author-card-name">Zach Smith</div>
+          <div class="author-card-title">Engineering, Light Water Capital</div>
+          <p class="author-card-bio">Zach builds quantitative research infrastructure at Light Water. He created July Backtester to solve internal research needs and open-sourced it to lower barriers for the quantitative trading community. He's passionate about making professional-grade trading tools accessible.</p>
+          <a href="https://github.com/zachisit" target="_blank" rel="noopener noreferrer" class="author-card-linkedin" aria-label="View Zach Smith on GitHub">
+            GitHub
+            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+              <path d="M1 4h10M7.5 1l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMENT CTA -->
+    <div class="comment-cta-wrap">
+      <div class="comment-cta">
+        <div class="comment-cta-eyebrow">Also in the Dispatch</div>
+        <h2 class="comment-cta-title">July Backtester v1.16: A Backtest That Is Harder to Flatter</h2>
+        <p class="comment-cta-text">The adversarial review that found 17 ways the engine could mislead a researcher, five of them biased in the strategy&rsquo;s favor.</p>
+        <a href="../2026-10-24-july-backtester-v1-16/" class="comment-cta-button">
+          Read the v1.16 post
+          <svg width="14" height="9" viewBox="0 0 14 9" fill="none" aria-hidden="true">
+            <path d="M1 4.5h12M8.5 1l3.5 3.5L8.5 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- BACK LINK -->
+    <div class="article-back-wrap">
+      <a href="../index.html" class="article-back" aria-label="Back to The Dispatch">
+        <svg width="14" height="9" viewBox="0 0 14 9" fill="none" aria-hidden="true">
+          <path d="M13 4.5H1M5.5 1L2 4.5 5.5 8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back to the Dispatch
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <img class="footer-logo" src="../../assets/light-water-transparent-cropped-logo-dark-bg.png" alt="Light Water Capital">
+        <ul class="footer-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../dispatch/index.html">Dispatch</a></li>
+          <li><a href="../../careers/index.html">Careers</a></li>
+          <li><a href="https://www.linkedin.com/company/light-water" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-legal">
+          &copy; 2026 Light Water Capital. All rights reserved. This website is for informational purposes only and does not constitute investment advice or an offer to buy or sell any security. Past performance is not indicative of future results.
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/site.js"></script>
+</body>
+</html>
