@@ -1,0 +1,49 @@
+CANDY QU - ONE MONTH IN - LinkedIn copy
+Article: https://lightwaterdispatch.com/dispatch/2026-12-10-candy-qu-first-month/
+Image:   celebrate.png (1080x1080, feed post). og-preview.png is the 1200x630 link card. Navy card, matching Shardul and Angad. Sources in announcements/candy-qu/ (candy-navy.html, og-celebrate.html).
+
+========================================================================
+COMPANY ACCOUNT - Light Water
+========================================================================
+Candy Qu joined Light Water in November as a Quantitative Research Intern. A month in, she's already part of the work that gets our strategies ready to trade live. 🎉
+
+As we prepare for possible live strategy deployments in Q1, a lot of the work is checking that the engine, the sizing and the tracking behave exactly as a live book would. Candy has added real value there.
+
+Since she started, Candy has:
+
+- Shipped calendar rebalancing in July Backtester, our open-source backtesting engine. Strategies can now rebalance at month end, at quarter end or on set dates, matching how a live portfolio is actually rebalanced.
+- Found a sizing bug before it could reach a live book. While reviewing a pull request, she showed that risk-based sizing could risk up to 20% more than its budget. She wrote a reproduction anyone could run, and the fix shipped in v1.18.
+- Reviewed 16 pull requests across our engine, data and research repositories, including most of the v1.18 sizing fixes and several reviews of strategies being prepared for promotion.
+- Built forward-test and paper-tracking tools that fit what a deployment needs: append-only records, data-freshness checks, crash recovery and an independent replay to check every number.
+- Made the engine give a clearer error when index membership history has gaps. It now suggests a start date that works and still refuses to run on incomplete data.
+
+She also brings the habits we want in anyone near a live deployment. She writes her plan down before she tests, records every trial, and asks for review rather than approval.
+
+Welcome to the work that matters most, Candy. We're glad you're here. 👏
+
+First comment: Read the full post: https://lightwaterdispatch.com/dispatch/2026-12-10-candy-qu-first-month/
+
+
+========================================================================
+FOUNDER ACCOUNT - REPOST COMMENTARY (2 sentences, @mention Candy)
+========================================================================
+@Candy Qu has been here a month, and she's already catching the kind of issue you want found before a strategy goes live, not after. As we work toward possible Q1 deployments, her reviews and tooling have made that rollout safer.
+
+
+========================================================================
+PERSONAL REPOST CAPTION (Candy - draft, she should edit and approve)
+========================================================================
+One month in at Light Water. Thank you to Zach and the team for the careful reviews and for trusting me with real work this early.
+
+Most of my time has gone into engine features, code reviews and the tools that check a strategy behaves the same live as it did in testing. I'm learning a lot about what it takes to get a strategy ready to trade.
+
+https://lightwaterdispatch.com/dispatch/2026-12-10-candy-qu-first-month/
+
+
+========================================================================
+POSTING NOTES
+========================================================================
+- Best window is Tue-Thu, 8:00-10:00am ET. @mention Candy (linkedin.com/in/candy-qu-9a15251ba) in the company post and the founder repost; check the name is a link once published.
+- Link goes in the first comment, not the body.
+- Sources (as of 2026-12-10): july-backtester #491 (rebalance_schedule) and #476 (PIT start-date hint), both merged 2026-12-02; issue #550 (risk-budget overrun, found reviewing #549), fixed by #551. 16 reviews = july-backtester #524 #529 #530 #536 #537 #538 #549 #551 #556, norgate-data #59, private-strategies #175 #184 #231 #242 #248 #249.
+- Disclosure: no strategy names, rules or results. Tooling is described generically (paper tracker in private-strategies #265, forward-test tooling in #229). "Possible Q1 deployments" per Zach.
