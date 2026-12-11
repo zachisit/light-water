@@ -10,7 +10,7 @@
 
   <url>
     <loc>https://lightwaterdispatch.com/dispatch/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -43,6 +43,13 @@
     <priority>0.7</priority>
   </url>
 
+
+  <url>
+    <loc>https://lightwaterdispatch.com/dispatch/2026-12-11-ozgur-suslu-senior-advisor-pattern-research/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 
   <url>
     <loc>https://lightwaterdispatch.com/dispatch/2026-12-10-candy-qu-first-month/</loc>
