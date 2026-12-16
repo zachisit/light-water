@@ -1,0 +1,205 @@
+{
+ "rows": [
+  {
+   "setup": "0. This study: fifths as held (June 2025, then June 2026)",
+   "names": 1367,
+   "q1_names": 274,
+   "weakest_pct": -26.5,
+   "strongest_pct": -4.3,
+   "gap_unhedged_compounded_pts": -22.2,
+   "gap_unhedged_sum_pts": -24.7,
+   "gap_own_spy_iwm_sum_pts": -17.0,
+   "own_spy_iwm_betas": [
+    0.19,
+    0.52
+   ],
+   "gap_own_spy_sum_pts": -17.4,
+   "own_spy_beta": 0.81,
+   "beta_weakest_spy": 1.71,
+   "beta_strongest_spy": 0.9,
+   "gap_per_fifth_spy_compounded_pts": -17.2,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "1. June 2026 fifths held fixed over the beta window",
+   "names": 1367,
+   "q1_names": 274,
+   "weakest_pct": -26.5,
+   "strongest_pct": -4.3,
+   "gap_unhedged_compounded_pts": -22.2,
+   "gap_unhedged_sum_pts": -24.7,
+   "gap_own_spy_iwm_sum_pts": -16.3,
+   "own_spy_iwm_betas": [
+    0.09,
+    0.65
+   ],
+   "gap_own_spy_sum_pts": -16.9,
+   "own_spy_beta": 0.87,
+   "beta_weakest_spy": 1.85,
+   "beta_strongest_spy": 0.98,
+   "gap_per_fifth_spy_compounded_pts": -16.9,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "2. Row 1, daily returns clipped at +/-40%",
+   "names": 1367,
+   "q1_names": 274,
+   "weakest_pct": -26.3,
+   "strongest_pct": -4.3,
+   "gap_unhedged_compounded_pts": -22.0,
+   "gap_unhedged_sum_pts": -24.6,
+   "gap_own_spy_iwm_sum_pts": -16.5,
+   "own_spy_iwm_betas": [
+    0.04,
+    0.66
+   ],
+   "gap_own_spy_sum_pts": -17.0,
+   "own_spy_beta": 0.83,
+   "beta_weakest_spy": 1.81,
+   "beta_strongest_spy": 0.98,
+   "gap_per_fifth_spy_compounded_pts": -17.0,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "3. Row 1, only tickers on today's S&P 500 + Russell 2000 lists",
+   "names": 964,
+   "q1_names": 193,
+   "weakest_pct": -21.7,
+   "strongest_pct": -5.1,
+   "gap_unhedged_compounded_pts": -16.7,
+   "gap_unhedged_sum_pts": -18.1,
+   "gap_own_spy_iwm_sum_pts": -10.5,
+   "own_spy_iwm_betas": [
+    -0.04,
+    0.68
+   ],
+   "gap_own_spy_sum_pts": -11.1,
+   "own_spy_beta": 0.77,
+   "beta_weakest_spy": 1.71,
+   "beta_strongest_spy": 0.94,
+   "gap_per_fifth_spy_compounded_pts": -11.4,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "4. Row 1, accounts filed before 15 Dec 2023 (same June 2026 screen)",
+   "names": 1229,
+   "q1_names": 246,
+   "weakest_pct": -16.7,
+   "strongest_pct": -8.2,
+   "gap_unhedged_compounded_pts": -8.5,
+   "gap_unhedged_sum_pts": -8.6,
+   "gap_own_spy_iwm_sum_pts": -1.7,
+   "own_spy_iwm_betas": [
+    0.27,
+    0.39
+   ],
+   "gap_own_spy_sum_pts": -2.0,
+   "own_spy_beta": 0.73,
+   "beta_weakest_spy": 1.66,
+   "beta_strongest_spy": 0.93,
+   "gap_per_fifth_spy_compounded_pts": -2.4,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "5. Row 4, June 2023 eligibility screen: history, price and liquidity (full Dec 2023 setup)",
+   "names": 1402,
+   "q1_names": 281,
+   "weakest_pct": -17.7,
+   "strongest_pct": -7.6,
+   "gap_unhedged_compounded_pts": -10.1,
+   "gap_unhedged_sum_pts": -10.5,
+   "gap_own_spy_iwm_sum_pts": -4.6,
+   "own_spy_iwm_betas": [
+    0.31,
+    0.27
+   ],
+   "gap_own_spy_sum_pts": -4.8,
+   "own_spy_beta": 0.63,
+   "beta_weakest_spy": 1.54,
+   "beta_strongest_spy": 0.9,
+   "gap_per_fifth_spy_compounded_pts": -5.1,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "6. Row 5, today's lists only",
+   "names": 889,
+   "q1_names": 178,
+   "weakest_pct": -10.3,
+   "strongest_pct": -9.1,
+   "gap_unhedged_compounded_pts": -1.2,
+   "gap_unhedged_sum_pts": -0.5,
+   "gap_own_spy_iwm_sum_pts": 5.3,
+   "own_spy_iwm_betas": [
+    0.26,
+    0.3
+   ],
+   "gap_own_spy_sum_pts": 5.0,
+   "own_spy_beta": 0.62,
+   "beta_weakest_spy": 1.56,
+   "beta_strongest_spy": 0.95,
+   "gap_per_fifth_spy_compounded_pts": 4.7,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "7. Row 6, clipped (closest to the pilot)",
+   "names": 889,
+   "q1_names": 178,
+   "weakest_pct": -10.8,
+   "strongest_pct": -8.9,
+   "gap_unhedged_compounded_pts": -1.9,
+   "gap_unhedged_sum_pts": -1.2,
+   "gap_own_spy_iwm_sum_pts": 4.5,
+   "own_spy_iwm_betas": [
+    0.22,
+    0.32
+   ],
+   "gap_own_spy_sum_pts": 4.2,
+   "own_spy_beta": 0.6,
+   "beta_weakest_spy": 1.55,
+   "beta_strongest_spy": 0.95,
+   "gap_per_fifth_spy_compounded_pts": 3.9,
+   "days": 74,
+   "beta_days": 252
+  },
+  {
+   "setup": "8. Pilot's own baskets (Polygon price-only, its own fundamentals, clipped; ends 14 Dec here)",
+   "names": null,
+   "q1_names": null,
+   "weakest_pct": -16.8,
+   "strongest_pct": -8.8,
+   "gap_unhedged_compounded_pts": -8.0,
+   "gap_unhedged_sum_pts": -8.1,
+   "gap_own_spy_iwm_sum_pts": -1.0,
+   "own_spy_iwm_betas": [
+    0.16,
+    0.48
+   ],
+   "gap_own_spy_sum_pts": -1.2,
+   "own_spy_beta": 0.74,
+   "beta_weakest_spy": 1.66,
+   "beta_strongest_spy": 0.92,
+   "gap_per_fifth_spy_compounded_pts": -1.7,
+   "days": 74,
+   "beta_days": 252
+  }
+ ],
+ "meta": [
+  {
+   "label": "reconcile_2026.py",
+   "value": "\"\"\"Reconcile the 28 Aug - 14 Dec 2026 weak-minus-strong gap with the 3-year pilot (which found ~0 after a 1-year SPY hedge).\n\nEach row changes one ingredient relative to the row it names:\n  0  this study exactly: fifths as held (June 2025 fifths before 30 Jun 2026, June 2026 fifths after), so the betas are\n     estimated on the portfolio as it was actually held\n  1  June 2026 fifths applied to the whole beta window (fixed membership, as the pilot did)\n  2  row 1 + daily returns clipped at +/-40%\n  3  row 1 restricted to tickers on today's S&P 500 + Russell 2000 lists (re-sorted within them)\n  4  row 1 with accounts as of 15 Dec 2023 (10-Ks filed before then), same June 2026 price/liquidity screen\n  5  row 4 with the June 2023 price/liquidity screen instead (the full Dec 2023 setup)\n  6  row 5 restricted to today's lists\n  7  row 6 + clipping (closest to the pilot)\n  8  the pilot's own daily baskets (pilot_reference/daily_baskets.csv: Polygon price-only closes, its own fundamentals)\nHedges (betas on the 252 trading days before 28 Aug 2026): the gap's own SPY + IWM betas and its own SPY beta, both as\nsums of daily hedged gaps; and the pilot's method, each fifth hedged with its own SPY beta and compounded. The unhedged\ngap is shown both ways. Output: out/reconcile_2026.json\n\"\"\"\nimport json, os\nimport numpy as np, pandas as pd, pyarrow.parquet as pq\n\nWORK = os.environ.get(\"JUNK_WORK\", os.path.expanduser(\"~/Desktop/github/light-water-research-data/whats-left-after-beta\"))\nHERE = os.path.dirname(os.path.abspath(__file__))\nJB = \"/Users/zach/Desktop/github/july-backtester\"\nA, Z = pd.Timestamp(\"2026-08-28\"), pd.Timestamp(\"2026-12-14\")\nQ = [\"Q1\", \"Q2\", \"Q3\", \"Q4\", \"Q5\"]\n\nclose = pd.read_parquet(f\"{WORK}/close.parquet\").astype(\"float64\")\nscr = pd.read_parquet(f\"{WORK}/raw_screens.parquet\"); scr[\"R\"] = pd.to_datetime(scr.R)\ncmap = json.load(open(f\"{WORK}/cikmap.json\"))\nfund = pd.read_parquet(f\"{WORK}/fundamentals.parquet\").sort_values([\"cik\", \"end\", \"filed\"])\nfund_by = {c: g for c, g in fund.groupby(\"cik\")}\nraw = close.pct_change(fill_method=None)\n# repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio\nfor _, u in pd.read_parquet(f\"{WORK}/unadjusted_splits.parquet\").query(\"date >= '2026-04-22'\").iterrows():   # Norgate data before the seam is adjusted\n    if u.sym in raw.columns and u.date in raw.index and pd.notna(raw.loc[u.date, u.sym]):\n        raw.loc[u.date, u.sym] = (1 + raw.loc[u.date, u.sym]) / u.ratio - 1\n_sp = raw.gt(3.0) & ((1 + raw) * (1 + raw.shift(-1))).le(1.5)      # same spike rule as analyze.py\n_cb = ((1 + raw) * (1 + raw.shift(-1)) - 1).where(_sp).shift(1)\nraw = raw.mask(_sp, 0.0); raw = raw.where(_cb.isna(), _cb)\nspy = raw.pop(\"SPY\"); close = close.drop(columns=\"SPY\")\n\n\ndef etf(sym):\n    tb = pq.read_table(f\"{JB}/parquet_data/data/{sym}.parquet\", columns=[\"Datetime\", \"Close\"])\n    c = pd.Series(tb.column(\"Close\").to_numpy(), index=pd.DatetimeIndex(tb.column(\"Datetime\").to_pandas()).tz_convert(None).normalize())\n    return c[~c.index.duplicated(keep=\"last\")].sort_index().pct_change()\n\n\niwm = etf(\"IWM\").reindex(raw.index)\nlists = set(json.load(open(f\"{JB}/tickers_to_scan/sp-500.json\"))) | set(json.load(open(f\"{JB}/tickers_to_scan/russell-2000.json\")))\nsic = {k: v[\"sic\"] for k, v in cmap.items()}\ncik = {k: int(v[\"cik\"]) for k, v in cmap.items() if v[\"cik\"]}\n\n\ndef coverage(c, R):\n    \"\"\"Same rule as analyze.py: latest fiscal year with a 10-K filed strictly before R; first such filing that reports\n    non-zero interest and EBIT (or pre-tax income), both from that one filing.\"\"\"\n    g = fund_by.get(c)\n    if g is None: return None\n    g = g[(g.filed < R) & (g.end >= R - pd.DateOffset(months=15))]\n    if g.empty: return None\n    for _, r in g[g.end == g.end.max()].sort_values(\"filed\").iterrows():\n        if pd.isna(r.ie) or r.ie == 0: continue\n        if pd.notna(r.oi): return r.oi / abs(r.ie)\n        if pd.notna(r.pretax): return (r.pretax + abs(r.ie)) / abs(r.ie)\n    return None\n\n\ndef universe(R, only_lists, screen=None):\n    \"\"\"Fundamentals as of R. Price and liquidity screen (prices as traded) from the June rebalance `screen`, default the\n    latest June rebalance on or before R (fetch_raw.py writes screens only at June rebalances).\"\"\"\n    R = close.index[close.index <= R][-1]\n    S = scr[scr.R <= (pd.Timestamp(screen) if screen else R)].R.max()\n    win = close.loc[:S].iloc[-252:]\n    x = scr[scr.R == S].set_index(\"sym\")\n    valid = x.raw_close.notna() & x.raw_dvol.notna() & (x.ratio_cv <= 0.02)\n    px_, dv_ = x.raw_close.where(valid).reindex(close.columns), x.raw_dvol.where(valid).reindex(close.columns)\n    ok = (win.notna().sum() >= 120) & (px_ >= 1.0) & dv_.notna()\n    cand = dv_[ok].sort_values(ascending=False).head(3000)\n    rows = []\n    for s, dv in cand.items():\n        if only_lists and (\"-\" in s or s not in lists): continue\n        try: sc = int(sic.get(s)) if sic.get(s) else None\n        except ValueError: sc = None\n        if sc is None or 6000 <= sc <= 6799: continue\n        cv = coverage(cik[s], R)\n        if cv is not None: rows.append({\"sym\": s, \"cik\": cik[s], \"dvol\": dv, \"coverage\": cv})\n    U = pd.DataFrame(rows).sort_values(\"dvol\", ascending=False).drop_duplicates(\"cik\").set_index(\"sym\")\n    U[\"q\"] = pd.qcut(U.coverage.rank(method=\"first\"), 5, labels=Q).astype(str)\n    return U\n\n\ndef measure(Q1, Q5, m_spy, m_iwm):\n    d = pd.concat([Q1, Q5, m_spy, m_iwm], axis=1, keys=[\"Q1\", \"Q5\", \"SPY\", \"IWM\"]).sort_index().dropna()\n    pre = d[d.index < A].iloc[-252:]; post = d[(d.index > A) & (d.index <= Z)]\n    ls_pre, ls = pre.Q1 - pre.Q5, post.Q1 - post.Q5\n    X = np.column_stack([np.ones(len(pre)), pre.SPY, pre.IWM]); b2 = np.linalg.lstsq(X, ls_pre.values, rcond=None)[0][1:]\n    b1 = float(np.polyfit(pre.SPY, ls_pre, 1)[0])\n    bq = {q: float(np.polyfit(pre.SPY, pre[q], 1)[0]) for q in (\"Q1\", \"Q5\")}\n    hq = {q: ((1 + post[q] - bq[q] * post.SPY).prod() - 1) * 100 for q in (\"Q1\", \"Q5\")}\n    tot = {q: ((1 + post[q]).prod() - 1) * 100 for q in (\"Q1\", \"Q5\")}\n    return {\"weakest_pct\": round(tot[\"Q1\"], 1), \"strongest_pct\": round(tot[\"Q5\"], 1),\n            \"gap_unhedged_compounded_pts\": round(tot[\"Q1\"] - tot[\"Q5\"], 1), \"gap_unhedged_sum_pts\": round(float(ls.sum() * 100), 1),\n            \"gap_own_spy_iwm_sum_pts\": round(float((ls - post[[\"SPY\", \"IWM\"]].values @ b2).sum() * 100), 1), \"own_spy_iwm_betas\": [round(float(x), 2) for x in b2],\n            \"gap_own_spy_sum_pts\": round(float((ls - b1 * post.SPY).sum() * 100), 1), \"own_spy_beta\": round(b1, 2),\n            \"beta_weakest_spy\": round(bq[\"Q1\"], 2), \"beta_strongest_spy\": round(bq[\"Q5\"], 2),\n            \"gap_per_fifth_spy_compounded_pts\": round(hq[\"Q1\"] - hq[\"Q5\"], 1), \"days\": int(len(post)), \"beta_days\": int(len(pre))}\n\n\ndef baskets(U, clip, lo=None, hi=None):\n    r = raw.clip(-0.4, 0.4) if clip else raw\n    r = r.loc[(r.index > (lo or A - pd.Timedelta(days=400))) & (r.index <= (hi or Z))]\n    return r[U.index[U.q == \"Q1\"]].mean(axis=1), r[U.index[U.q == \"Q5\"]].mean(axis=1)\n\n\nR25, R26 = close.index[close.index <= \"2025-06-30\"][-1], close.index[close.index <= \"2026-06-30\"][-1]\nU25, U26 = universe(R25, False), universe(R26, False)\na1, a5 = baskets(U25, False, hi=R26); b1_, b5 = baskets(U26, False, lo=R26)\nspecs = [(\"0. This study: fifths as held (June 2025, then June 2026)\", (pd.concat([a1, b1_]), pd.concat([a5, b5])), len(U26)),\n         (\"1. June 2026 fifths held fixed over the beta window\", (U26, False), None),\n         (\"2. Row 1, daily returns clipped at +/-40%\", (U26, True), None),\n         (\"3. Row 1, only tickers on today's S&P 500 + Russell 2000 lists\", (universe(R26, True), False), None),\n         (\"4. Row 1, accounts filed before 15 Dec 2023 (same June 2026 screen)\", (universe(pd.Timestamp(\"2023-12-15\"), False, screen=R26), False), None),\n         (\"5. Row 4, June 2023 eligibility screen: history, price and liquidity (full Dec 2023 setup)\", (universe(pd.Timestamp(\"2023-12-15\"), False), False), None),\n         (\"6. Row 5, today's lists only\", (universe(pd.Timestamp(\"2023-12-15\"), True), False), None),\n         (\"7. Row 6, clipped (closest to the pilot)\", (universe(pd.Timestamp(\"2023-12-15\"), True), True), None)]\nrows = []\nfor lab, arg, n in specs:\n    if n is None:\n        U, clip = arg; q1, q5 = baskets(U, clip); n = len(U); q1n = int((U.q == \"Q1\").sum())\n    else:\n        (q1, q5), q1n = arg, int((U26.q == \"Q1\").sum())\n    rows.append({\"setup\": lab, \"names\": int(n), \"q1_names\": q1n, **measure(q1, q5, spy, iwm)}); print(rows[-1], flush=True)\nP = pd.read_csv(f\"{HERE}/pilot_reference/daily_baskets.csv\", index_col=0, parse_dates=True)\nrows.append({\"setup\": \"8. Pilot's own baskets (Polygon price-only, its own fundamentals, clipped; ends 14 Dec here)\", \"names\": None, \"q1_names\": None,\n             **measure(P.Q1, P.Q5, P.SPY, iwm.reindex(P.index))})\nprint(rows[-1])\njson.dump({\"rows\": rows, \"meta\": [{\"label\": \"reconcile_2026.py\", \"value\": open(os.path.abspath(__file__)).read(), \"type\": \"code\", \"lang\": \"python\"},\n                                  {\"label\": \"Input\", \"value\": \"28 Aug - 14 Dec 2026. Betas on the 252 trading days before 28 Aug 2026. Row 0 should reproduce episode_hedges.json (2026, SPY + IWM 1-year).\"}]},\n          open(f\"{HERE}/out/reconcile_2026.json\", \"w\"), indent=1)\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "28 Aug - 14 Dec 2026. Betas on the 252 trading days before 28 Aug 2026. Row 0 should reproduce episode_hedges.json (2026, SPY + IWM 1-year)."
+  }
+ ]
+}

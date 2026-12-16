@@ -1,0 +1,124 @@
+{
+ "rows": [
+  {
+   "delisting_year": "2009",
+   "norgate_delisted_files": 293,
+   "linked_to_cik": 151,
+   "polygon_type_common": 89
+  },
+  {
+   "delisting_year": "2010",
+   "norgate_delisted_files": 455,
+   "linked_to_cik": 245,
+   "polygon_type_common": 114
+  },
+  {
+   "delisting_year": "2011",
+   "norgate_delisted_files": 401,
+   "linked_to_cik": 218,
+   "polygon_type_common": 98
+  },
+  {
+   "delisting_year": "2012",
+   "norgate_delisted_files": 518,
+   "linked_to_cik": 246,
+   "polygon_type_common": 114
+  },
+  {
+   "delisting_year": "2013",
+   "norgate_delisted_files": 445,
+   "linked_to_cik": 228,
+   "polygon_type_common": 118
+  },
+  {
+   "delisting_year": "2014",
+   "norgate_delisted_files": 435,
+   "linked_to_cik": 220,
+   "polygon_type_common": 105
+  },
+  {
+   "delisting_year": "2015",
+   "norgate_delisted_files": 464,
+   "linked_to_cik": 240,
+   "polygon_type_common": 111
+  },
+  {
+   "delisting_year": "2016",
+   "norgate_delisted_files": 559,
+   "linked_to_cik": 288,
+   "polygon_type_common": 165
+  },
+  {
+   "delisting_year": "2017",
+   "norgate_delisted_files": 479,
+   "linked_to_cik": 227,
+   "polygon_type_common": 236
+  },
+  {
+   "delisting_year": "2018",
+   "norgate_delisted_files": 456,
+   "linked_to_cik": 189,
+   "polygon_type_common": 195
+  },
+  {
+   "delisting_year": "2019",
+   "norgate_delisted_files": 479,
+   "linked_to_cik": 196,
+   "polygon_type_common": 198
+  },
+  {
+   "delisting_year": "2020",
+   "norgate_delisted_files": 612,
+   "linked_to_cik": 133,
+   "polygon_type_common": 139
+  },
+  {
+   "delisting_year": "2021",
+   "norgate_delisted_files": 646,
+   "linked_to_cik": 194,
+   "polygon_type_common": 204
+  },
+  {
+   "delisting_year": "2022",
+   "norgate_delisted_files": 815,
+   "linked_to_cik": 333,
+   "polygon_type_common": 363
+  },
+  {
+   "delisting_year": "2023",
+   "norgate_delisted_files": 1086,
+   "linked_to_cik": 378,
+   "polygon_type_common": 448
+  },
+  {
+   "delisting_year": "2024",
+   "norgate_delisted_files": 730,
+   "linked_to_cik": 226,
+   "polygon_type_common": 314
+  },
+  {
+   "delisting_year": "2025",
+   "norgate_delisted_files": 644,
+   "linked_to_cik": 226,
+   "polygon_type_common": 292
+  },
+  {
+   "delisting_year": "2026",
+   "norgate_delisted_files": 212,
+   "linked_to_cik": 72,
+   "polygon_type_common": 85
+  }
+ ],
+ "summary": {
+  "listed_files": 13692,
+  "listed_linked": 5462,
+  "delisted_files": 9729,
+  "delisted_linked": 4010
+ },
+ "meta": [
+  {
+   "label": "Input",
+   "value": "Norgate files that traded at least 60 days since 2009-06-01 (all security types: stocks, ETFs, units, warrants, OTC), and Polygon's ticker-as-of-date lookup."
+  }
+ ]
+}
