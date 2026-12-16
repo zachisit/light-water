@@ -112,7 +112,7 @@ def rename_pass(sym):
 # For rows still without matching unadjusted bars, rebuild the as-traded price from the corpus total-return close by
 # walking backwards from the last bar through every later split (price / (split_from/split_to)) and cash dividend
 # (raw(e-1) = adjusted(e-1)/F + D, factor 1 - D/raw(e-1)) on any ticker the company used (deduplicated by date).
-# Dollar volume: corpus close x volume is split-invariant, so only the dividend factor is removed. Checked against
+# Dollar volume: corpus close x volume is already as-traded (price and volume adjustments cancel). Checked against
 # rows that do have unadjusted bars (out/raw_fallback_validation.json); rows whose rebuilt history cannot be
 # checked stay flagged source="rebuilt".
 def corp_actions(tickers):
@@ -126,35 +126,47 @@ def corp_actions(tickers):
     return sp, dv
 
 
-def rebuild(sym, Rs, tickers):
+UNADJ = set()
+if os.path.exists(f"{WORK}/unadjusted_splits.parquet"):          # split_check.py: splits the price files never applied
+    _u = pd.read_parquet(f"{WORK}/unadjusted_splits.parquet"); UNADJ = set(zip(_u.sym, _u.split_date))
+
+
+def rebuild(sym, tickers):
+    """Daily factors F (splits and dividends) and Fd (dividends only) such that as-traded = corpus / F."""
     c = close[sym].dropna()
     sp, dv = corp_actions(tickers)
-    ev = sorted([(d, "s", k) for d, k in sp.items() if d <= c.index[-1]] + [(d, "d", a) for d, a in dv.items() if d <= c.index[-1]], reverse=True)
-    F = Fd = 1.0; out = {}
-    Rs = sorted(Rs, reverse=True); i = 0
-    for d, kind, v in ev + [(pd.Timestamp("1900-01-01"), "end", 0)]:
-        while i < len(Rs) and Rs[i] >= d:          # all events after Rs[i] already applied
-            out[Rs[i]] = (F, Fd); i += 1
+    ev = sorted([(d, "s", k) for d, k in sp.items() if d <= c.index[-1] and (sym, d) not in UNADJ] +
+                [(d, "d", a) for d, a in dv.items() if d <= c.index[-1]], reverse=True)
+    F = Fd = 1.0; steps = []                                     # (date, F, Fd): factors for dates before `date`
+    for d, kind, v in ev:
         if kind == "s": F *= v
-        elif kind == "d":
+        else:
             prev = c.loc[:d - pd.Timedelta(days=1)]
-            if len(prev):
-                raw_prev = prev.iloc[-1] / F + v
-                f = 1 - v / raw_prev
-                if 0.2 < f < 1: F *= f; Fd *= f
-    return out
+            if not len(prev): continue
+            f = 1 - v / (prev.iloc[-1] / F + v)
+            if not 0.2 < f < 1: continue
+            F *= f; Fd *= f
+        steps.append((d, F, Fd))
+    fF = pd.Series(1.0, index=c.index); fD = pd.Series(1.0, index=c.index)
+    for d, F_, Fd_ in steps:                                     # descending dates: later assignment = earlier dates
+        fF[fF.index < d] = F_; fD[fD.index < d] = Fd_
+    return fF, fD
 
 
 def apply_rebuild(item):
     sym, g = item
     tick = g.tickers.dropna().iloc[0].split("|") if g.tickers.notna().any() else [sym.split("-")[0]]
-    fac = rebuild(sym, list(g.R), tick)
-    dv_adj = dvol_adj[sym]; out = []
+    fF, fD = rebuild(sym, tick)
+    # corpus close x volume is already as-traded dollar volume (the adjustment of price and volume cancels);
+    # checked against Polygon unadjusted bars in out/raw_fallback_validation.json
+    dv_raw = dvol_adj[sym].reindex(fD.index)
+    out = []
     for _, row in g.iterrows():
-        F, Fd = fac[row.R]; adj = close[sym].get(row.R, np.nan)
-        out.append({**row, "raw_close": float(adj / F) if pd.notna(adj) else np.nan,
-                    "raw_dvol": float(dv_adj.loc[:row.R].iloc[-63:].median() / Fd), "ratio_cv": 0.0,
-                    "split_div_factor": F, "div_factor": Fd, "source": "rebuilt"})
+        adj = close[sym].get(row.R, np.nan)
+        w = WIN[row.R]
+        out.append({**row, "raw_close": float(adj / fF[row.R]) if pd.notna(adj) and row.R in fF.index else np.nan,
+                    "raw_dvol": float(dv_raw.reindex(w).median()), "ratio_cv": 0.0,
+                    "split_div_factor": float(fF.get(row.R, np.nan)), "div_factor": float(fD.get(row.R, np.nan)), "source": "rebuilt"})
     return out
 
 

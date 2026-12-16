@@ -98,3 +98,9 @@ Round-2 corrections (same day): the rebuilt fallback price now undoes later spli
 seam are repaired (`split_check.py`). The +300% rule above is narrowed: a gain above +300% is dropped only if the
 next close is back within 1.5x the pre-jump close; no held stock-day met that test. The hedge tests applied to the
 profitable subsample belong to Amendment 2 (added after results), not to the pre-registered robustness list.
+
+Round-3 corrections (same day): the rebuilt price no longer undoes splits that the price files never applied
+(those found by `split_check.py`); rebuilt dollar volume uses the corpus close x volume directly, which is already
+as traded (99.5% within 20% of Polygon unadjusted dollar volume). A one-day spike, if ever found, replaces both legs
+by their combined move. Corporate-action conversions spliced into one price series are corrected from the
+company's filing, listed in `corporate_action_overrides.csv` (Otelco, May 2013).

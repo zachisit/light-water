@@ -34,7 +34,9 @@ raw = close.pct_change(fill_method=None)
 for _, u in pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= '2026-04-22'").iterrows():   # Norgate data before the seam is adjusted
     if u.sym in raw.columns and u.date in raw.index and pd.notna(raw.loc[u.date, u.sym]):
         raw.loc[u.date, u.sym] = (1 + raw.loc[u.date, u.sym]) / u.ratio - 1
-raw = raw.mask(raw.gt(3.0) & ((1 + raw) * (1 + raw.shift(-1))).le(1.5))   # same spike rule as analyze.py
+_sp = raw.gt(3.0) & ((1 + raw) * (1 + raw.shift(-1))).le(1.5)      # same spike rule as analyze.py
+_cb = ((1 + raw) * (1 + raw.shift(-1)) - 1).where(_sp).shift(1)
+raw = raw.mask(_sp); raw = raw.where(_cb.isna(), _cb)
 spy = raw.pop("SPY"); close = close.drop(columns="SPY")
 
 

@@ -102,7 +102,7 @@ for ax, d, c, ttl in [(axes[0], EH, ORANGE, "All firms"), (axes[1], EHP, TEAL, "
 from matplotlib.lines import Line2D
 fig.legend(handles=[Line2D([], [], marker=m, color=MUTED if h == "Unhedged" else INK, ls="none", ms=5, mfc="white" if h == "Unhedged" else INK, label=("Hedged with " + l) if h != "Unhedged" else l)
                     for h, l, m, _ in SHOW], loc="upper left", bbox_to_anchor=(0.015, 0.79), ncol=4, frameon=False, fontsize=7.8, handletextpad=0.3)
-frame(fig, "Hedging shrinks most all-firm episode gaps, not profitable ones",
+frame(fig, "After hedging, clearly negative gaps appear only in profitable firms",
       "Weakest minus strongest fifth over each episode (sum of daily gaps), before and after hedging the gap's own beta over the\n"
       "prior year. Episodes: S&P 500 peak to trough by rule, picked after seeing the data; 2026 from the high-yield spread low.\nLines: 95% intervals (Newey-West; beta estimation error not included).",
       "2-year betas in the table. Data: Norgate (Massive after 22 Apr 2026), SEC XBRL filings, FRED. Light Water Capital analysis.")

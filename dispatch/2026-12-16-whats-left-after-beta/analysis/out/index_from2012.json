@@ -3,4532 +3,4532 @@
   "rows": [
    {
     "date": "2012-07-06",
-    "weakest": 102.49,
-    "strongest": 100.04,
+    "weakest": 102.5,
+    "strongest": 100.05,
     "spy": 99.55
    },
    {
     "date": "2012-07-13",
-    "weakest": 101.31,
-    "strongest": 99.15,
+    "weakest": 101.34,
+    "strongest": 99.16,
     "spy": 99.74
    },
    {
     "date": "2012-07-20",
-    "weakest": 99.89,
-    "strongest": 99.02,
+    "weakest": 99.94,
+    "strongest": 99.03,
     "spy": 100.27
    },
    {
     "date": "2012-07-27",
-    "weakest": 100.01,
-    "strongest": 100.54,
+    "weakest": 100.07,
+    "strongest": 100.53,
     "spy": 101.9
    },
    {
     "date": "2012-08-03",
-    "weakest": 98.6,
-    "strongest": 99.72,
+    "weakest": 98.71,
+    "strongest": 99.73,
     "spy": 102.39
    },
    {
     "date": "2012-08-10",
-    "weakest": 100.59,
-    "strongest": 101.73,
+    "weakest": 100.47,
+    "strongest": 101.81,
     "spy": 103.48
    },
    {
     "date": "2012-08-17",
-    "weakest": 103.24,
-    "strongest": 104.01,
+    "weakest": 103.11,
+    "strongest": 104.17,
     "spy": 104.47
    },
    {
     "date": "2012-08-24",
-    "weakest": 102.53,
-    "strongest": 102.16,
+    "weakest": 102.47,
+    "strongest": 102.33,
     "spy": 103.98
    },
    {
     "date": "2012-08-31",
-    "weakest": 103.35,
-    "strongest": 102.11,
+    "weakest": 103.29,
+    "strongest": 102.31,
     "spy": 103.72
    },
    {
     "date": "2012-09-07",
-    "weakest": 106.91,
-    "strongest": 105.58,
+    "weakest": 107.01,
+    "strongest": 105.78,
     "spy": 106.05
    },
    {
     "date": "2012-09-14",
-    "weakest": 111.48,
-    "strongest": 108.07,
+    "weakest": 111.35,
+    "strongest": 108.26,
     "spy": 108.19
    },
    {
     "date": "2012-09-21",
-    "weakest": 112.39,
-    "strongest": 106.31,
+    "weakest": 112.36,
+    "strongest": 106.47,
     "spy": 107.75
    },
    {
     "date": "2012-09-28",
-    "weakest": 109.94,
-    "strongest": 104.37,
+    "weakest": 109.91,
+    "strongest": 104.53,
     "spy": 106.35
    },
    {
     "date": "2012-10-05",
-    "weakest": 111.49,
-    "strongest": 104.92,
+    "weakest": 111.39,
+    "strongest": 105.11,
     "spy": 107.95
    },
    {
     "date": "2012-10-12",
-    "weakest": 108.95,
-    "strongest": 102.59,
+    "weakest": 108.85,
+    "strongest": 102.77,
     "spy": 105.55
    },
    {
     "date": "2012-10-19",
-    "weakest": 107.84,
-    "strongest": 102.26,
+    "weakest": 107.54,
+    "strongest": 102.46,
     "spy": 105.92
    },
    {
     "date": "2012-10-26",
-    "weakest": 105.74,
-    "strongest": 101.15,
+    "weakest": 105.48,
+    "strongest": 101.34,
     "spy": 104.41
    },
    {
     "date": "2012-11-02",
-    "weakest": 105.45,
-    "strongest": 101.9,
+    "weakest": 105.1,
+    "strongest": 102.1,
     "spy": 104.57
    },
    {
     "date": "2012-11-09",
-    "weakest": 103.38,
-    "strongest": 99.92,
+    "weakest": 103.0,
+    "strongest": 100.06,
     "spy": 102.06
    },
    {
     "date": "2012-11-16",
-    "weakest": 99.52,
-    "strongest": 98.13,
+    "weakest": 99.14,
+    "strongest": 98.25,
     "spy": 100.73
    },
    {
     "date": "2012-11-23",
-    "weakest": 105.25,
-    "strongest": 101.82,
+    "weakest": 104.83,
+    "strongest": 101.93,
     "spy": 104.41
    },
    {
     "date": "2012-11-30",
-    "weakest": 107.89,
-    "strongest": 103.39,
+    "weakest": 107.49,
+    "strongest": 103.51,
     "spy": 105.0
    },
    {
     "date": "2012-12-07",
-    "weakest": 106.71,
-    "strongest": 103.2,
+    "weakest": 106.31,
+    "strongest": 103.31,
     "spy": 105.2
    },
    {
     "date": "2012-12-14",
-    "weakest": 108.59,
-    "strongest": 103.24,
+    "weakest": 108.15,
+    "strongest": 103.39,
     "spy": 104.97
    },
    {
     "date": "2012-12-21",
-    "weakest": 110.74,
-    "strongest": 105.82,
+    "weakest": 110.21,
+    "strongest": 105.98,
     "spy": 106.22
    },
    {
     "date": "2012-12-28",
-    "weakest": 108.13,
-    "strongest": 103.9,
+    "weakest": 107.59,
+    "strongest": 104.05,
     "spy": 104.17
    },
    {
     "date": "2013-01-04",
-    "weakest": 116.49,
-    "strongest": 109.61,
+    "weakest": 115.87,
+    "strongest": 109.75,
     "spy": 108.89
    },
    {
     "date": "2013-01-11",
-    "weakest": 117.55,
-    "strongest": 109.79,
+    "weakest": 117.0,
+    "strongest": 109.92,
     "spy": 109.41
    },
    {
     "date": "2013-01-18",
-    "weakest": 118.36,
-    "strongest": 111.06,
+    "weakest": 117.72,
+    "strongest": 111.19,
     "spy": 110.35
    },
    {
     "date": "2013-01-25",
-    "weakest": 119.71,
-    "strongest": 113.09,
+    "weakest": 119.07,
+    "strongest": 113.18,
     "spy": 111.77
    },
    {
     "date": "2013-02-01",
-    "weakest": 120.75,
-    "strongest": 114.05,
+    "weakest": 120.12,
+    "strongest": 114.13,
     "spy": 112.51
    },
    {
     "date": "2013-02-08",
-    "weakest": 120.43,
-    "strongest": 114.67,
+    "weakest": 119.78,
+    "strongest": 114.73,
     "spy": 112.93
    },
    {
     "date": "2013-02-15",
-    "weakest": 122.08,
-    "strongest": 115.26,
+    "weakest": 121.43,
+    "strongest": 115.32,
     "spy": 113.16
    },
    {
     "date": "2013-02-22",
-    "weakest": 120.27,
-    "strongest": 114.23,
+    "weakest": 119.66,
+    "strongest": 114.3,
     "spy": 112.99
    },
    {
     "date": "2013-03-01",
-    "weakest": 120.61,
-    "strongest": 113.9,
+    "weakest": 120.03,
+    "strongest": 114.0,
     "spy": 113.16
    },
    {
     "date": "2013-03-08",
-    "weakest": 125.77,
-    "strongest": 116.45,
+    "weakest": 125.14,
+    "strongest": 116.62,
     "spy": 115.63
    },
    {
     "date": "2013-03-15",
-    "weakest": 127.55,
-    "strongest": 117.28,
+    "weakest": 126.81,
+    "strongest": 117.36,
     "spy": 116.44
    },
    {
     "date": "2013-03-22",
-    "weakest": 127.83,
-    "strongest": 116.15,
+    "weakest": 126.98,
+    "strongest": 116.28,
     "spy": 116.27
    },
    {
     "date": "2013-03-28",
-    "weakest": 128.1,
-    "strongest": 117.07,
+    "weakest": 127.27,
+    "strongest": 117.19,
     "spy": 117.07
    },
    {
     "date": "2013-04-05",
-    "weakest": 124.99,
-    "strongest": 114.1,
+    "weakest": 124.18,
+    "strongest": 114.21,
     "spy": 115.94
    },
    {
     "date": "2013-04-12",
-    "weakest": 129.27,
-    "strongest": 116.4,
+    "weakest": 128.51,
+    "strongest": 116.5,
     "spy": 118.66
    },
    {
     "date": "2013-04-19",
-    "weakest": 125.28,
-    "strongest": 112.15,
+    "weakest": 124.51,
+    "strongest": 112.25,
     "spy": 116.18
    },
    {
     "date": "2013-04-26",
-    "weakest": 130.32,
-    "strongest": 114.73,
+    "weakest": 129.51,
+    "strongest": 114.85,
     "spy": 118.24
    },
    {
     "date": "2013-05-03",
-    "weakest": 132.91,
-    "strongest": 117.58,
+    "weakest": 132.2,
+    "strongest": 117.73,
     "spy": 120.58
    },
    {
     "date": "2013-05-10",
-    "weakest": 135.7,
-    "strongest": 120.44,
+    "weakest": 134.89,
+    "strongest": 120.57,
     "spy": 122.1
    },
    {
     "date": "2013-05-17",
-    "weakest": 139.02,
-    "strongest": 123.39,
+    "weakest": 138.19,
+    "strongest": 123.52,
     "spy": 124.74
    },
    {
     "date": "2013-05-24",
-    "weakest": 139.01,
-    "strongest": 122.47,
+    "weakest": 138.1,
+    "strongest": 122.59,
     "spy": 123.52
    },
    {
     "date": "2013-05-31",
-    "weakest": 141.77,
-    "strongest": 123.34,
+    "weakest": 138.73,
+    "strongest": 123.5,
     "spy": 122.13
    },
    {
     "date": "2013-06-07",
-    "weakest": 142.03,
-    "strongest": 123.98,
+    "weakest": 138.99,
+    "strongest": 124.12,
     "spy": 123.14
    },
    {
     "date": "2013-06-14",
-    "weakest": 140.94,
-    "strongest": 123.19,
+    "weakest": 137.99,
+    "strongest": 123.33,
     "spy": 121.93
    },
    {
     "date": "2013-06-21",
-    "weakest": 138.07,
-    "strongest": 121.35,
+    "weakest": 135.11,
+    "strongest": 121.46,
     "spy": 119.49
    },
    {
     "date": "2013-06-28",
-    "weakest": 140.16,
-    "strongest": 122.53,
+    "weakest": 137.09,
+    "strongest": 122.66,
     "spy": 120.5
    },
    {
     "date": "2013-07-05",
-    "weakest": 144.69,
-    "strongest": 125.66,
+    "weakest": 141.63,
+    "strongest": 125.79,
     "spy": 122.46
    },
    {
     "date": "2013-07-12",
-    "weakest": 149.62,
-    "strongest": 129.55,
+    "weakest": 146.36,
+    "strongest": 129.74,
     "spy": 125.83
    },
    {
     "date": "2013-07-19",
-    "weakest": 151.76,
-    "strongest": 130.5,
+    "weakest": 148.47,
+    "strongest": 130.7,
     "spy": 127.08
    },
    {
     "date": "2013-07-26",
-    "weakest": 151.15,
-    "strongest": 130.37,
+    "weakest": 147.86,
+    "strongest": 130.57,
     "spy": 127.03
    },
    {
     "date": "2013-08-02",
-    "weakest": 152.75,
-    "strongest": 132.26,
+    "weakest": 149.47,
+    "strongest": 132.43,
     "spy": 128.41
    },
    {
     "date": "2013-08-09",
-    "weakest": 150.37,
-    "strongest": 131.37,
+    "weakest": 147.09,
+    "strongest": 131.57,
     "spy": 127.18
    },
    {
     "date": "2013-08-16",
-    "weakest": 147.3,
-    "strongest": 128.83,
+    "weakest": 144.04,
+    "strongest": 129.05,
     "spy": 124.57
    },
    {
     "date": "2013-08-23",
-    "weakest": 150.92,
-    "strongest": 130.22,
+    "weakest": 147.55,
+    "strongest": 130.42,
     "spy": 125.16
    },
    {
     "date": "2013-08-30",
-    "weakest": 148.06,
-    "strongest": 127.13,
+    "weakest": 144.76,
+    "strongest": 127.31,
     "spy": 122.93
    },
    {
     "date": "2013-09-06",
-    "weakest": 152.49,
-    "strongest": 129.34,
+    "weakest": 149.09,
+    "strongest": 129.54,
     "spy": 124.73
    },
    {
     "date": "2013-09-13",
-    "weakest": 156.21,
-    "strongest": 132.82,
+    "weakest": 152.75,
+    "strongest": 132.99,
     "spy": 127.2
    },
    {
     "date": "2013-09-20",
-    "weakest": 159.17,
-    "strongest": 135.22,
+    "weakest": 155.58,
+    "strongest": 135.4,
     "spy": 128.87
    },
    {
     "date": "2013-09-27",
-    "weakest": 159.61,
-    "strongest": 135.21,
+    "weakest": 155.97,
+    "strongest": 135.38,
     "spy": 127.5
    },
    {
     "date": "2013-10-04",
-    "weakest": 161.22,
-    "strongest": 135.32,
+    "weakest": 157.52,
+    "strongest": 135.43,
     "spy": 127.48
    },
    {
     "date": "2013-10-11",
-    "weakest": 158.71,
-    "strongest": 135.96,
+    "weakest": 154.89,
+    "strongest": 136.11,
     "spy": 128.52
    },
    {
     "date": "2013-10-18",
-    "weakest": 162.04,
-    "strongest": 139.27,
+    "weakest": 158.3,
+    "strongest": 139.42,
     "spy": 131.64
    },
    {
     "date": "2013-10-25",
-    "weakest": 163.15,
-    "strongest": 139.68,
+    "weakest": 159.35,
+    "strongest": 139.83,
     "spy": 132.81
    },
    {
     "date": "2013-11-01",
-    "weakest": 158.52,
-    "strongest": 138.42,
+    "weakest": 154.79,
+    "strongest": 138.51,
     "spy": 133.01
    },
    {
     "date": "2013-11-08",
-    "weakest": 157.51,
-    "strongest": 139.65,
+    "weakest": 153.74,
+    "strongest": 139.73,
     "spy": 133.83
    },
    {
     "date": "2013-11-15",
-    "weakest": 160.15,
-    "strongest": 142.31,
+    "weakest": 156.37,
+    "strongest": 142.36,
     "spy": 135.91
    },
    {
     "date": "2013-11-22",
-    "weakest": 161.84,
-    "strongest": 143.47,
+    "weakest": 158.11,
+    "strongest": 143.52,
     "spy": 136.48
    },
    {
     "date": "2013-11-29",
-    "weakest": 167.4,
-    "strongest": 145.28,
+    "weakest": 163.42,
+    "strongest": 145.37,
     "spy": 136.63
    },
    {
     "date": "2013-12-06",
-    "weakest": 166.84,
-    "strongest": 143.85,
+    "weakest": 162.93,
+    "strongest": 143.9,
     "spy": 136.58
    },
    {
     "date": "2013-12-13",
-    "weakest": 163.32,
-    "strongest": 141.35,
+    "weakest": 159.4,
+    "strongest": 141.38,
     "spy": 134.44
    },
    {
     "date": "2013-12-20",
-    "weakest": 171.21,
-    "strongest": 145.77,
+    "weakest": 167.14,
+    "strongest": 145.84,
     "spy": 137.79
    },
    {
     "date": "2013-12-27",
-    "weakest": 175.33,
-    "strongest": 147.71,
+    "weakest": 171.23,
+    "strongest": 147.63,
     "spy": 139.53
    },
    {
     "date": "2014-01-03",
-    "weakest": 178.5,
-    "strongest": 147.19,
+    "weakest": 174.31,
+    "strongest": 147.11,
     "spy": 138.8
    },
    {
     "date": "2014-01-10",
-    "weakest": 183.31,
-    "strongest": 147.45,
+    "weakest": 178.97,
+    "strongest": 147.39,
     "spy": 139.75
    },
    {
     "date": "2014-01-17",
-    "weakest": 185.94,
-    "strongest": 147.18,
+    "weakest": 181.48,
+    "strongest": 147.14,
     "spy": 139.37
    },
    {
     "date": "2014-01-24",
-    "weakest": 181.68,
-    "strongest": 143.95,
+    "weakest": 177.32,
+    "strongest": 143.9,
     "spy": 135.77
    },
    {
     "date": "2014-01-31",
-    "weakest": 180.52,
-    "strongest": 142.23,
+    "weakest": 176.25,
+    "strongest": 142.19,
     "spy": 135.23
    },
    {
     "date": "2014-02-07",
-    "weakest": 178.64,
-    "strongest": 140.87,
+    "weakest": 174.43,
+    "strongest": 140.85,
     "spy": 136.37
    },
    {
     "date": "2014-02-14",
-    "weakest": 185.64,
-    "strongest": 145.16,
+    "weakest": 181.12,
+    "strongest": 145.22,
     "spy": 139.66
    },
    {
     "date": "2014-02-21",
-    "weakest": 190.19,
-    "strongest": 146.35,
+    "weakest": 185.47,
+    "strongest": 146.42,
     "spy": 139.56
    },
    {
     "date": "2014-02-28",
-    "weakest": 193.13,
-    "strongest": 148.83,
+    "weakest": 188.3,
+    "strongest": 148.88,
     "spy": 141.38
    },
    {
     "date": "2014-03-07",
-    "weakest": 196.06,
-    "strongest": 151.96,
+    "weakest": 191.13,
+    "strongest": 152.01,
     "spy": 142.88
    },
    {
     "date": "2014-03-14",
-    "weakest": 191.7,
-    "strongest": 148.7,
+    "weakest": 186.8,
+    "strongest": 148.75,
     "spy": 140.15
    },
    {
     "date": "2014-03-21",
-    "weakest": 193.61,
-    "strongest": 150.6,
+    "weakest": 188.54,
+    "strongest": 150.67,
     "spy": 141.94
    },
    {
     "date": "2014-03-28",
-    "weakest": 183.57,
-    "strongest": 147.01,
+    "weakest": 178.77,
+    "strongest": 147.09,
     "spy": 141.4
    },
    {
     "date": "2014-04-04",
-    "weakest": 181.86,
-    "strongest": 147.98,
+    "weakest": 177.13,
+    "strongest": 148.07,
     "spy": 142.09
    },
    {
     "date": "2014-04-11",
-    "weakest": 174.45,
-    "strongest": 143.29,
+    "weakest": 169.79,
+    "strongest": 143.34,
     "spy": 138.36
    },
    {
     "date": "2014-04-17",
-    "weakest": 176.66,
-    "strongest": 147.16,
+    "weakest": 172.03,
+    "strongest": 147.18,
     "spy": 142.08
    },
    {
     "date": "2014-04-25",
-    "weakest": 174.18,
-    "strongest": 145.81,
+    "weakest": 169.52,
+    "strongest": 145.85,
     "spy": 142.01
    },
    {
     "date": "2014-05-02",
-    "weakest": 175.33,
-    "strongest": 146.42,
+    "weakest": 170.66,
+    "strongest": 146.35,
     "spy": 143.36
    },
    {
     "date": "2014-05-09",
-    "weakest": 169.12,
-    "strongest": 144.08,
+    "weakest": 164.61,
+    "strongest": 143.99,
     "spy": 143.28
    },
    {
     "date": "2014-05-16",
-    "weakest": 169.78,
-    "strongest": 143.18,
+    "weakest": 165.2,
+    "strongest": 143.16,
     "spy": 143.35
    },
    {
     "date": "2014-05-23",
-    "weakest": 174.81,
-    "strongest": 145.06,
+    "weakest": 170.03,
+    "strongest": 145.05,
     "spy": 145.1
    },
    {
     "date": "2014-05-30",
-    "weakest": 178.01,
-    "strongest": 146.09,
+    "weakest": 173.09,
+    "strongest": 146.08,
     "spy": 146.88
    },
    {
     "date": "2014-06-06",
-    "weakest": 181.82,
-    "strongest": 149.2,
+    "weakest": 176.81,
+    "strongest": 149.23,
     "spy": 148.93
    },
    {
     "date": "2014-06-13",
-    "weakest": 185.3,
-    "strongest": 148.77,
+    "weakest": 180.33,
+    "strongest": 148.81,
     "spy": 147.98
    },
    {
     "date": "2014-06-20",
-    "weakest": 191.06,
-    "strongest": 151.39,
+    "weakest": 185.97,
+    "strongest": 151.45,
     "spy": 150.08
    },
    {
     "date": "2014-06-27",
-    "weakest": 192.37,
-    "strongest": 151.28,
+    "weakest": 187.29,
+    "strongest": 151.33,
     "spy": 149.99
    },
    {
     "date": "2014-07-03",
-    "weakest": 196.34,
-    "strongest": 154.4,
+    "weakest": 191.09,
+    "strongest": 154.51,
     "spy": 151.81
    },
    {
     "date": "2014-07-11",
-    "weakest": 185.19,
-    "strongest": 149.07,
+    "weakest": 180.24,
+    "strongest": 149.13,
     "spy": 150.59
    },
    {
     "date": "2014-07-18",
-    "weakest": 181.2,
-    "strongest": 148.33,
+    "weakest": 176.39,
+    "strongest": 148.39,
     "spy": 151.43
    },
    {
     "date": "2014-07-25",
-    "weakest": 180.73,
-    "strongest": 147.32,
+    "weakest": 175.93,
+    "strongest": 147.37,
     "spy": 151.44
    },
    {
     "date": "2014-08-01",
-    "weakest": 175.92,
-    "strongest": 144.01,
+    "weakest": 171.19,
+    "strongest": 144.05,
     "spy": 147.44
    },
    {
     "date": "2014-08-08",
-    "weakest": 177.73,
+    "weakest": 172.88,
     "strongest": 146.36,
     "spy": 148.01
    },
    {
     "date": "2014-08-15",
-    "weakest": 180.23,
-    "strongest": 147.51,
+    "weakest": 175.44,
+    "strongest": 147.55,
     "spy": 149.91
    },
    {
     "date": "2014-08-22",
-    "weakest": 182.06,
+    "weakest": 177.17,
     "strongest": 150.78,
     "spy": 152.57
    },
    {
     "date": "2014-08-29",
-    "weakest": 185.94,
-    "strongest": 151.63,
+    "weakest": 180.92,
+    "strongest": 151.65,
     "spy": 153.73
    },
    {
     "date": "2014-09-05",
-    "weakest": 183.35,
+    "weakest": 178.45,
     "strongest": 151.91,
     "spy": 154.04
    },
    {
     "date": "2014-09-12",
-    "weakest": 184.92,
-    "strongest": 150.74,
+    "weakest": 179.91,
+    "strongest": 150.77,
     "spy": 152.52
    },
    {
     "date": "2014-09-19",
-    "weakest": 181.68,
-    "strongest": 149.37,
+    "weakest": 176.74,
+    "strongest": 149.4,
     "spy": 154.44
    },
    {
     "date": "2014-09-26",
-    "weakest": 176.0,
-    "strongest": 146.73,
+    "weakest": 171.22,
+    "strongest": 146.78,
     "spy": 152.29
    },
    {
     "date": "2014-10-03",
-    "weakest": 174.41,
-    "strongest": 144.97,
+    "weakest": 169.62,
+    "strongest": 145.01,
     "spy": 151.23
    },
    {
     "date": "2014-10-10",
-    "weakest": 161.29,
-    "strongest": 139.19,
+    "weakest": 156.74,
+    "strongest": 139.23,
     "spy": 146.62
    },
    {
     "date": "2014-10-17",
-    "weakest": 168.55,
-    "strongest": 142.11,
+    "weakest": 163.81,
+    "strongest": 142.12,
     "spy": 145.03
    },
    {
     "date": "2014-10-24",
-    "weakest": 174.53,
-    "strongest": 147.2,
+    "weakest": 169.66,
+    "strongest": 147.27,
     "spy": 151.16
    },
    {
     "date": "2014-10-31",
-    "weakest": 181.79,
-    "strongest": 153.93,
+    "weakest": 176.64,
+    "strongest": 154.07,
     "spy": 155.18
    },
    {
     "date": "2014-11-07",
-    "weakest": 180.44,
-    "strongest": 154.21,
+    "weakest": 175.24,
+    "strongest": 154.32,
     "spy": 156.47
    },
    {
     "date": "2014-11-14",
-    "weakest": 181.99,
-    "strongest": 154.34,
+    "weakest": 176.84,
+    "strongest": 154.45,
     "spy": 157.17
    },
    {
     "date": "2014-11-21",
-    "weakest": 182.35,
-    "strongest": 154.34,
+    "weakest": 177.24,
+    "strongest": 154.41,
     "spy": 159.04
    },
    {
     "date": "2014-11-28",
-    "weakest": 182.39,
-    "strongest": 153.84,
+    "weakest": 177.34,
+    "strongest": 153.99,
     "spy": 159.44
    },
    {
     "date": "2014-12-05",
-    "weakest": 181.88,
-    "strongest": 155.08,
+    "weakest": 176.84,
+    "strongest": 155.21,
     "spy": 160.06
    },
    {
     "date": "2014-12-12",
-    "weakest": 177.06,
-    "strongest": 149.88,
+    "weakest": 172.19,
+    "strongest": 150.16,
     "spy": 154.59
    },
    {
     "date": "2014-12-19",
-    "weakest": 188.48,
-    "strongest": 155.49,
+    "weakest": 183.38,
+    "strongest": 155.87,
     "spy": 159.8
    },
    {
     "date": "2014-12-26",
-    "weakest": 190.09,
-    "strongest": 157.78,
+    "weakest": 184.95,
+    "strongest": 158.2,
     "spy": 161.28
    },
    {
     "date": "2015-01-02",
-    "weakest": 190.2,
-    "strongest": 155.41,
+    "weakest": 185.04,
+    "strongest": 155.81,
     "spy": 158.95
    },
    {
     "date": "2015-01-09",
-    "weakest": 189.71,
-    "strongest": 152.49,
+    "weakest": 184.54,
+    "strongest": 152.99,
     "spy": 158.04
    },
    {
     "date": "2015-01-16",
-    "weakest": 184.68,
-    "strongest": 150.97,
+    "weakest": 179.58,
+    "strongest": 151.39,
     "spy": 156.01
    },
    {
     "date": "2015-01-23",
-    "weakest": 185.37,
-    "strongest": 152.83,
+    "weakest": 180.23,
+    "strongest": 153.21,
     "spy": 158.6
    },
    {
     "date": "2015-01-30",
-    "weakest": 183.49,
-    "strongest": 149.98,
+    "weakest": 178.4,
+    "strongest": 150.38,
     "spy": 154.33
    },
    {
     "date": "2015-02-06",
-    "weakest": 188.89,
-    "strongest": 154.46,
+    "weakest": 183.65,
+    "strongest": 154.82,
     "spy": 159.05
    },
    {
     "date": "2015-02-13",
-    "weakest": 194.61,
-    "strongest": 157.19,
+    "weakest": 189.2,
+    "strongest": 157.57,
     "spy": 162.32
    },
    {
     "date": "2015-02-20",
-    "weakest": 198.05,
-    "strongest": 157.88,
+    "weakest": 192.61,
+    "strongest": 158.26,
     "spy": 163.45
    },
    {
     "date": "2015-02-27",
-    "weakest": 198.49,
-    "strongest": 158.39,
+    "weakest": 193.07,
+    "strongest": 158.74,
     "spy": 163.0
    },
    {
     "date": "2015-03-06",
-    "weakest": 198.91,
-    "strongest": 156.04,
+    "weakest": 193.56,
+    "strongest": 156.33,
     "spy": 160.56
    },
    {
     "date": "2015-03-13",
-    "weakest": 197.24,
-    "strongest": 156.71,
+    "weakest": 191.84,
+    "strongest": 156.96,
     "spy": 159.26
    },
    {
     "date": "2015-03-20",
-    "weakest": 201.26,
-    "strongest": 161.08,
+    "weakest": 195.78,
+    "strongest": 161.29,
     "spy": 163.53
    },
    {
     "date": "2015-03-27",
-    "weakest": 195.63,
-    "strongest": 159.32,
+    "weakest": 190.3,
+    "strongest": 159.45,
     "spy": 159.9
    },
    {
     "date": "2015-04-02",
-    "weakest": 198.28,
-    "strongest": 161.11,
+    "weakest": 192.94,
+    "strongest": 161.24,
     "spy": 160.45
    },
    {
     "date": "2015-04-10",
-    "weakest": 202.45,
-    "strongest": 162.81,
+    "weakest": 197.02,
+    "strongest": 162.89,
     "spy": 163.25
    },
    {
     "date": "2015-04-17",
-    "weakest": 204.28,
-    "strongest": 161.63,
+    "weakest": 198.9,
+    "strongest": 161.68,
     "spy": 161.62
    },
    {
     "date": "2015-04-24",
-    "weakest": 206.84,
-    "strongest": 163.54,
+    "weakest": 201.4,
+    "strongest": 163.64,
     "spy": 164.5
    },
    {
     "date": "2015-05-01",
-    "weakest": 197.77,
-    "strongest": 160.1,
+    "weakest": 192.58,
+    "strongest": 160.07,
     "spy": 163.78
    },
    {
     "date": "2015-05-08",
-    "weakest": 198.23,
-    "strongest": 160.51,
+    "weakest": 193.15,
+    "strongest": 160.47,
     "spy": 164.47
    },
    {
     "date": "2015-05-15",
-    "weakest": 200.56,
-    "strongest": 161.34,
+    "weakest": 195.54,
+    "strongest": 161.29,
     "spy": 165.11
    },
    {
     "date": "2015-05-22",
-    "weakest": 203.06,
-    "strongest": 162.15,
+    "weakest": 198.01,
+    "strongest": 162.03,
     "spy": 165.54
    },
    {
     "date": "2015-05-29",
-    "weakest": 203.33,
-    "strongest": 160.45,
+    "weakest": 198.27,
+    "strongest": 160.34,
     "spy": 164.1
    },
    {
     "date": "2015-06-05",
-    "weakest": 207.93,
-    "strongest": 162.42,
+    "weakest": 202.77,
+    "strongest": 162.36,
     "spy": 163.04
    },
    {
     "date": "2015-06-12",
-    "weakest": 207.31,
-    "strongest": 162.51,
+    "weakest": 202.19,
+    "strongest": 162.43,
     "spy": 163.22
    },
    {
     "date": "2015-06-19",
-    "weakest": 211.61,
-    "strongest": 164.2,
+    "weakest": 206.44,
+    "strongest": 164.21,
     "spy": 164.64
    },
    {
     "date": "2015-06-26",
-    "weakest": 208.59,
+    "weakest": 203.4,
     "strongest": 163.39,
     "spy": 163.87
    },
    {
     "date": "2015-07-02",
-    "weakest": 201.55,
-    "strongest": 159.68,
+    "weakest": 196.52,
+    "strongest": 159.6,
     "spy": 161.91
    },
    {
     "date": "2015-07-10",
-    "weakest": 201.22,
-    "strongest": 159.16,
+    "weakest": 196.19,
+    "strongest": 159.09,
     "spy": 162.04
    },
    {
     "date": "2015-07-17",
-    "weakest": 205.99,
-    "strongest": 159.11,
+    "weakest": 200.85,
+    "strongest": 159.03,
     "spy": 165.95
    },
    {
     "date": "2015-07-24",
-    "weakest": 195.79,
-    "strongest": 154.1,
+    "weakest": 190.89,
+    "strongest": 154.03,
     "spy": 162.45
    },
    {
     "date": "2015-07-31",
-    "weakest": 196.15,
-    "strongest": 157.47,
+    "weakest": 191.3,
+    "strongest": 157.39,
     "spy": 164.4
    },
    {
     "date": "2015-08-07",
-    "weakest": 189.47,
-    "strongest": 154.66,
+    "weakest": 184.8,
+    "strongest": 154.59,
     "spy": 162.41
    },
    {
     "date": "2015-08-14",
-    "weakest": 190.01,
-    "strongest": 155.87,
+    "weakest": 185.27,
+    "strongest": 155.8,
     "spy": 163.56
    },
    {
     "date": "2015-08-21",
-    "weakest": 181.19,
-    "strongest": 148.28,
+    "weakest": 176.65,
+    "strongest": 148.21,
     "spy": 154.51
    },
    {
     "date": "2015-08-28",
-    "weakest": 186.64,
-    "strongest": 150.29,
+    "weakest": 181.95,
+    "strongest": 150.22,
     "spy": 155.64
    },
    {
     "date": "2015-09-04",
-    "weakest": 182.78,
-    "strongest": 147.37,
+    "weakest": 178.17,
+    "strongest": 147.3,
     "spy": 150.41
    },
    {
     "date": "2015-09-11",
-    "weakest": 186.53,
-    "strongest": 149.16,
+    "weakest": 181.8,
+    "strongest": 149.09,
     "spy": 153.65
    },
    {
     "date": "2015-09-18",
-    "weakest": 190.16,
-    "strongest": 149.04,
+    "weakest": 185.31,
+    "strongest": 148.97,
     "spy": 153.44
    },
    {
     "date": "2015-09-25",
-    "weakest": 172.75,
-    "strongest": 144.83,
+    "weakest": 168.36,
+    "strongest": 144.76,
     "spy": 151.4
    },
    {
     "date": "2015-10-02",
-    "weakest": 171.61,
-    "strongest": 144.71,
+    "weakest": 167.18,
+    "strongest": 144.64,
     "spy": 153.09
    },
    {
     "date": "2015-10-09",
-    "weakest": 180.92,
-    "strongest": 152.91,
+    "weakest": 176.33,
+    "strongest": 152.84,
     "spy": 158.06
    },
    {
     "date": "2015-10-16",
-    "weakest": 179.62,
-    "strongest": 151.66,
+    "weakest": 175.04,
+    "strongest": 151.59,
     "spy": 159.58
    },
    {
     "date": "2015-10-23",
-    "weakest": 176.65,
-    "strongest": 152.7,
+    "weakest": 172.22,
+    "strongest": 152.63,
     "spy": 162.91
    },
    {
     "date": "2015-10-30",
-    "weakest": 178.37,
-    "strongest": 152.87,
+    "weakest": 173.87,
+    "strongest": 152.79,
     "spy": 163.24
    },
    {
     "date": "2015-11-06",
-    "weakest": 189.37,
-    "strongest": 156.31,
+    "weakest": 184.59,
+    "strongest": 156.24,
     "spy": 164.89
    },
    {
     "date": "2015-11-13",
-    "weakest": 181.48,
-    "strongest": 147.92,
+    "weakest": 176.84,
+    "strongest": 147.85,
     "spy": 159.01
    },
    {
     "date": "2015-11-20",
-    "weakest": 184.54,
-    "strongest": 151.85,
+    "weakest": 179.85,
+    "strongest": 151.77,
     "spy": 164.32
    },
    {
     "date": "2015-11-27",
-    "weakest": 193.3,
-    "strongest": 155.19,
+    "weakest": 188.35,
+    "strongest": 155.12,
     "spy": 164.52
    },
    {
     "date": "2015-12-04",
-    "weakest": 188.19,
-    "strongest": 152.87,
+    "weakest": 183.37,
+    "strongest": 152.79,
     "spy": 164.56
    },
    {
     "date": "2015-12-11",
-    "weakest": 178.52,
-    "strongest": 146.61,
+    "weakest": 173.92,
+    "strongest": 146.54,
     "spy": 158.49
    },
    {
     "date": "2015-12-18",
-    "weakest": 180.74,
-    "strongest": 145.88,
+    "weakest": 176.07,
+    "strongest": 145.81,
     "spy": 157.96
    },
    {
     "date": "2015-12-24",
-    "weakest": 188.82,
-    "strongest": 150.96,
+    "weakest": 183.92,
+    "strongest": 150.89,
     "spy": 162.43
    },
    {
     "date": "2015-12-31",
-    "weakest": 185.1,
-    "strongest": 148.86,
+    "weakest": 180.26,
+    "strongest": 148.79,
     "spy": 161.0
    },
    {
     "date": "2016-01-08",
-    "weakest": 163.72,
-    "strongest": 137.9,
+    "weakest": 159.41,
+    "strongest": 137.84,
     "spy": 151.57
    },
    {
     "date": "2016-01-15",
-    "weakest": 152.24,
-    "strongest": 133.78,
+    "weakest": 148.16,
+    "strongest": 133.72,
     "spy": 148.32
    },
    {
     "date": "2016-01-22",
-    "weakest": 156.25,
-    "strongest": 136.77,
+    "weakest": 151.99,
+    "strongest": 136.7,
     "spy": 150.46
    },
    {
     "date": "2016-01-29",
-    "weakest": 153.18,
-    "strongest": 141.05,
+    "weakest": 148.97,
+    "strongest": 140.99,
     "spy": 152.99
    },
    {
     "date": "2016-02-05",
-    "weakest": 145.89,
-    "strongest": 135.97,
+    "weakest": 141.89,
+    "strongest": 135.9,
     "spy": 148.43
    },
    {
     "date": "2016-02-12",
-    "weakest": 140.18,
-    "strongest": 135.4,
+    "weakest": 136.33,
+    "strongest": 135.34,
     "spy": 147.39
    },
    {
     "date": "2016-02-19",
-    "weakest": 149.77,
-    "strongest": 141.1,
+    "weakest": 145.65,
+    "strongest": 141.03,
     "spy": 151.63
    },
    {
     "date": "2016-02-26",
-    "weakest": 154.95,
-    "strongest": 145.04,
+    "weakest": 150.75,
+    "strongest": 144.97,
     "spy": 154.07
    },
    {
     "date": "2016-03-04",
-    "weakest": 165.88,
-    "strongest": 151.27,
+    "weakest": 161.41,
+    "strongest": 151.2,
     "spy": 158.29
    },
    {
     "date": "2016-03-11",
-    "weakest": 168.23,
-    "strongest": 152.73,
+    "weakest": 163.73,
+    "strongest": 152.66,
     "spy": 160.13
    },
    {
     "date": "2016-03-18",
-    "weakest": 167.92,
-    "strongest": 155.63,
+    "weakest": 163.45,
+    "strongest": 155.56,
     "spy": 162.24
    },
    {
     "date": "2016-03-24",
-    "weakest": 164.67,
-    "strongest": 152.32,
+    "weakest": 160.34,
+    "strongest": 152.25,
     "spy": 161.24
    },
    {
     "date": "2016-04-01",
-    "weakest": 172.49,
-    "strongest": 156.52,
+    "weakest": 168.09,
+    "strongest": 156.44,
     "spy": 164.25
    },
    {
     "date": "2016-04-08",
-    "weakest": 174.46,
-    "strongest": 153.17,
+    "weakest": 169.92,
+    "strongest": 153.1,
     "spy": 162.33
    },
    {
     "date": "2016-04-15",
-    "weakest": 180.29,
-    "strongest": 157.43,
+    "weakest": 175.56,
+    "strongest": 157.36,
     "spy": 164.94
    },
    {
     "date": "2016-04-22",
-    "weakest": 185.95,
-    "strongest": 159.95,
+    "weakest": 181.03,
+    "strongest": 159.88,
     "spy": 165.88
    },
    {
     "date": "2016-04-29",
-    "weakest": 180.54,
-    "strongest": 157.62,
+    "weakest": 175.67,
+    "strongest": 157.55,
     "spy": 163.79
    },
    {
     "date": "2016-05-06",
-    "weakest": 170.92,
-    "strongest": 155.83,
+    "weakest": 166.18,
+    "strongest": 155.76,
     "spy": 163.3
    },
    {
     "date": "2016-05-13",
-    "weakest": 167.43,
-    "strongest": 152.8,
+    "weakest": 162.78,
+    "strongest": 152.73,
     "spy": 162.54
    },
    {
     "date": "2016-05-20",
-    "weakest": 172.12,
-    "strongest": 153.48,
+    "weakest": 167.35,
+    "strongest": 153.41,
     "spy": 163.12
    },
    {
     "date": "2016-05-27",
-    "weakest": 179.99,
-    "strongest": 158.1,
+    "weakest": 175.02,
+    "strongest": 158.03,
     "spy": 166.89
    },
    {
     "date": "2016-06-03",
-    "weakest": 183.9,
-    "strongest": 158.89,
+    "weakest": 178.82,
+    "strongest": 158.81,
     "spy": 166.92
    },
    {
     "date": "2016-06-10",
-    "weakest": 182.4,
-    "strongest": 159.17,
+    "weakest": 177.29,
+    "strongest": 159.09,
     "spy": 166.75
    },
    {
     "date": "2016-06-17",
-    "weakest": 179.5,
-    "strongest": 157.51,
+    "weakest": 174.53,
+    "strongest": 157.44,
     "spy": 164.79
    },
    {
     "date": "2016-06-24",
-    "weakest": 176.87,
-    "strongest": 155.17,
+    "weakest": 172.04,
+    "strongest": 155.1,
     "spy": 162.08
    },
    {
     "date": "2016-07-01",
-    "weakest": 184.88,
-    "strongest": 159.34,
+    "weakest": 179.86,
+    "strongest": 159.27,
     "spy": 167.5
    },
    {
     "date": "2016-07-08",
-    "weakest": 188.16,
-    "strongest": 162.35,
+    "weakest": 183.09,
+    "strongest": 162.29,
     "spy": 169.68
    },
    {
     "date": "2016-07-15",
-    "weakest": 190.8,
-    "strongest": 165.19,
+    "weakest": 185.97,
+    "strongest": 165.16,
     "spy": 172.22
    },
    {
     "date": "2016-07-22",
-    "weakest": 190.58,
-    "strongest": 165.94,
+    "weakest": 185.73,
+    "strongest": 165.86,
     "spy": 173.34
    },
    {
     "date": "2016-07-29",
-    "weakest": 193.5,
-    "strongest": 166.63,
+    "weakest": 188.49,
+    "strongest": 166.5,
     "spy": 173.25
    },
    {
     "date": "2016-08-05",
-    "weakest": 198.56,
-    "strongest": 167.53,
+    "weakest": 193.36,
+    "strongest": 167.48,
     "spy": 174.09
    },
    {
     "date": "2016-08-12",
-    "weakest": 201.02,
-    "strongest": 167.7,
+    "weakest": 195.8,
+    "strongest": 167.56,
     "spy": 174.32
    },
    {
     "date": "2016-08-19",
-    "weakest": 204.57,
-    "strongest": 169.17,
+    "weakest": 199.21,
+    "strongest": 168.96,
     "spy": 174.38
    },
    {
     "date": "2016-08-26",
-    "weakest": 201.3,
-    "strongest": 169.03,
+    "weakest": 196.12,
+    "strongest": 168.79,
     "spy": 173.38
    },
    {
     "date": "2016-09-02",
-    "weakest": 202.26,
-    "strongest": 170.32,
+    "weakest": 197.04,
+    "strongest": 170.06,
     "spy": 174.24
    },
    {
     "date": "2016-09-09",
-    "weakest": 200.84,
-    "strongest": 165.84,
+    "weakest": 195.79,
+    "strongest": 165.66,
     "spy": 170.18
    },
    {
     "date": "2016-09-16",
-    "weakest": 203.91,
-    "strongest": 166.86,
+    "weakest": 198.84,
+    "strongest": 166.7,
     "spy": 171.12
    },
    {
     "date": "2016-09-23",
-    "weakest": 215.8,
-    "strongest": 170.27,
+    "weakest": 210.51,
+    "strongest": 170.09,
     "spy": 173.22
    },
    {
     "date": "2016-09-30",
-    "weakest": 219.41,
-    "strongest": 170.52,
+    "weakest": 213.83,
+    "strongest": 170.29,
     "spy": 173.46
    },
    {
     "date": "2016-10-07",
-    "weakest": 217.58,
-    "strongest": 169.48,
+    "weakest": 211.84,
+    "strongest": 169.28,
     "spy": 172.45
    },
    {
     "date": "2016-10-14",
-    "weakest": 208.13,
-    "strongest": 167.08,
+    "weakest": 202.54,
+    "strongest": 166.91,
     "spy": 170.91
    },
    {
     "date": "2016-10-21",
-    "weakest": 211.18,
-    "strongest": 166.72,
+    "weakest": 205.52,
+    "strongest": 166.49,
     "spy": 171.6
    },
    {
     "date": "2016-10-28",
-    "weakest": 200.23,
-    "strongest": 164.64,
+    "weakest": 194.95,
+    "strongest": 164.43,
     "spy": 170.45
    },
    {
     "date": "2016-11-04",
-    "weakest": 194.12,
-    "strongest": 161.99,
+    "weakest": 188.83,
+    "strongest": 161.73,
     "spy": 167.25
    },
    {
     "date": "2016-11-11",
-    "weakest": 217.64,
-    "strongest": 176.2,
+    "weakest": 211.94,
+    "strongest": 176.13,
     "spy": 173.56
    },
    {
     "date": "2016-11-18",
-    "weakest": 223.07,
-    "strongest": 179.83,
+    "weakest": 217.09,
+    "strongest": 179.76,
     "spy": 175.23
    },
    {
     "date": "2016-11-25",
-    "weakest": 227.79,
-    "strongest": 184.09,
+    "weakest": 221.71,
+    "strongest": 184.0,
     "spy": 177.65
    },
    {
     "date": "2016-12-02",
-    "weakest": 220.36,
+    "weakest": 214.4,
     "strongest": 180.08,
     "spy": 176.18
    },
    {
     "date": "2016-12-09",
-    "weakest": 230.37,
-    "strongest": 188.27,
+    "weakest": 224.1,
+    "strongest": 188.26,
     "spy": 181.65
    },
    {
     "date": "2016-12-16",
-    "weakest": 226.66,
-    "strongest": 185.12,
+    "weakest": 220.52,
+    "strongest": 185.11,
     "spy": 181.54
    },
    {
     "date": "2016-12-23",
-    "weakest": 225.82,
-    "strongest": 185.12,
+    "weakest": 219.78,
+    "strongest": 185.18,
     "spy": 182.08
    },
    {
     "date": "2016-12-30",
-    "weakest": 220.29,
-    "strongest": 183.53,
+    "weakest": 214.53,
+    "strongest": 183.6,
     "spy": 180.32
    },
    {
     "date": "2017-01-06",
-    "weakest": 229.62,
-    "strongest": 184.36,
+    "weakest": 223.55,
+    "strongest": 184.41,
     "spy": 183.29
    },
    {
     "date": "2017-01-13",
-    "weakest": 231.8,
-    "strongest": 184.78,
+    "weakest": 225.78,
+    "strongest": 184.79,
     "spy": 183.16
    },
    {
     "date": "2017-01-20",
-    "weakest": 226.94,
-    "strongest": 182.8,
+    "weakest": 221.02,
+    "strongest": 182.75,
     "spy": 182.91
    },
    {
     "date": "2017-01-27",
-    "weakest": 230.37,
-    "strongest": 185.1,
+    "weakest": 224.44,
+    "strongest": 184.95,
     "spy": 184.71
    },
    {
     "date": "2017-02-03",
-    "weakest": 233.9,
-    "strongest": 184.66,
+    "weakest": 227.71,
+    "strongest": 184.54,
     "spy": 185.01
    },
    {
     "date": "2017-02-10",
-    "weakest": 236.64,
-    "strongest": 187.16,
+    "weakest": 230.39,
+    "strongest": 187.04,
     "spy": 186.76
    },
    {
     "date": "2017-02-17",
-    "weakest": 238.81,
-    "strongest": 188.43,
+    "weakest": 232.64,
+    "strongest": 188.3,
     "spy": 189.64
    },
    {
     "date": "2017-02-24",
-    "weakest": 233.57,
-    "strongest": 188.16,
+    "weakest": 227.5,
+    "strongest": 188.06,
     "spy": 190.98
    },
    {
     "date": "2017-03-03",
-    "weakest": 237.49,
-    "strongest": 187.03,
+    "weakest": 231.32,
+    "strongest": 186.87,
     "spy": 192.33
    },
    {
     "date": "2017-03-10",
-    "weakest": 231.56,
-    "strongest": 185.91,
+    "weakest": 225.74,
+    "strongest": 185.71,
     "spy": 191.74
    },
    {
     "date": "2017-03-17",
-    "weakest": 234.37,
-    "strongest": 188.68,
+    "weakest": 228.65,
+    "strongest": 188.51,
     "spy": 192.04
    },
    {
     "date": "2017-03-24",
-    "weakest": 230.63,
-    "strongest": 185.1,
+    "weakest": 225.13,
+    "strongest": 184.96,
     "spy": 189.47
    },
    {
     "date": "2017-03-31",
-    "weakest": 240.04,
-    "strongest": 188.84,
+    "weakest": 234.53,
+    "strongest": 188.7,
     "spy": 191.0
    },
    {
     "date": "2017-04-07",
-    "weakest": 233.73,
-    "strongest": 185.92,
+    "weakest": 228.34,
+    "strongest": 185.56,
     "spy": 190.56
    },
    {
     "date": "2017-04-13",
-    "weakest": 229.88,
-    "strongest": 183.36,
+    "weakest": 224.58,
+    "strongest": 183.04,
     "spy": 188.38
    },
    {
     "date": "2017-04-21",
-    "weakest": 230.07,
-    "strongest": 188.06,
+    "weakest": 224.78,
+    "strongest": 187.76,
     "spy": 190.06
    },
    {
     "date": "2017-04-28",
-    "weakest": 233.41,
-    "strongest": 191.9,
+    "weakest": 228.0,
+    "strongest": 191.69,
     "spy": 192.89
    },
    {
     "date": "2017-05-05",
-    "weakest": 229.23,
-    "strongest": 193.09,
+    "weakest": 223.9,
+    "strongest": 192.88,
     "spy": 194.21
    },
    {
     "date": "2017-05-12",
-    "weakest": 229.53,
-    "strongest": 191.25,
+    "weakest": 224.36,
+    "strongest": 191.07,
     "spy": 193.62
    },
    {
     "date": "2017-05-19",
-    "weakest": 227.51,
-    "strongest": 188.23,
+    "weakest": 222.22,
+    "strongest": 188.06,
     "spy": 193.08
    },
    {
     "date": "2017-05-26",
-    "weakest": 227.83,
-    "strongest": 190.15,
+    "weakest": 222.49,
+    "strongest": 190.31,
     "spy": 195.83
    },
    {
     "date": "2017-06-02",
-    "weakest": 230.86,
-    "strongest": 194.23,
+    "weakest": 225.59,
+    "strongest": 194.55,
     "spy": 197.83
    },
    {
     "date": "2017-06-09",
-    "weakest": 230.29,
-    "strongest": 194.56,
+    "weakest": 224.82,
+    "strongest": 194.9,
     "spy": 197.21
    },
    {
     "date": "2017-06-16",
-    "weakest": 227.88,
-    "strongest": 192.71,
+    "weakest": 222.58,
+    "strongest": 193.1,
     "spy": 197.55
    },
    {
     "date": "2017-06-23",
-    "weakest": 236.35,
-    "strongest": 193.36,
+    "weakest": 230.92,
+    "strongest": 193.92,
     "spy": 197.94
    },
    {
     "date": "2017-06-30",
-    "weakest": 237.39,
-    "strongest": 194.5,
+    "weakest": 231.93,
+    "strongest": 194.96,
     "spy": 196.86
    },
    {
     "date": "2017-07-07",
-    "weakest": 235.62,
-    "strongest": 194.27,
+    "weakest": 230.2,
+    "strongest": 194.75,
     "spy": 197.11
    },
    {
     "date": "2017-07-14",
-    "weakest": 241.49,
-    "strongest": 195.56,
+    "weakest": 236.13,
+    "strongest": 196.07,
     "spy": 199.92
    },
    {
     "date": "2017-07-21",
-    "weakest": 241.75,
-    "strongest": 195.99,
+    "weakest": 236.64,
+    "strongest": 196.51,
     "spy": 201.0
    },
    {
     "date": "2017-07-28",
-    "weakest": 241.07,
-    "strongest": 195.28,
+    "weakest": 236.04,
+    "strongest": 195.76,
     "spy": 201.02
    },
    {
     "date": "2017-08-04",
-    "weakest": 233.41,
-    "strongest": 193.76,
+    "weakest": 228.47,
+    "strongest": 194.2,
     "spy": 201.43
    },
    {
     "date": "2017-08-11",
-    "weakest": 225.59,
-    "strongest": 190.05,
+    "weakest": 220.88,
+    "strongest": 190.59,
     "spy": 198.75
    },
    {
     "date": "2017-08-18",
-    "weakest": 223.79,
-    "strongest": 186.51,
+    "weakest": 219.08,
+    "strongest": 187.08,
     "spy": 197.6
    },
    {
     "date": "2017-08-25",
-    "weakest": 229.58,
-    "strongest": 188.55,
+    "weakest": 224.57,
+    "strongest": 189.11,
     "spy": 199.11
    },
    {
     "date": "2017-09-01",
-    "weakest": 238.66,
-    "strongest": 193.37,
+    "weakest": 233.49,
+    "strongest": 194.0,
     "spy": 201.78
    },
    {
     "date": "2017-09-08",
-    "weakest": 240.55,
-    "strongest": 192.56,
+    "weakest": 235.49,
+    "strongest": 193.16,
     "spy": 200.75
    },
    {
     "date": "2017-09-15",
-    "weakest": 246.99,
-    "strongest": 197.22,
+    "weakest": 241.89,
+    "strongest": 197.87,
     "spy": 203.89
    },
    {
     "date": "2017-09-22",
-    "weakest": 248.44,
-    "strongest": 198.74,
+    "weakest": 243.48,
+    "strongest": 199.44,
     "spy": 204.09
    },
    {
     "date": "2017-09-29",
-    "weakest": 254.86,
-    "strongest": 203.81,
+    "weakest": 249.97,
+    "strongest": 204.49,
     "spy": 205.55
    },
    {
     "date": "2017-10-06",
-    "weakest": 259.71,
-    "strongest": 206.76,
+    "weakest": 255.05,
+    "strongest": 207.46,
     "spy": 208.12
    },
    {
     "date": "2017-10-13",
-    "weakest": 256.33,
-    "strongest": 205.42,
+    "weakest": 251.18,
+    "strongest": 206.1,
     "spy": 208.6
    },
    {
     "date": "2017-10-20",
-    "weakest": 253.8,
-    "strongest": 207.72,
+    "weakest": 248.2,
+    "strongest": 208.36,
     "spy": 210.37
    },
    {
     "date": "2017-10-27",
-    "weakest": 248.77,
-    "strongest": 208.91,
+    "weakest": 243.23,
+    "strongest": 209.65,
     "spy": 210.86
    },
    {
     "date": "2017-11-03",
-    "weakest": 250.48,
-    "strongest": 207.32,
+    "weakest": 245.21,
+    "strongest": 208.05,
     "spy": 211.46
    },
    {
     "date": "2017-11-10",
-    "weakest": 251.96,
-    "strongest": 204.99,
+    "weakest": 246.57,
+    "strongest": 205.7,
     "spy": 211.17
    },
    {
     "date": "2017-11-17",
-    "weakest": 252.83,
-    "strongest": 208.85,
+    "weakest": 247.69,
+    "strongest": 209.58,
     "spy": 210.98
    },
    {
     "date": "2017-11-24",
-    "weakest": 258.67,
-    "strongest": 211.92,
+    "weakest": 253.54,
+    "strongest": 212.65,
     "spy": 213.02
    },
    {
     "date": "2017-12-01",
-    "weakest": 259.35,
-    "strongest": 215.35,
+    "weakest": 254.36,
+    "strongest": 216.09,
     "spy": 216.38
    },
    {
     "date": "2017-12-08",
-    "weakest": 256.29,
-    "strongest": 214.85,
+    "weakest": 251.37,
+    "strongest": 215.61,
     "spy": 217.24
    },
    {
     "date": "2017-12-15",
-    "weakest": 256.78,
-    "strongest": 216.05,
+    "weakest": 251.88,
+    "strongest": 216.84,
     "spy": 219.17
    },
    {
     "date": "2017-12-22",
-    "weakest": 264.55,
-    "strongest": 217.75,
+    "weakest": 259.4,
+    "strongest": 218.48,
     "spy": 219.99
    },
    {
     "date": "2017-12-29",
-    "weakest": 265.02,
-    "strongest": 216.77,
+    "weakest": 259.69,
+    "strongest": 217.48,
     "spy": 219.46
    },
    {
     "date": "2018-01-05",
-    "weakest": 276.09,
-    "strongest": 220.95,
+    "weakest": 270.58,
+    "strongest": 221.63,
     "spy": 224.85
    },
    {
     "date": "2018-01-12",
-    "weakest": 283.83,
-    "strongest": 223.97,
+    "weakest": 278.18,
+    "strongest": 224.67,
     "spy": 228.55
    },
    {
     "date": "2018-01-19",
-    "weakest": 281.41,
-    "strongest": 225.93,
+    "weakest": 275.86,
+    "strongest": 226.59,
     "spy": 230.6
    },
    {
     "date": "2018-01-26",
-    "weakest": 285.33,
-    "strongest": 227.19,
+    "weakest": 279.61,
+    "strongest": 227.86,
     "spy": 235.68
    },
    {
     "date": "2018-02-02",
-    "weakest": 268.38,
-    "strongest": 217.43,
+    "weakest": 262.95,
+    "strongest": 218.07,
     "spy": 226.52
    },
    {
     "date": "2018-02-09",
-    "weakest": 256.01,
-    "strongest": 209.41,
+    "weakest": 251.02,
+    "strongest": 210.03,
     "spy": 215.05
    },
    {
     "date": "2018-02-16",
-    "weakest": 272.12,
-    "strongest": 217.65,
+    "weakest": 266.84,
+    "strongest": 218.27,
     "spy": 224.6
    },
    {
     "date": "2018-02-23",
-    "weakest": 274.75,
-    "strongest": 217.74,
+    "weakest": 269.31,
+    "strongest": 218.39,
     "spy": 225.91
    },
    {
     "date": "2018-03-02",
-    "weakest": 274.69,
-    "strongest": 214.37,
+    "weakest": 269.43,
+    "strongest": 215.02,
     "spy": 221.28
    },
    {
     "date": "2018-03-09",
-    "weakest": 285.88,
-    "strongest": 222.99,
+    "weakest": 280.85,
+    "strongest": 223.66,
     "spy": 229.34
    },
    {
     "date": "2018-03-16",
-    "weakest": 283.1,
-    "strongest": 222.41,
+    "weakest": 278.11,
+    "strongest": 223.08,
     "spy": 226.4
    },
    {
     "date": "2018-03-23",
-    "weakest": 272.99,
-    "strongest": 211.69,
+    "weakest": 268.51,
+    "strongest": 212.31,
     "spy": 213.06
    },
    {
     "date": "2018-03-29",
-    "weakest": 271.01,
-    "strongest": 215.52,
+    "weakest": 266.43,
+    "strongest": 216.14,
     "spy": 217.27
    },
    {
     "date": "2018-04-06",
-    "weakest": 266.18,
-    "strongest": 214.24,
+    "weakest": 261.77,
+    "strongest": 214.87,
     "spy": 214.44
    },
    {
     "date": "2018-04-13",
-    "weakest": 279.63,
-    "strongest": 218.16,
+    "weakest": 275.07,
+    "strongest": 218.8,
     "spy": 218.93
    },
    {
     "date": "2018-04-20",
-    "weakest": 283.06,
-    "strongest": 218.92,
+    "weakest": 278.32,
+    "strongest": 219.59,
     "spy": 220.13
    },
    {
     "date": "2018-04-27",
-    "weakest": 280.94,
-    "strongest": 217.64,
+    "weakest": 276.2,
+    "strongest": 218.34,
     "spy": 220.09
    },
    {
     "date": "2018-05-04",
-    "weakest": 282.56,
-    "strongest": 218.9,
+    "weakest": 277.72,
+    "strongest": 219.58,
     "spy": 219.64
    },
    {
     "date": "2018-05-11",
-    "weakest": 289.22,
-    "strongest": 222.22,
+    "weakest": 284.18,
+    "strongest": 222.98,
     "spy": 225.28
    },
    {
     "date": "2018-05-18",
-    "weakest": 296.83,
-    "strongest": 224.91,
+    "weakest": 291.77,
+    "strongest": 225.67,
     "spy": 224.03
    },
    {
     "date": "2018-05-25",
-    "weakest": 291.57,
-    "strongest": 226.61,
+    "weakest": 286.67,
+    "strongest": 227.37,
     "spy": 224.71
    },
    {
     "date": "2018-06-01",
-    "weakest": 297.1,
-    "strongest": 228.96,
+    "weakest": 292.34,
+    "strongest": 229.68,
     "spy": 225.9
    },
    {
     "date": "2018-06-08",
-    "weakest": 299.7,
-    "strongest": 233.71,
+    "weakest": 295.22,
+    "strongest": 234.54,
     "spy": 229.69
    },
    {
     "date": "2018-06-15",
-    "weakest": 304.07,
-    "strongest": 234.95,
+    "weakest": 299.73,
+    "strongest": 235.79,
     "spy": 229.84
    },
    {
     "date": "2018-06-22",
-    "weakest": 305.84,
-    "strongest": 234.75,
+    "weakest": 301.13,
+    "strongest": 235.67,
     "spy": 227.86
    },
    {
     "date": "2018-06-29",
-    "weakest": 297.26,
-    "strongest": 230.07,
+    "weakest": 292.35,
+    "strongest": 230.9,
     "spy": 224.99
    },
    {
     "date": "2018-07-06",
-    "weakest": 308.89,
-    "strongest": 235.39,
+    "weakest": 303.81,
+    "strongest": 236.23,
     "spy": 228.43
    },
    {
     "date": "2018-07-13",
-    "weakest": 308.88,
-    "strongest": 236.16,
+    "weakest": 303.68,
+    "strongest": 237.0,
     "spy": 231.88
    },
    {
     "date": "2018-07-20",
-    "weakest": 306.09,
-    "strongest": 237.45,
+    "weakest": 300.87,
+    "strongest": 238.3,
     "spy": 231.96
    },
    {
     "date": "2018-07-27",
-    "weakest": 295.32,
-    "strongest": 234.41,
+    "weakest": 290.44,
+    "strongest": 235.25,
     "spy": 233.4
    },
    {
     "date": "2018-08-03",
-    "weakest": 295.58,
-    "strongest": 237.47,
+    "weakest": 290.47,
+    "strongest": 238.32,
     "spy": 235.21
    },
    {
     "date": "2018-08-10",
-    "weakest": 301.82,
-    "strongest": 239.66,
+    "weakest": 296.5,
+    "strongest": 240.52,
     "spy": 234.85
    },
    {
     "date": "2018-08-17",
-    "weakest": 296.45,
-    "strongest": 241.13,
+    "weakest": 291.33,
+    "strongest": 241.99,
     "spy": 236.42
    },
    {
     "date": "2018-08-24",
-    "weakest": 308.1,
-    "strongest": 244.94,
+    "weakest": 302.96,
+    "strongest": 245.81,
     "spy": 238.45
    },
    {
     "date": "2018-08-31",
-    "weakest": 317.99,
-    "strongest": 246.91,
+    "weakest": 312.77,
+    "strongest": 247.79,
     "spy": 240.78
    },
    {
     "date": "2018-09-07",
-    "weakest": 309.15,
-    "strongest": 244.61,
+    "weakest": 304.13,
+    "strongest": 245.48,
     "spy": 238.53
    },
    {
     "date": "2018-09-14",
-    "weakest": 308.29,
-    "strongest": 246.9,
+    "weakest": 303.08,
+    "strongest": 247.79,
     "spy": 241.25
    },
    {
     "date": "2018-09-21",
-    "weakest": 311.07,
-    "strongest": 245.7,
+    "weakest": 305.89,
+    "strongest": 246.58,
     "spy": 243.26
    },
    {
     "date": "2018-09-28",
-    "weakest": 314.42,
-    "strongest": 244.48,
+    "weakest": 309.16,
+    "strongest": 245.35,
     "spy": 242.21
    },
    {
     "date": "2018-10-05",
-    "weakest": 303.08,
-    "strongest": 235.05,
+    "weakest": 298.06,
+    "strongest": 235.89,
     "spy": 239.79
    },
    {
     "date": "2018-10-12",
-    "weakest": 288.65,
-    "strongest": 223.89,
+    "weakest": 283.86,
+    "strongest": 224.69,
     "spy": 229.9
    },
    {
     "date": "2018-10-19",
-    "weakest": 287.22,
-    "strongest": 222.35,
+    "weakest": 282.42,
+    "strongest": 223.15,
     "spy": 230.15
    },
    {
     "date": "2018-10-26",
-    "weakest": 270.47,
-    "strongest": 215.98,
+    "weakest": 265.55,
+    "strongest": 216.75,
     "spy": 221.05
    },
    {
     "date": "2018-11-02",
-    "weakest": 284.72,
-    "strongest": 226.39,
+    "weakest": 278.82,
+    "strongest": 227.2,
     "spy": 226.52
    },
    {
     "date": "2018-11-09",
-    "weakest": 281.97,
-    "strongest": 226.98,
+    "weakest": 275.94,
+    "strongest": 227.79,
     "spy": 231.41
    },
    {
     "date": "2018-11-16",
-    "weakest": 274.46,
-    "strongest": 224.06,
+    "weakest": 268.63,
+    "strongest": 224.86,
     "spy": 228.05
    },
    {
     "date": "2018-11-23",
-    "weakest": 268.42,
-    "strongest": 218.51,
+    "weakest": 262.73,
+    "strongest": 219.29,
     "spy": 219.32
    },
    {
     "date": "2018-11-30",
-    "weakest": 274.4,
-    "strongest": 225.31,
+    "weakest": 268.62,
+    "strongest": 226.12,
     "spy": 229.65
    },
    {
     "date": "2018-12-07",
-    "weakest": 262.62,
-    "strongest": 211.4,
+    "weakest": 257.38,
+    "strongest": 212.15,
     "spy": 219.59
    },
    {
     "date": "2018-12-14",
-    "weakest": 253.15,
-    "strongest": 206.63,
+    "weakest": 248.14,
+    "strongest": 207.37,
     "spy": 217.0
    },
    {
     "date": "2018-12-21",
-    "weakest": 220.69,
-    "strongest": 191.82,
+    "weakest": 216.04,
+    "strongest": 192.51,
     "spy": 201.71
    },
    {
     "date": "2018-12-28",
-    "weakest": 233.6,
-    "strongest": 199.34,
+    "weakest": 228.61,
+    "strongest": 200.05,
     "spy": 207.61
    },
    {
     "date": "2019-01-04",
-    "weakest": 248.81,
-    "strongest": 204.45,
+    "weakest": 243.76,
+    "strongest": 205.18,
     "spy": 211.5
    },
    {
     "date": "2019-01-11",
-    "weakest": 264.39,
-    "strongest": 213.73,
+    "weakest": 259.22,
+    "strongest": 214.5,
     "spy": 217.02
    },
    {
     "date": "2019-01-18",
-    "weakest": 267.19,
-    "strongest": 218.91,
+    "weakest": 261.74,
+    "strongest": 219.7,
     "spy": 223.29
    },
    {
     "date": "2019-01-25",
-    "weakest": 267.43,
-    "strongest": 219.39,
+    "weakest": 262.09,
+    "strongest": 220.18,
     "spy": 222.72
    },
    {
     "date": "2019-02-01",
-    "weakest": 272.51,
-    "strongest": 222.39,
+    "weakest": 267.16,
+    "strongest": 223.18,
     "spy": 226.31
    },
    {
     "date": "2019-02-08",
-    "weakest": 272.24,
-    "strongest": 222.61,
+    "weakest": 266.97,
+    "strongest": 223.41,
     "spy": 226.65
    },
    {
     "date": "2019-02-15",
-    "weakest": 285.7,
-    "strongest": 232.1,
+    "weakest": 280.29,
+    "strongest": 232.93,
     "spy": 232.43
    },
    {
     "date": "2019-02-22",
-    "weakest": 290.77,
-    "strongest": 235.17,
+    "weakest": 285.27,
+    "strongest": 236.01,
     "spy": 233.92
    },
    {
     "date": "2019-03-01",
-    "weakest": 293.91,
-    "strongest": 234.96,
+    "weakest": 288.93,
+    "strongest": 235.8,
     "spy": 234.99
    },
    {
     "date": "2019-03-08",
-    "weakest": 279.38,
-    "strongest": 226.31,
+    "weakest": 274.64,
+    "strongest": 227.11,
     "spy": 230.0
    },
    {
     "date": "2019-03-15",
-    "weakest": 290.02,
-    "strongest": 229.17,
+    "weakest": 285.52,
+    "strongest": 229.99,
     "spy": 236.77
    },
    {
     "date": "2019-03-22",
-    "weakest": 284.96,
-    "strongest": 222.92,
+    "weakest": 280.63,
+    "strongest": 223.72,
     "spy": 235.04
    },
    {
     "date": "2019-03-29",
-    "weakest": 287.04,
-    "strongest": 229.12,
+    "weakest": 282.78,
+    "strongest": 229.94,
     "spy": 237.76
    },
    {
     "date": "2019-04-05",
-    "weakest": 298.0,
-    "strongest": 235.54,
+    "weakest": 293.53,
+    "strongest": 236.38,
     "spy": 242.89
    },
    {
     "date": "2019-04-12",
-    "weakest": 292.89,
-    "strongest": 237.14,
+    "weakest": 288.17,
+    "strongest": 237.99,
     "spy": 244.22
    },
    {
     "date": "2019-04-18",
-    "weakest": 284.47,
-    "strongest": 236.54,
+    "weakest": 279.67,
+    "strongest": 237.39,
     "spy": 244.11
    },
    {
     "date": "2019-04-26",
-    "weakest": 292.8,
-    "strongest": 237.88,
+    "weakest": 287.91,
+    "strongest": 238.73,
     "spy": 246.96
    },
    {
     "date": "2019-05-03",
-    "weakest": 294.81,
-    "strongest": 238.56,
+    "weakest": 290.04,
+    "strongest": 239.42,
     "spy": 247.48
    },
    {
     "date": "2019-05-10",
-    "weakest": 289.52,
-    "strongest": 232.64,
+    "weakest": 284.8,
+    "strongest": 233.48,
     "spy": 242.49
    },
    {
     "date": "2019-05-17",
-    "weakest": 282.67,
-    "strongest": 226.52,
+    "weakest": 277.94,
+    "strongest": 227.33,
     "spy": 240.59
    },
    {
     "date": "2019-05-24",
-    "weakest": 274.09,
-    "strongest": 223.24,
+    "weakest": 269.52,
+    "strongest": 224.04,
     "spy": 238.01
    },
    {
     "date": "2019-05-31",
-    "weakest": 264.0,
-    "strongest": 215.43,
+    "weakest": 259.8,
+    "strongest": 216.2,
     "spy": 231.69
    },
    {
     "date": "2019-06-07",
-    "weakest": 266.63,
-    "strongest": 224.06,
+    "weakest": 262.38,
+    "strongest": 224.86,
     "spy": 242.11
    },
    {
     "date": "2019-06-14",
-    "weakest": 263.42,
-    "strongest": 225.81,
+    "weakest": 259.12,
+    "strongest": 226.61,
     "spy": 243.47
    },
    {
     "date": "2019-06-21",
-    "weakest": 273.59,
-    "strongest": 229.81,
+    "weakest": 269.17,
+    "strongest": 230.64,
     "spy": 248.66
    },
    {
     "date": "2019-06-28",
-    "weakest": 277.56,
-    "strongest": 233.16,
+    "weakest": 272.75,
+    "strongest": 233.99,
     "spy": 247.81
    },
    {
     "date": "2019-07-05",
-    "weakest": 278.56,
-    "strongest": 233.98,
+    "weakest": 273.72,
+    "strongest": 234.92,
     "spy": 252.43
    },
    {
     "date": "2019-07-12",
-    "weakest": 277.9,
-    "strongest": 234.3,
+    "weakest": 273.08,
+    "strongest": 235.23,
     "spy": 254.28
    },
    {
     "date": "2019-07-19",
-    "weakest": 270.72,
-    "strongest": 232.74,
+    "weakest": 266.02,
+    "strongest": 233.68,
     "spy": 251.34
    },
    {
     "date": "2019-07-26",
-    "weakest": 271.77,
-    "strongest": 237.41,
+    "weakest": 267.05,
+    "strongest": 238.39,
     "spy": 255.43
    },
    {
     "date": "2019-08-02",
-    "weakest": 262.04,
-    "strongest": 229.66,
+    "weakest": 257.49,
+    "strongest": 230.48,
     "spy": 247.49
    },
    {
     "date": "2019-08-09",
-    "weakest": 260.81,
-    "strongest": 226.65,
+    "weakest": 256.28,
+    "strongest": 227.49,
     "spy": 246.65
    },
    {
     "date": "2019-08-16",
-    "weakest": 256.38,
-    "strongest": 222.58,
+    "weakest": 251.93,
+    "strongest": 223.43,
     "spy": 244.3
    },
    {
     "date": "2019-08-23",
-    "weakest": 251.79,
-    "strongest": 218.02,
+    "weakest": 247.42,
+    "strongest": 218.98,
     "spy": 240.92
    },
    {
     "date": "2019-08-30",
-    "weakest": 256.21,
-    "strongest": 225.38,
+    "weakest": 251.76,
+    "strongest": 226.41,
     "spy": 247.35
    },
    {
     "date": "2019-09-06",
-    "weakest": 259.41,
-    "strongest": 228.81,
+    "weakest": 254.9,
+    "strongest": 229.83,
     "spy": 252.08
    },
    {
     "date": "2019-09-13",
-    "weakest": 272.98,
-    "strongest": 238.41,
+    "weakest": 268.24,
+    "strongest": 239.47,
     "spy": 254.66
    },
    {
     "date": "2019-09-20",
-    "weakest": 271.99,
-    "strongest": 235.46,
+    "weakest": 267.27,
+    "strongest": 236.51,
     "spy": 253.44
    },
    {
     "date": "2019-09-27",
-    "weakest": 255.16,
-    "strongest": 231.8,
+    "weakest": 250.73,
+    "strongest": 232.63,
     "spy": 251.0
    },
    {
     "date": "2019-10-04",
-    "weakest": 251.3,
-    "strongest": 228.98,
+    "weakest": 246.94,
+    "strongest": 229.87,
     "spy": 250.1
    },
    {
     "date": "2019-10-11",
-    "weakest": 248.74,
-    "strongest": 231.41,
+    "weakest": 244.43,
+    "strongest": 232.33,
     "spy": 251.74
    },
    {
     "date": "2019-10-18",
-    "weakest": 254.96,
-    "strongest": 232.98,
+    "weakest": 250.53,
+    "strongest": 233.96,
     "spy": 253.18
    },
    {
     "date": "2019-10-25",
-    "weakest": 260.3,
-    "strongest": 238.84,
+    "weakest": 255.78,
+    "strongest": 239.84,
     "spy": 256.26
    },
    {
     "date": "2019-11-01",
-    "weakest": 268.89,
-    "strongest": 241.43,
+    "weakest": 264.22,
+    "strongest": 242.41,
     "spy": 260.12
    },
    {
     "date": "2019-11-08",
-    "weakest": 273.54,
-    "strongest": 243.34,
+    "weakest": 268.79,
+    "strongest": 244.31,
     "spy": 262.5
    },
    {
     "date": "2019-11-15",
-    "weakest": 272.16,
-    "strongest": 244.08,
+    "weakest": 267.44,
+    "strongest": 245.04,
     "spy": 264.92
    },
    {
     "date": "2019-11-22",
-    "weakest": 276.07,
-    "strongest": 241.27,
+    "weakest": 271.28,
+    "strongest": 242.22,
     "spy": 264.22
    },
    {
     "date": "2019-11-29",
-    "weakest": 286.36,
-    "strongest": 245.49,
+    "weakest": 281.39,
+    "strongest": 246.5,
     "spy": 267.06
    },
    {
     "date": "2019-12-06",
-    "weakest": 288.22,
-    "strongest": 246.91,
+    "weakest": 283.21,
+    "strongest": 247.91,
     "spy": 267.54
    },
    {
     "date": "2019-12-13",
-    "weakest": 290.28,
-    "strongest": 249.65,
+    "weakest": 285.24,
+    "strongest": 250.66,
     "spy": 269.62
    },
    {
     "date": "2019-12-20",
-    "weakest": 296.82,
-    "strongest": 255.3,
+    "weakest": 291.67,
+    "strongest": 256.33,
     "spy": 273.86
    },
    {
     "date": "2019-12-27",
-    "weakest": 300.36,
-    "strongest": 255.47,
+    "weakest": 295.14,
+    "strongest": 256.5,
     "spy": 275.68
    },
    {
     "date": "2020-01-03",
-    "weakest": 300.43,
-    "strongest": 254.95,
+    "weakest": 295.22,
+    "strongest": 256.01,
     "spy": 275.29
    },
    {
     "date": "2020-01-10",
-    "weakest": 304.85,
-    "strongest": 254.66,
+    "weakest": 299.56,
+    "strongest": 255.71,
     "spy": 278.11
    },
    {
     "date": "2020-01-17",
-    "weakest": 314.79,
-    "strongest": 259.93,
+    "weakest": 309.32,
+    "strongest": 260.97,
     "spy": 283.44
    },
    {
     "date": "2020-01-24",
-    "weakest": 306.15,
-    "strongest": 254.51,
+    "weakest": 300.84,
+    "strongest": 255.48,
     "spy": 280.72
    },
    {
     "date": "2020-01-31",
-    "weakest": 294.16,
-    "strongest": 244.62,
+    "weakest": 289.06,
+    "strongest": 245.54,
     "spy": 274.71
    },
    {
     "date": "2020-02-07",
-    "weakest": 304.21,
-    "strongest": 249.47,
+    "weakest": 298.93,
+    "strongest": 250.36,
     "spy": 283.65
    },
    {
     "date": "2020-02-14",
-    "weakest": 310.77,
-    "strongest": 254.34,
+    "weakest": 305.37,
+    "strongest": 255.33,
     "spy": 288.26
    },
    {
     "date": "2020-02-21",
-    "weakest": 314.99,
-    "strongest": 251.86,
+    "weakest": 309.52,
+    "strongest": 252.83,
     "spy": 284.75
    },
    {
     "date": "2020-02-28",
-    "weakest": 284.05,
-    "strongest": 223.41,
+    "weakest": 279.12,
+    "strongest": 224.27,
     "spy": 252.96
    },
    {
     "date": "2020-03-06",
-    "weakest": 275.44,
-    "strongest": 217.82,
+    "weakest": 270.66,
+    "strongest": 218.56,
     "spy": 253.99
    },
    {
     "date": "2020-03-13",
-    "weakest": 220.97,
-    "strongest": 185.37,
+    "weakest": 217.14,
+    "strongest": 185.93,
     "spy": 229.96
    },
    {
     "date": "2020-03-20",
-    "weakest": 195.54,
-    "strongest": 156.95,
+    "weakest": 192.15,
+    "strongest": 157.39,
     "spy": 196.51
    },
    {
     "date": "2020-03-27",
-    "weakest": 222.63,
-    "strongest": 176.45,
+    "weakest": 218.77,
+    "strongest": 177.12,
     "spy": 217.66
    },
    {
     "date": "2020-04-03",
-    "weakest": 210.24,
-    "strongest": 167.58,
+    "weakest": 206.59,
+    "strongest": 168.05,
     "spy": 213.17
    },
    {
     "date": "2020-04-09",
-    "weakest": 245.82,
-    "strongest": 198.33,
+    "weakest": 241.55,
+    "strongest": 198.96,
     "spy": 238.94
    },
    {
     "date": "2020-04-17",
-    "weakest": 257.9,
-    "strongest": 198.39,
+    "weakest": 253.42,
+    "strongest": 199.19,
     "spy": 246.19
    },
    {
     "date": "2020-04-24",
-    "weakest": 266.42,
-    "strongest": 198.6,
+    "weakest": 261.79,
+    "strongest": 199.34,
     "spy": 243.04
    },
    {
     "date": "2020-05-01",
-    "weakest": 269.19,
-    "strongest": 206.89,
+    "weakest": 264.51,
+    "strongest": 207.63,
     "spy": 242.88
    },
    {
     "date": "2020-05-08",
-    "weakest": 291.19,
-    "strongest": 217.7,
+    "weakest": 286.14,
+    "strongest": 218.49,
     "spy": 251.17
    },
    {
     "date": "2020-05-15",
-    "weakest": 284.72,
-    "strongest": 205.95,
+    "weakest": 279.78,
+    "strongest": 206.66,
     "spy": 245.88
    },
    {
     "date": "2020-05-22",
-    "weakest": 308.7,
-    "strongest": 223.41,
+    "weakest": 303.35,
+    "strongest": 224.21,
     "spy": 253.75
    },
    {
     "date": "2020-05-29",
-    "weakest": 319.37,
-    "strongest": 233.45,
+    "weakest": 313.83,
+    "strongest": 234.33,
     "spy": 261.37
    },
    {
     "date": "2020-06-05",
-    "weakest": 342.93,
-    "strongest": 256.08,
+    "weakest": 336.97,
+    "strongest": 257.11,
     "spy": 274.27
    },
    {
     "date": "2020-06-12",
-    "weakest": 326.33,
-    "strongest": 236.69,
+    "weakest": 320.66,
+    "strongest": 237.63,
     "spy": 261.28
    },
    {
     "date": "2020-06-19",
-    "weakest": 340.11,
-    "strongest": 240.3,
+    "weakest": 334.2,
+    "strongest": 241.12,
     "spy": 266.25
    },
    {
     "date": "2020-06-26",
-    "weakest": 331.42,
-    "strongest": 231.97,
+    "weakest": 325.66,
+    "strongest": 232.65,
     "spy": 258.84
    },
    {
     "date": "2020-07-02",
-    "weakest": 342.24,
-    "strongest": 242.24,
+    "weakest": 336.45,
+    "strongest": 243.01,
     "spy": 269.35
    },
    {
     "date": "2020-07-10",
-    "weakest": 346.66,
-    "strongest": 240.13,
+    "weakest": 340.99,
+    "strongest": 240.89,
     "spy": 273.97
    },
    {
     "date": "2020-07-17",
-    "weakest": 364.21,
-    "strongest": 250.13,
+    "weakest": 358.34,
+    "strongest": 250.92,
     "spy": 277.53
    },
    {
     "date": "2020-07-24",
-    "weakest": 363.23,
-    "strongest": 250.43,
+    "weakest": 357.25,
+    "strongest": 251.23,
     "spy": 276.81
    },
    {
     "date": "2020-07-31",
-    "weakest": 365.08,
-    "strongest": 253.22,
+    "weakest": 359.02,
+    "strongest": 254.02,
     "spy": 281.68
    },
    {
     "date": "2020-08-07",
-    "weakest": 384.09,
-    "strongest": 263.09,
+    "weakest": 377.5,
+    "strongest": 263.92,
     "spy": 288.62
    },
    {
     "date": "2020-08-14",
-    "weakest": 386.69,
-    "strongest": 267.75,
+    "weakest": 379.86,
+    "strongest": 268.6,
     "spy": 290.58
    },
    {
     "date": "2020-08-21",
-    "weakest": 383.57,
-    "strongest": 263.3,
+    "weakest": 376.91,
+    "strongest": 264.13,
     "spy": 292.86
    },
    {
     "date": "2020-08-28",
-    "weakest": 387.28,
-    "strongest": 270.11,
+    "weakest": 380.28,
+    "strongest": 270.96,
     "spy": 302.43
    },
    {
     "date": "2020-09-04",
-    "weakest": 370.68,
-    "strongest": 264.11,
+    "weakest": 363.78,
+    "strongest": 264.94,
     "spy": 295.52
    },
    {
     "date": "2020-09-11",
-    "weakest": 364.78,
-    "strongest": 258.83,
+    "weakest": 358.36,
+    "strongest": 259.65,
     "spy": 288.18
    },
    {
     "date": "2020-09-18",
-    "weakest": 389.6,
-    "strongest": 262.97,
+    "weakest": 383.11,
+    "strongest": 263.8,
     "spy": 286.38
    },
    {
     "date": "2020-09-25",
-    "weakest": 369.48,
-    "strongest": 254.84,
+    "weakest": 363.47,
+    "strongest": 255.65,
     "spy": 284.72
    },
    {
     "date": "2020-10-02",
-    "weakest": 379.19,
-    "strongest": 262.74,
+    "weakest": 372.72,
+    "strongest": 263.57,
     "spy": 289.14
    },
    {
     "date": "2020-10-09",
-    "weakest": 410.83,
-    "strongest": 275.54,
+    "weakest": 403.76,
+    "strongest": 276.41,
     "spy": 300.41
    },
    {
     "date": "2020-10-16",
-    "weakest": 410.07,
-    "strongest": 275.07,
+    "weakest": 403.12,
+    "strongest": 275.94,
     "spy": 300.79
    },
    {
     "date": "2020-10-23",
-    "weakest": 408.51,
-    "strongest": 276.07,
+    "weakest": 401.5,
+    "strongest": 276.94,
     "spy": 299.48
    },
    {
     "date": "2020-10-30",
-    "weakest": 379.44,
-    "strongest": 260.59,
+    "weakest": 372.85,
+    "strongest": 261.41,
     "spy": 282.82
    },
    {
     "date": "2020-11-06",
-    "weakest": 410.19,
-    "strongest": 278.06,
+    "weakest": 402.9,
+    "strongest": 278.94,
     "spy": 303.28
    },
    {
     "date": "2020-11-13",
-    "weakest": 435.53,
-    "strongest": 291.59,
+    "weakest": 427.7,
+    "strongest": 292.51,
     "spy": 310.16
    },
    {
     "date": "2020-11-20",
-    "weakest": 451.56,
-    "strongest": 295.59,
+    "weakest": 443.36,
+    "strongest": 296.53,
     "spy": 307.76
    },
    {
     "date": "2020-11-27",
-    "weakest": 481.73,
-    "strongest": 303.97,
+    "weakest": 473.0,
+    "strongest": 304.93,
     "spy": 314.98
    },
    {
     "date": "2020-12-04",
-    "weakest": 498.1,
-    "strongest": 310.85,
+    "weakest": 489.34,
+    "strongest": 311.84,
     "spy": 320.33
    },
    {
     "date": "2020-12-11",
-    "weakest": 505.22,
-    "strongest": 310.13,
+    "weakest": 496.5,
+    "strongest": 311.11,
     "spy": 317.26
    },
    {
     "date": "2020-12-18",
-    "weakest": 526.43,
-    "strongest": 315.83,
+    "weakest": 517.36,
+    "strongest": 316.83,
     "spy": 321.11
    },
    {
     "date": "2020-12-24",
-    "weakest": 540.85,
-    "strongest": 316.39,
+    "weakest": 531.31,
+    "strongest": 317.39,
     "spy": 320.96
    },
    {
     "date": "2020-12-31",
-    "weakest": 523.26,
-    "strongest": 317.63,
+    "weakest": 513.85,
+    "strongest": 318.64,
     "spy": 325.2
    },
    {
     "date": "2021-01-08",
-    "weakest": 564.86,
-    "strongest": 332.16,
+    "weakest": 554.68,
+    "strongest": 333.21,
     "spy": 331.62
    },
    {
     "date": "2021-01-15",
-    "weakest": 586.9,
-    "strongest": 333.33,
+    "weakest": 576.45,
+    "strongest": 334.39,
     "spy": 326.79
    },
    {
     "date": "2021-01-22",
-    "weakest": 612.24,
-    "strongest": 337.95,
+    "weakest": 601.38,
+    "strongest": 339.02,
     "spy": 333.03
    },
    {
     "date": "2021-01-29",
-    "weakest": 600.65,
-    "strongest": 324.31,
+    "weakest": 590.12,
+    "strongest": 325.34,
     "spy": 321.89
    },
    {
     "date": "2021-02-05",
-    "weakest": 664.86,
-    "strongest": 343.38,
+    "weakest": 653.0,
+    "strongest": 344.46,
     "spy": 337.23
    },
    {
     "date": "2021-02-12",
-    "weakest": 691.8,
-    "strongest": 353.44,
+    "weakest": 679.71,
+    "strongest": 354.55,
     "spy": 341.52
    },
    {
     "date": "2021-02-19",
-    "weakest": 684.08,
-    "strongest": 352.01,
+    "weakest": 673.5,
+    "strongest": 353.13,
     "spy": 339.25
    },
    {
     "date": "2021-02-26",
-    "weakest": 646.35,
-    "strongest": 347.36,
+    "weakest": 636.23,
+    "strongest": 348.46,
     "spy": 330.84
    },
    {
     "date": "2021-03-05",
-    "weakest": 622.76,
-    "strongest": 352.73,
+    "weakest": 612.59,
+    "strongest": 353.85,
     "spy": 333.68
    },
    {
     "date": "2021-03-12",
-    "weakest": 679.75,
-    "strongest": 367.82,
+    "weakest": 668.21,
+    "strongest": 368.98,
     "spy": 342.76
    },
    {
     "date": "2021-03-19",
-    "weakest": 667.36,
-    "strongest": 363.3,
+    "weakest": 656.46,
+    "strongest": 364.45,
     "spy": 339.88
    },
    {
     "date": "2021-03-26",
-    "weakest": 627.27,
-    "strongest": 365.45,
+    "weakest": 617.33,
+    "strongest": 366.61,
     "spy": 345.55
    },
    {
     "date": "2021-04-01",
-    "weakest": 648.02,
-    "strongest": 370.66,
+    "weakest": 637.63,
+    "strongest": 371.83,
     "spy": 349.59
    },
    {
     "date": "2021-04-09",
-    "weakest": 636.49,
-    "strongest": 373.68,
+    "weakest": 626.31,
+    "strongest": 374.86,
     "spy": 359.09
    },
    {
     "date": "2021-04-16",
-    "weakest": 630.96,
-    "strongest": 377.43,
+    "weakest": 620.76,
+    "strongest": 378.63,
     "spy": 364.12
    },
    {
     "date": "2021-04-23",
-    "weakest": 637.71,
-    "strongest": 378.64,
+    "weakest": 627.43,
+    "strongest": 379.84,
     "spy": 363.67
    },
    {
     "date": "2021-04-30",
-    "weakest": 641.18,
-    "strongest": 375.65,
+    "weakest": 631.5,
+    "strongest": 376.84,
     "spy": 364.16
    },
    {
     "date": "2021-05-07",
-    "weakest": 623.99,
-    "strongest": 383.43,
+    "weakest": 614.25,
+    "strongest": 384.64,
     "spy": 368.36
    },
    {
     "date": "2021-05-14",
-    "weakest": 604.74,
-    "strongest": 379.57,
+    "weakest": 595.04,
+    "strongest": 380.77,
     "spy": 363.53
    },
    {
     "date": "2021-05-21",
-    "weakest": 621.28,
-    "strongest": 376.31,
+    "weakest": 611.64,
+    "strongest": 377.5,
     "spy": 362.1
    },
    {
     "date": "2021-05-28",
-    "weakest": 641.11,
-    "strongest": 380.89,
+    "weakest": 631.08,
+    "strongest": 382.1,
     "spy": 366.55
    },
    {
     "date": "2021-06-04",
-    "weakest": 648.74,
-    "strongest": 383.75,
+    "weakest": 638.39,
+    "strongest": 384.97,
     "spy": 368.78
    },
    {
     "date": "2021-06-11",
-    "weakest": 682.05,
-    "strongest": 386.64,
+    "weakest": 671.5,
+    "strongest": 387.87,
     "spy": 370.28
    },
    {
     "date": "2021-06-18",
-    "weakest": 663.02,
-    "strongest": 373.36,
+    "weakest": 654.07,
+    "strongest": 374.54,
     "spy": 363.27
    },
    {
     "date": "2021-06-25",
-    "weakest": 699.06,
-    "strongest": 387.01,
+    "weakest": 689.64,
+    "strongest": 388.23,
     "spy": 373.5
    },
    {
     "date": "2021-07-02",
-    "weakest": 677.51,
-    "strongest": 387.99,
+    "weakest": 668.28,
+    "strongest": 389.21,
     "spy": 379.73
    },
    {
     "date": "2021-07-09",
-    "weakest": 663.87,
-    "strongest": 387.22,
+    "weakest": 654.83,
+    "strongest": 388.44,
     "spy": 381.3
    },
    {
     "date": "2021-07-16",
-    "weakest": 603.95,
-    "strongest": 376.25,
+    "weakest": 595.73,
+    "strongest": 377.44,
     "spy": 377.64
    },
    {
     "date": "2021-07-23",
-    "weakest": 611.7,
-    "strongest": 386.99,
+    "weakest": 603.37,
+    "strongest": 388.21,
     "spy": 385.17
    },
    {
     "date": "2021-07-30",
-    "weakest": 611.39,
-    "strongest": 391.92,
+    "weakest": 603.06,
+    "strongest": 393.16,
     "spy": 383.92
    },
    {
     "date": "2021-08-06",
-    "weakest": 614.72,
-    "strongest": 394.8,
+    "weakest": 606.34,
+    "strongest": 396.05,
     "spy": 387.4
    },
    {
     "date": "2021-08-13",
-    "weakest": 599.06,
-    "strongest": 394.82,
+    "weakest": 590.9,
+    "strongest": 396.07,
     "spy": 390.41
    },
    {
     "date": "2021-08-20",
-    "weakest": 571.5,
-    "strongest": 390.08,
+    "weakest": 563.72,
+    "strongest": 391.32,
     "spy": 388.17
    },
    {
     "date": "2021-08-27",
-    "weakest": 628.13,
-    "strongest": 400.73,
+    "weakest": 619.57,
+    "strongest": 402.0,
     "spy": 394.2
    },
    {
     "date": "2021-09-03",
-    "weakest": 635.21,
-    "strongest": 403.18,
+    "weakest": 626.56,
+    "strongest": 404.45,
     "spy": 396.68
    },
    {
     "date": "2021-09-10",
-    "weakest": 623.54,
-    "strongest": 394.17,
+    "weakest": 615.04,
+    "strongest": 395.42,
     "spy": 389.99
    },
    {
     "date": "2021-09-17",
-    "weakest": 631.45,
-    "strongest": 391.57,
+    "weakest": 622.85,
+    "strongest": 392.81,
     "spy": 387.69
    },
    {
     "date": "2021-09-24",
-    "weakest": 629.64,
-    "strongest": 392.76,
+    "weakest": 621.07,
+    "strongest": 394.0,
     "spy": 389.89
    },
    {
     "date": "2021-10-01",
-    "weakest": 622.46,
-    "strongest": 385.72,
+    "weakest": 613.98,
+    "strongest": 386.94,
     "spy": 381.4
    },
    {
     "date": "2021-10-08",
-    "weakest": 618.67,
-    "strongest": 387.27,
+    "weakest": 610.24,
+    "strongest": 388.49,
     "spy": 384.58
    },
    {
     "date": "2021-10-15",
-    "weakest": 629.78,
-    "strongest": 392.73,
+    "weakest": 621.21,
+    "strongest": 393.98,
     "spy": 391.61
    },
    {
     "date": "2021-10-22",
-    "weakest": 627.32,
-    "strongest": 401.45,
+    "weakest": 618.78,
+    "strongest": 402.72,
     "spy": 397.98
    },
    {
     "date": "2021-10-29",
-    "weakest": 627.23,
-    "strongest": 405.98,
+    "weakest": 618.69,
+    "strongest": 407.27,
     "spy": 403.37
    },
    {
     "date": "2021-11-05",
-    "weakest": 668.53,
-    "strongest": 420.79,
+    "weakest": 659.43,
+    "strongest": 422.12,
     "spy": 411.52
    },
    {
     "date": "2021-11-12",
-    "weakest": 653.87,
-    "strongest": 426.12,
+    "weakest": 644.96,
+    "strongest": 427.46,
     "spy": 410.41
    },
    {
     "date": "2021-11-19",
-    "weakest": 609.64,
-    "strongest": 422.6,
+    "weakest": 601.34,
+    "strongest": 423.93,
     "spy": 411.83
    },
    {
     "date": "2021-11-26",
-    "weakest": 581.56,
-    "strongest": 410.15,
+    "weakest": 573.64,
+    "strongest": 411.45,
     "spy": 403.12
    },
    {
     "date": "2021-12-03",
-    "weakest": 540.72,
-    "strongest": 400.23,
+    "weakest": 533.36,
+    "strongest": 401.5,
     "spy": 398.24
    },
    {
     "date": "2021-12-10",
-    "weakest": 564.34,
-    "strongest": 411.93,
+    "weakest": 556.65,
+    "strongest": 413.23,
     "spy": 413.46
    },
    {
     "date": "2021-12-17",
-    "weakest": 553.51,
-    "strongest": 405.19,
+    "weakest": 545.97,
+    "strongest": 406.48,
     "spy": 405.33
    },
    {
     "date": "2021-12-23",
-    "weakest": 573.06,
-    "strongest": 415.11,
+    "weakest": 565.25,
+    "strongest": 416.42,
     "spy": 414.79
    },
    {
     "date": "2021-12-31",
-    "weakest": 552.5,
-    "strongest": 421.72,
+    "weakest": 544.97,
+    "strongest": 423.06,
     "spy": 418.63
    },
    {
     "date": "2022-01-07",
-    "weakest": 537.43,
-    "strongest": 406.66,
+    "weakest": 530.11,
+    "strongest": 407.95,
     "spy": 410.81
    },
    {
     "date": "2022-01-14",
-    "weakest": 530.66,
-    "strongest": 403.49,
+    "weakest": 523.44,
+    "strongest": 404.77,
     "spy": 409.61
    },
    {
     "date": "2022-01-21",
-    "weakest": 475.18,
-    "strongest": 378.81,
+    "weakest": 468.71,
+    "strongest": 380.0,
     "spy": 386.04
    },
    {
     "date": "2022-01-28",
-    "weakest": 468.5,
-    "strongest": 374.33,
+    "weakest": 462.12,
+    "strongest": 375.52,
     "spy": 389.54
    },
    {
     "date": "2022-02-04",
-    "weakest": 488.48,
-    "strongest": 378.05,
+    "weakest": 481.83,
+    "strongest": 379.25,
     "spy": 395.49
    },
    {
     "date": "2022-02-11",
-    "weakest": 501.56,
-    "strongest": 375.89,
+    "weakest": 494.73,
+    "strongest": 377.08,
     "spy": 388.22
    },
    {
     "date": "2022-02-18",
-    "weakest": 487.42,
-    "strongest": 371.95,
+    "weakest": 480.78,
+    "strongest": 373.12,
     "spy": 382.73
    },
    {
     "date": "2022-02-25",
-    "weakest": 492.66,
-    "strongest": 376.81,
+    "weakest": 485.95,
+    "strongest": 378.0,
     "spy": 385.84
    },
    {
     "date": "2022-03-04",
-    "weakest": 474.11,
-    "strongest": 374.8,
+    "weakest": 467.65,
+    "strongest": 375.99,
     "spy": 380.92
    },
    {
     "date": "2022-03-11",
-    "weakest": 475.51,
-    "strongest": 364.09,
+    "weakest": 469.04,
+    "strongest": 365.24,
     "spy": 370.25
    },
    {
     "date": "2022-03-18",
-    "weakest": 514.61,
-    "strongest": 388.71,
+    "weakest": 507.6,
+    "strongest": 389.94,
     "spy": 393.02
    },
    {
     "date": "2022-03-25",
-    "weakest": 519.8,
-    "strongest": 383.2,
+    "weakest": 512.72,
+    "strongest": 384.41,
     "spy": 400.24
    },
    {
     "date": "2022-04-01",
-    "weakest": 530.21,
-    "strongest": 381.82,
+    "weakest": 522.99,
+    "strongest": 383.03,
     "spy": 400.45
    },
    {
     "date": "2022-04-08",
-    "weakest": 504.95,
-    "strongest": 372.9,
+    "weakest": 498.07,
+    "strongest": 374.08,
     "spy": 395.72
    },
    {
     "date": "2022-04-14",
-    "weakest": 500.03,
-    "strongest": 369.25,
+    "weakest": 493.22,
+    "strongest": 370.42,
     "spy": 387.07
    },
    {
     "date": "2022-04-22",
-    "weakest": 460.12,
-    "strongest": 363.27,
+    "weakest": 453.85,
+    "strongest": 364.42,
     "spy": 376.68
    },
    {
     "date": "2022-04-29",
-    "weakest": 436.74,
-    "strongest": 353.79,
+    "weakest": 430.79,
+    "strongest": 354.91,
     "spy": 364.27
    },
    {
     "date": "2022-05-06",
-    "weakest": 420.68,
-    "strongest": 352.7,
+    "weakest": 414.95,
+    "strongest": 353.82,
     "spy": 363.68
    },
    {
     "date": "2022-05-13",
-    "weakest": 396.69,
-    "strongest": 349.31,
+    "weakest": 391.28,
+    "strongest": 350.41,
     "spy": 355.18
    },
    {
     "date": "2022-05-20",
-    "weakest": 399.21,
-    "strongest": 342.15,
+    "weakest": 393.77,
+    "strongest": 343.23,
     "spy": 344.49
    },
    {
     "date": "2022-05-27",
-    "weakest": 422.33,
-    "strongest": 363.65,
+    "weakest": 416.58,
+    "strongest": 364.8,
     "spy": 367.15
    },
    {
     "date": "2022-06-03",
-    "weakest": 420.17,
-    "strongest": 361.35,
+    "weakest": 414.45,
+    "strongest": 362.49,
     "spy": 362.98
    },
    {
     "date": "2022-06-10",
-    "weakest": 405.94,
-    "strongest": 345.81,
+    "weakest": 400.41,
+    "strongest": 346.91,
     "spy": 344.64
    },
    {
     "date": "2022-06-17",
-    "weakest": 378.32,
-    "strongest": 323.51,
+    "weakest": 373.16,
+    "strongest": 324.53,
     "spy": 324.87
    },
    {
     "date": "2022-06-24",
-    "weakest": 410.73,
-    "strongest": 344.18,
+    "weakest": 405.13,
+    "strongest": 345.27,
     "spy": 346.38
    },
    {
     "date": "2022-07-01",
-    "weakest": 399.53,
-    "strongest": 336.38,
+    "weakest": 394.08,
+    "strongest": 337.45,
     "spy": 338.53
    },
    {
     "date": "2022-07-08",
-    "weakest": 436.17,
-    "strongest": 344.91,
+    "weakest": 430.23,
+    "strongest": 346.0,
     "spy": 345.12
    },
    {
     "date": "2022-07-15",
-    "weakest": 416.87,
-    "strongest": 343.06,
+    "weakest": 411.19,
+    "strongest": 344.15,
     "spy": 341.98
    },
    {
     "date": "2022-07-22",
-    "weakest": 430.62,
-    "strongest": 358.42,
+    "weakest": 424.75,
+    "strongest": 359.55,
     "spy": 350.83
    },
    {
     "date": "2022-07-29",
-    "weakest": 443.23,
-    "strongest": 374.42,
+    "weakest": 437.19,
+    "strongest": 375.61,
     "spy": 365.83
    },
    {
     "date": "2022-08-05",
-    "weakest": 491.89,
-    "strongest": 374.78,
+    "weakest": 485.19,
+    "strongest": 375.97,
     "spy": 367.15
    },
    {
     "date": "2022-08-12",
-    "weakest": 525.18,
-    "strongest": 387.07,
+    "weakest": 518.03,
+    "strongest": 388.29,
     "spy": 379.25
    },
    {
     "date": "2022-08-19",
-    "weakest": 483.32,
-    "strongest": 382.67,
+    "weakest": 476.74,
+    "strongest": 383.88,
     "spy": 374.84
    },
    {
     "date": "2022-08-26",
-    "weakest": 473.98,
-    "strongest": 369.16,
+    "weakest": 467.52,
+    "strongest": 370.33,
     "spy": 359.9
    },
    {
     "date": "2022-09-02",
-    "weakest": 452.2,
-    "strongest": 351.54,
+    "weakest": 446.04,
+    "strongest": 352.65,
     "spy": 348.29
    },
    {
     "date": "2022-09-09",
-    "weakest": 488.07,
-    "strongest": 365.48,
+    "weakest": 481.42,
+    "strongest": 366.64,
     "spy": 361.05
    },
    {
     "date": "2022-09-16",
-    "weakest": 458.82,
-    "strongest": 346.04,
+    "weakest": 452.57,
+    "strongest": 347.13,
     "spy": 343.77
    },
    {
     "date": "2022-09-23",
-    "weakest": 413.17,
-    "strongest": 328.23,
+    "weakest": 407.54,
+    "strongest": 329.27,
     "spy": 328.07
    },
    {
     "date": "2022-09-30",
-    "weakest": 417.15,
-    "strongest": 324.32,
+    "weakest": 411.47,
+    "strongest": 325.35,
     "spy": 318.47
    },
    {
     "date": "2022-10-07",
-    "weakest": 423.82,
-    "strongest": 332.86,
+    "weakest": 418.04,
+    "strongest": 333.91,
     "spy": 323.47
    },
    {
     "date": "2022-10-14",
-    "weakest": 400.6,
-    "strongest": 327.57,
+    "weakest": 395.14,
+    "strongest": 328.6,
     "spy": 318.87
    },
    {
     "date": "2022-10-21",
-    "weakest": 420.81,
-    "strongest": 338.69,
+    "weakest": 415.08,
+    "strongest": 339.76,
     "spy": 333.72
    },
    {
     "date": "2022-10-28",
-    "weakest": 448.37,
-    "strongest": 357.08,
+    "weakest": 442.26,
+    "strongest": 358.2,
     "spy": 346.85
    },
    {
     "date": "2022-11-04",
-    "weakest": 420.3,
-    "strongest": 351.09,
+    "weakest": 414.58,
+    "strongest": 352.2,
     "spy": 335.56
    },
    {
     "date": "2022-11-11",
-    "weakest": 459.83,
-    "strongest": 378.34,
+    "weakest": 453.56,
+    "strongest": 379.54,
     "spy": 355.32
    },
    {
     "date": "2022-11-18",
-    "weakest": 428.03,
-    "strongest": 374.94,
+    "weakest": 422.2,
+    "strongest": 376.12,
     "spy": 353.1
    },
    {
     "date": "2022-11-25",
-    "weakest": 423.9,
-    "strongest": 380.65,
+    "weakest": 418.12,
+    "strongest": 381.85,
     "spy": 358.72
    },
    {
     "date": "2022-12-02",
-    "weakest": 440.37,
-    "strongest": 385.79,
+    "weakest": 434.37,
+    "strongest": 387.01,
     "spy": 362.81
    },
    {
     "date": "2022-12-09",
-    "weakest": 414.18,
-    "strongest": 370.38,
+    "weakest": 408.54,
+    "strongest": 371.55,
     "spy": 350.65
    },
    {
     "date": "2022-12-16",
-    "weakest": 412.53,
-    "strongest": 363.4,
+    "weakest": 406.91,
+    "strongest": 364.55,
     "spy": 343.3
    },
    {
     "date": "2022-12-23",
-    "weakest": 397.09,
-    "strongest": 362.66,
+    "weakest": 391.68,
+    "strongest": 363.8,
     "spy": 342.97
    },
    {
     "date": "2022-12-30",
-    "weakest": 406.15,
-    "strongest": 362.44,
+    "weakest": 400.62,
+    "strongest": 363.59,
     "spy": 342.54
    },
    {
     "date": "2023-01-06",
-    "weakest": 409.6,
-    "strongest": 373.22,
+    "weakest": 404.02,
+    "strongest": 374.4,
     "spy": 347.61
    },
    {
     "date": "2023-01-13",
-    "weakest": 457.74,
-    "strongest": 390.02,
+    "weakest": 451.5,
+    "strongest": 391.26,
     "spy": 356.94
    },
    {
     "date": "2023-01-20",
-    "weakest": 455.93,
-    "strongest": 387.17,
+    "weakest": 449.72,
+    "strongest": 388.4,
     "spy": 354.59
    },
    {
     "date": "2023-01-27",
-    "weakest": 477.24,
-    "strongest": 396.62,
+    "weakest": 470.74,
+    "strongest": 397.88,
     "spy": 363.37
    },
    {
     "date": "2023-02-03",
-    "weakest": 499.28,
-    "strongest": 412.13,
+    "weakest": 492.48,
+    "strongest": 413.43,
     "spy": 369.34
    },
    {
     "date": "2023-02-10",
-    "weakest": 468.63,
-    "strongest": 401.69,
+    "weakest": 462.25,
+    "strongest": 402.96,
     "spy": 365.48
    },
    {
     "date": "2023-02-17",
-    "weakest": 479.74,
-    "strongest": 407.25,
+    "weakest": 473.21,
+    "strongest": 408.54,
     "spy": 364.79
    },
    {
     "date": "2023-02-24",
-    "weakest": 452.75,
-    "strongest": 396.73,
+    "weakest": 446.58,
+    "strongest": 397.98,
     "spy": 355.04
    },
    {
     "date": "2023-03-03",
-    "weakest": 474.92,
-    "strongest": 405.93,
+    "weakest": 468.45,
+    "strongest": 407.22,
     "spy": 362.04
    },
    {
     "date": "2023-03-10",
-    "weakest": 421.65,
-    "strongest": 382.96,
+    "weakest": 415.91,
+    "strongest": 384.17,
     "spy": 345.66
    },
    {
     "date": "2023-03-17",
-    "weakest": 418.01,
-    "strongest": 376.84,
+    "weakest": 412.32,
+    "strongest": 378.03,
     "spy": 350.65
    },
    {
     "date": "2023-03-24",
-    "weakest": 415.14,
-    "strongest": 381.33,
+    "weakest": 409.49,
+    "strongest": 382.54,
     "spy": 355.83
    },
    {
     "date": "2023-03-31",
-    "weakest": 433.75,
-    "strongest": 396.05,
+    "weakest": 427.84,
+    "strongest": 397.3,
     "spy": 368.09
    },
    {
     "date": "2023-04-06",
-    "weakest": 420.39,
-    "strongest": 384.69,
+    "weakest": 414.66,
+    "strongest": 385.91,
     "spy": 367.91
    },
    {
     "date": "2023-04-14",
-    "weakest": 427.47,
-    "strongest": 393.74,
+    "weakest": 421.64,
+    "strongest": 394.98,
     "spy": 370.85
    },
    {
     "date": "2023-04-21",
-    "weakest": 430.87,
-    "strongest": 394.0,
+    "weakest": 425.0,
+    "strongest": 395.24,
     "spy": 370.62
    },
    {
     "date": "2023-04-28",
-    "weakest": 416.8,
-    "strongest": 391.01,
+    "weakest": 411.12,
+    "strongest": 392.25,
     "spy": 373.97
    },
    {
     "date": "2023-05-05",
-    "weakest": 425.6,
-    "strongest": 388.5,
+    "weakest": 419.8,
+    "strongest": 389.73,
     "spy": 371.01
    },
    {
     "date": "2023-05-12",
-    "weakest": 425.32,
-    "strongest": 384.93,
+    "weakest": 419.52,
+    "strongest": 386.15,
     "spy": 370.07
    },
    {
     "date": "2023-05-19",
-    "weakest": 440.05,
-    "strongest": 391.15,
+    "weakest": 434.06,
+    "strongest": 392.39,
     "spy": 376.39
    },
    {
     "date": "2023-05-26",
-    "weakest": 441.53,
-    "strongest": 389.65,
+    "weakest": 435.51,
+    "strongest": 390.89,
     "spy": 377.65
    },
    {
     "date": "2023-06-02",
-    "weakest": 458.48,
-    "strongest": 396.37,
+    "weakest": 452.23,
+    "strongest": 397.63,
     "spy": 384.75
    },
    {
     "date": "2023-06-09",
-    "weakest": 463.6,
-    "strongest": 402.95,
+    "weakest": 457.28,
+    "strongest": 404.23,
     "spy": 386.53
    },
    {
     "date": "2023-06-16",
-    "weakest": 472.17,
-    "strongest": 409.67,
+    "weakest": 465.74,
+    "strongest": 410.97,
     "spy": 396.6
    },
    {
     "date": "2023-06-23",
-    "weakest": 452.17,
-    "strongest": 401.65,
+    "weakest": 446.01,
+    "strongest": 402.92,
     "spy": 390.96
    },
    {
     "date": "2023-06-30",
-    "weakest": 464.55,
-    "strongest": 417.04,
+    "weakest": 458.22,
+    "strongest": 418.36,
     "spy": 400.04
    },
    {
     "date": "2023-07-07",
-    "weakest": 460.03,
-    "strongest": 409.84,
+    "weakest": 453.76,
+    "strongest": 411.14,
     "spy": 395.78
    },
    {
     "date": "2023-07-14",
-    "weakest": 480.71,
-    "strongest": 421.76,
+    "weakest": 474.16,
+    "strongest": 423.1,
     "spy": 405.46
    },
    {
     "date": "2023-07-21",
-    "weakest": 484.47,
-    "strongest": 427.92,
+    "weakest": 477.87,
+    "strongest": 429.28,
     "spy": 408.08
    },
    {
     "date": "2023-07-28",
-    "weakest": 487.19,
-    "strongest": 433.84,
+    "weakest": 480.55,
+    "strongest": 435.21,
     "spy": 412.35
    },
    {
     "date": "2023-08-04",
-    "weakest": 473.53,
-    "strongest": 428.81,
+    "weakest": 467.08,
+    "strongest": 430.16,
     "spy": 403.23
    },
    {
     "date": "2023-08-11",
-    "weakest": 452.7,
-    "strongest": 426.55,
+    "weakest": 446.54,
+    "strongest": 427.9,
     "spy": 402.18
    },
    {
     "date": "2023-08-18",
-    "weakest": 432.14,
-    "strongest": 418.06,
+    "weakest": 426.25,
+    "strongest": 419.39,
     "spy": 393.93
    },
    {
     "date": "2023-08-25",
-    "weakest": 430.32,
-    "strongest": 417.9,
+    "weakest": 424.45,
+    "strongest": 419.22,
     "spy": 397.06
    },
    {
     "date": "2023-09-01",
-    "weakest": 450.45,
-    "strongest": 432.15,
+    "weakest": 444.31,
+    "strongest": 433.52,
     "spy": 407.18
    },
    {
     "date": "2023-09-08",
-    "weakest": 429.13,
-    "strongest": 417.71,
+    "weakest": 423.28,
+    "strongest": 419.03,
     "spy": 402.07
    },
    {
     "date": "2023-09-15",
-    "weakest": 424.49,
-    "strongest": 414.95,
+    "weakest": 418.7,
+    "strongest": 416.26,
     "spy": 401.54
    },
    {
     "date": "2023-09-22",
-    "weakest": 393.33,
-    "strongest": 404.27,
+    "weakest": 387.97,
+    "strongest": 405.55,
     "spy": 389.81
    },
    {
     "date": "2023-09-29",
-    "weakest": 396.56,
-    "strongest": 409.17,
+    "weakest": 391.16,
+    "strongest": 410.46,
     "spy": 387.15
    },
    {
     "date": "2023-10-06",
-    "weakest": 380.92,
-    "strongest": 406.09,
+    "weakest": 375.73,
+    "strongest": 407.38,
     "spy": 389.01
    },
    {
     "date": "2023-10-13",
-    "weakest": 360.3,
-    "strongest": 403.22,
+    "weakest": 355.39,
+    "strongest": 404.5,
     "spy": 390.79
    },
    {
     "date": "2023-10-20",
-    "weakest": 349.59,
-    "strongest": 395.29,
+    "weakest": 344.83,
+    "strongest": 396.54,
     "spy": 381.45
    },
    {
     "date": "2023-10-27",
-    "weakest": 332.73,
-    "strongest": 383.46,
+    "weakest": 328.2,
+    "strongest": 384.67,
     "spy": 371.93
    },
    {
     "date": "2023-11-03",
-    "weakest": 373.93,
-    "strongest": 400.73,
+    "weakest": 368.84,
+    "strongest": 401.99,
     "spy": 393.68
    },
    {
     "date": "2023-11-10",
-    "weakest": 350.35,
-    "strongest": 394.28,
+    "weakest": 345.58,
+    "strongest": 395.53,
     "spy": 399.04
    },
    {
     "date": "2023-11-17",
-    "weakest": 383.39,
-    "strongest": 411.06,
+    "weakest": 378.17,
+    "strongest": 412.36,
     "spy": 408.26
    },
    {
     "date": "2023-11-24",
-    "weakest": 387.81,
-    "strongest": 415.34,
+    "weakest": 382.53,
+    "strongest": 416.66,
     "spy": 412.34
    },
    {
     "date": "2023-12-01",
-    "weakest": 407.18,
-    "strongest": 421.64,
+    "weakest": 401.63,
+    "strongest": 422.97,
     "spy": 415.78
    },
    {
     "date": "2023-12-08",
-    "weakest": 420.78,
-    "strongest": 422.8,
+    "weakest": 415.05,
+    "strongest": 424.14,
     "spy": 416.78
    },
    {
     "date": "2023-12-15",
-    "weakest": 445.66,
-    "strongest": 444.0,
+    "weakest": 439.59,
+    "strongest": 445.41,
     "spy": 426.77
    },
    {
     "date": "2023-12-22",
-    "weakest": 463.55,
-    "strongest": 454.28,
+    "weakest": 457.24,
+    "strongest": 455.71,
     "spy": 430.7
    },
    {
     "date": "2023-12-29",
-    "weakest": 468.91,
-    "strongest": 453.66,
+    "weakest": 462.53,
+    "strongest": 455.09,
     "spy": 432.21
    },
    {
     "date": "2024-01-05",
-    "weakest": 445.94,
-    "strongest": 438.85,
+    "weakest": 439.87,
+    "strongest": 440.24,
     "spy": 425.49
    },
    {
     "date": "2024-01-12",
-    "weakest": 445.66,
-    "strongest": 439.32,
+    "weakest": 439.59,
+    "strongest": 440.71,
     "spy": 433.46
    },
    {
     "date": "2024-01-19",
-    "weakest": 434.01,
-    "strongest": 440.26,
+    "weakest": 428.1,
+    "strongest": 441.65,
     "spy": 438.68
    },
    {
     "date": "2024-01-26",
-    "weakest": 449.4,
-    "strongest": 446.2,
+    "weakest": 443.28,
+    "strongest": 447.61,
     "spy": 443.21
    },
    {
     "date": "2024-02-02",
-    "weakest": 453.32,
-    "strongest": 445.46,
+    "weakest": 447.14,
+    "strongest": 446.87,
     "spy": 449.52
    },
    {
     "date": "2024-02-09",
-    "weakest": 475.84,
-    "strongest": 455.0,
+    "weakest": 469.36,
+    "strongest": 456.44,
     "spy": 455.75
    },
    {
     "date": "2024-02-16",
-    "weakest": 488.54,
-    "strongest": 457.53,
+    "weakest": 481.88,
+    "strongest": 458.98,
     "spy": 454.22
    },
    {
     "date": "2024-02-23",
-    "weakest": 471.78,
-    "strongest": 459.39,
+    "weakest": 465.36,
+    "strongest": 460.85,
     "spy": 461.8
    },
    {
     "date": "2024-03-01",
-    "weakest": 497.48,
-    "strongest": 468.85,
+    "weakest": 490.7,
+    "strongest": 470.33,
     "spy": 466.35
    },
    {
     "date": "2024-03-08",
-    "weakest": 487.07,
-    "strongest": 466.29,
+    "weakest": 480.44,
+    "strongest": 467.77,
     "spy": 465.32
    },
    {
     "date": "2024-03-15",
-    "weakest": 466.21,
-    "strongest": 460.27,
+    "weakest": 459.86,
+    "strongest": 461.72,
     "spy": 465.04
    },
    {
     "date": "2024-03-22",
-    "weakest": 473.05,
-    "strongest": 471.44,
+    "weakest": 466.61,
+    "strongest": 472.93,
     "spy": 475.42
    },
    {
     "date": "2024-03-28",
-    "weakest": 489.55,
-    "strongest": 480.41,
+    "weakest": 482.88,
+    "strongest": 481.93,
     "spy": 477.12
    },
    {
     "date": "2024-04-05",
-    "weakest": 470.56,
-    "strongest": 472.65,
+    "weakest": 464.15,
+    "strongest": 474.15,
     "spy": 472.88
    },
    {
     "date": "2024-04-12",
-    "weakest": 453.5,
-    "strongest": 460.62,
+    "weakest": 447.32,
+    "strongest": 462.07,
     "spy": 465.97
    },
    {
     "date": "2024-04-19",
-    "weakest": 422.67,
-    "strongest": 448.4,
+    "weakest": 416.92,
+    "strongest": 449.82,
     "spy": 451.66
    },
    {
     "date": "2024-04-26",
-    "weakest": 432.9,
-    "strongest": 456.5,
+    "weakest": 427.01,
+    "strongest": 457.94,
     "spy": 463.61
    },
    {
     "date": "2024-05-03",
-    "weakest": 455.66,
-    "strongest": 458.5,
+    "weakest": 449.45,
+    "strongest": 459.95,
     "spy": 466.37
    },
    {
     "date": "2024-05-10",
-    "weakest": 447.72,
-    "strongest": 467.83,
+    "weakest": 441.63,
+    "strongest": 469.31,
     "spy": 475.08
    },
    {
     "date": "2024-05-17",
-    "weakest": 475.2,
-    "strongest": 472.85,
+    "weakest": 468.72,
+    "strongest": 474.35,
     "spy": 482.94
    },
    {
     "date": "2024-05-24",
-    "weakest": 460.46,
-    "strongest": 469.12,
+    "weakest": 454.19,
+    "strongest": 470.6,
     "spy": 482.93
    },
    {
     "date": "2024-05-31",
-    "weakest": 462.98,
-    "strongest": 468.65,
+    "weakest": 456.67,
+    "strongest": 470.14,
     "spy": 481.04
    },
    {
     "date": "2024-06-07",
-    "weakest": 456.35,
-    "strongest": 460.4,
+    "weakest": 450.13,
+    "strongest": 461.86,
     "spy": 487.1
    },
    {
     "date": "2024-06-14",
-    "weakest": 449.18,
-    "strongest": 456.15,
+    "weakest": 443.06,
+    "strongest": 457.6,
     "spy": 495.09
    },
    {
     "date": "2024-06-21",
-    "weakest": 446.19,
-    "strongest": 460.05,
+    "weakest": 440.11,
+    "strongest": 461.51,
     "spy": 498.28
    },
    {
     "date": "2024-06-28",
-    "weakest": 451.16,
-    "strongest": 460.2,
+    "weakest": 445.02,
+    "strongest": 461.65,
     "spy": 498.01
    },
    {
     "date": "2024-07-05",
-    "weakest": 451.05,
-    "strongest": 457.38,
+    "weakest": 444.91,
+    "strongest": 458.86,
     "spy": 507.55
    },
    {
     "date": "2024-07-12",
-    "weakest": 488.84,
-    "strongest": 475.98,
+    "weakest": 482.19,
+    "strongest": 477.55,
     "spy": 512.44
    },
    {
     "date": "2024-07-19",
-    "weakest": 481.52,
-    "strongest": 473.14,
+    "weakest": 474.96,
+    "strongest": 474.71,
     "spy": 502.37
    },
    {
     "date": "2024-07-26",
-    "weakest": 496.89,
-    "strongest": 481.54,
+    "weakest": 490.12,
+    "strongest": 483.15,
     "spy": 498.21
    },
    {
     "date": "2024-08-02",
-    "weakest": 450.35,
-    "strongest": 460.49,
+    "weakest": 444.22,
+    "strongest": 462.1,
     "spy": 487.65
    },
    {
     "date": "2024-08-09",
-    "weakest": 432.56,
-    "strongest": 458.1,
+    "weakest": 426.67,
+    "strongest": 459.71,
     "spy": 487.73
    },
    {
     "date": "2024-08-16",
-    "weakest": 451.5,
-    "strongest": 470.75,
+    "weakest": 445.35,
+    "strongest": 472.37,
     "spy": 507.24
    },
    {
     "date": "2024-08-23",
-    "weakest": 472.8,
-    "strongest": 481.77,
+    "weakest": 466.35,
+    "strongest": 483.42,
     "spy": 514.4
    },
    {
     "date": "2024-08-30",
-    "weakest": 466.12,
-    "strongest": 480.73,
+    "weakest": 459.77,
+    "strongest": 482.43,
     "spy": 515.82
    },
    {
     "date": "2024-09-06",
-    "weakest": 439.15,
-    "strongest": 453.58,
+    "weakest": 433.17,
+    "strongest": 455.27,
     "spy": 494.48
    },
    {
     "date": "2024-09-13",
-    "weakest": 470.54,
-    "strongest": 470.02,
+    "weakest": 464.13,
+    "strongest": 471.74,
     "spy": 514.29
    },
    {
     "date": "2024-09-20",
-    "weakest": 469.93,
-    "strongest": 479.87,
+    "weakest": 463.53,
+    "strongest": 481.6,
     "spy": 521.59
    },
    {
     "date": "2024-09-27",
-    "weakest": 469.49,
-    "strongest": 486.22,
+    "weakest": 463.09,
+    "strongest": 487.92,
     "spy": 524.55
    },
    {
     "date": "2024-10-04",
-    "weakest": 466.27,
-    "strongest": 484.23,
+    "weakest": 459.92,
+    "strongest": 485.93,
     "spy": 525.94
    },
    {
     "date": "2024-10-11",
-    "weakest": 476.67,
-    "strongest": 488.1,
+    "weakest": 470.18,
+    "strongest": 489.83,
     "spy": 531.99
    },
    {
     "date": "2024-10-18",
-    "weakest": 494.45,
-    "strongest": 488.85,
+    "weakest": 487.72,
+    "strongest": 490.59,
     "spy": 536.59
    },
    {
     "date": "2024-10-25",
-    "weakest": 477.66,
-    "strongest": 476.34,
+    "weakest": 471.16,
+    "strongest": 477.96,
     "spy": 531.5
    },
    {
     "date": "2024-11-01",
-    "weakest": 484.18,
-    "strongest": 474.44,
+    "weakest": 477.58,
+    "strongest": 476.04,
     "spy": 524.15
    },
    {
     "date": "2024-11-08",
-    "weakest": 522.74,
-    "strongest": 506.1,
+    "weakest": 515.62,
+    "strongest": 507.76,
     "spy": 549.08
    },
    {
     "date": "2024-11-15",
-    "weakest": 479.29,
-    "strongest": 487.94,
+    "weakest": 472.76,
+    "strongest": 489.61,
     "spy": 537.66
    },
    {
     "date": "2024-11-22",
-    "weakest": 511.08,
-    "strongest": 507.13,
+    "weakest": 504.12,
+    "strongest": 508.83,
     "spy": 546.62
    },
    {
     "date": "2024-11-29",
-    "weakest": 539.75,
-    "strongest": 512.37,
+    "weakest": 532.4,
+    "strongest": 514.1,
     "spy": 553.08
    },
    {
     "date": "2024-12-06",
-    "weakest": 546.12,
-    "strongest": 508.68,
+    "weakest": 538.68,
+    "strongest": 510.4,
     "spy": 557.91
    },
    {
     "date": "2024-12-13",
-    "weakest": 525.77,
-    "strongest": 505.45,
+    "weakest": 518.61,
+    "strongest": 507.13,
     "spy": 554.6
    },
    {
     "date": "2024-12-20",
-    "weakest": 516.86,
-    "strongest": 482.97,
+    "weakest": 509.82,
+    "strongest": 484.61,
     "spy": 544.44
    },
    {
     "date": "2024-12-27",
-    "weakest": 531.12,
-    "strongest": 484.97,
+    "weakest": 523.88,
+    "strongest": 486.64,
     "spy": 547.99
    },
    {
     "date": "2025-01-03",
-    "weakest": 552.89,
-    "strongest": 488.4,
+    "weakest": 545.36,
+    "strongest": 490.06,
     "spy": 545.18
    },
    {
     "date": "2025-01-10",
-    "weakest": 525.19,
-    "strongest": 478.03,
+    "weakest": 518.04,
+    "strongest": 479.63,
     "spy": 534.62
    },
    {
     "date": "2025-01-17",
-    "weakest": 531.05,
-    "strongest": 497.23,
+    "weakest": 523.82,
+    "strongest": 498.89,
     "spy": 550.36
    },
    {
     "date": "2025-01-24",
-    "weakest": 551.78,
-    "strongest": 502.49,
+    "weakest": 544.26,
+    "strongest": 504.19,
     "spy": 559.93
    },
    {
     "date": "2025-01-31",
-    "weakest": 542.63,
-    "strongest": 495.42,
+    "weakest": 535.24,
+    "strongest": 497.15,
     "spy": 554.27
    },
    {
     "date": "2025-02-07",
-    "weakest": 543.24,
-    "strongest": 491.39,
+    "weakest": 535.84,
+    "strongest": 493.12,
     "spy": 553.3
    },
    {
     "date": "2025-02-14",
-    "weakest": 549.08,
-    "strongest": 495.77,
+    "weakest": 541.6,
+    "strongest": 497.58,
     "spy": 561.52
    },
    {
     "date": "2025-02-21",
-    "weakest": 524.83,
-    "strongest": 486.99,
+    "weakest": 517.68,
+    "strongest": 488.77,
     "spy": 552.54
    },
    {
     "date": "2025-02-28",
-    "weakest": 496.6,
-    "strongest": 478.18,
+    "weakest": 489.84,
+    "strongest": 479.96,
     "spy": 547.23
    },
    {
     "date": "2025-03-07",
-    "weakest": 473.56,
-    "strongest": 469.46,
+    "weakest": 467.11,
+    "strongest": 471.12,
     "spy": 530.41
    },
    {
     "date": "2025-03-14",
-    "weakest": 467.95,
-    "strongest": 457.34,
+    "weakest": 461.57,
+    "strongest": 458.97,
     "spy": 518.34
    },
    {
     "date": "2025-03-21",
-    "weakest": 475.3,
-    "strongest": 458.51,
+    "weakest": 468.83,
+    "strongest": 460.18,
     "spy": 520.98
    },
    {
     "date": "2025-03-28",
-    "weakest": 452.17,
-    "strongest": 452.09,
+    "weakest": 446.01,
+    "strongest": 453.77,
     "spy": 513.29
    },
    {
     "date": "2025-04-04",
-    "weakest": 389.98,
-    "strongest": 410.85,
+    "weakest": 384.66,
+    "strongest": 412.37,
     "spy": 466.75
    },
    {
     "date": "2025-04-11",
-    "weakest": 399.36,
-    "strongest": 422.55,
+    "weakest": 393.92,
+    "strongest": 424.12,
     "spy": 493.23
    },
    {
     "date": "2025-04-17",
-    "weakest": 403.84,
-    "strongest": 422.27,
+    "weakest": 398.34,
+    "strongest": 423.82,
     "spy": 486.27
    },
    {
     "date": "2025-04-25",
-    "weakest": 440.83,
-    "strongest": 438.41,
+    "weakest": 434.83,
+    "strongest": 440.02,
     "spy": 508.66
    },
    {
     "date": "2025-05-02",
-    "weakest": 458.99,
-    "strongest": 451.83,
+    "weakest": 452.74,
+    "strongest": 453.53,
     "spy": 523.55
    },
    {
     "date": "2025-05-09",
-    "weakest": 444.11,
-    "strongest": 456.84,
+    "weakest": 438.07,
+    "strongest": 458.55,
     "spy": 521.31
    },
    {
     "date": "2025-05-16",
-    "weakest": 477.45,
-    "strongest": 482.24,
+    "weakest": 470.95,
+    "strongest": 484.0,
     "spy": 548.89
    },
    {
     "date": "2025-05-23",
-    "weakest": 463.03,
-    "strongest": 463.81,
+    "weakest": 456.73,
+    "strongest": 465.53,
     "spy": 534.95
    },
    {
     "date": "2025-05-30",
-    "weakest": 466.78,
-    "strongest": 468.1,
+    "weakest": 460.43,
+    "strongest": 469.83,
     "spy": 544.45
    },
    {
     "date": "2025-06-06",
-    "weakest": 506.09,
-    "strongest": 479.85,
+    "weakest": 499.2,
+    "strongest": 481.6,
     "spy": 553.46
    },
    {
     "date": "2025-06-13",
-    "weakest": 489.95,
-    "strongest": 480.82,
+    "weakest": 483.28,
+    "strongest": 482.51,
     "spy": 551.48
    },
    {
     "date": "2025-06-20",
-    "weakest": 485.97,
-    "strongest": 480.85,
+    "weakest": 479.35,
+    "strongest": 482.54,
     "spy": 550.59
    },
    {
     "date": "2025-06-27",
-    "weakest": 500.33,
-    "strongest": 491.75,
+    "weakest": 493.51,
+    "strongest": 493.5,
     "spy": 569.7
    },
    {
     "date": "2025-07-03",
-    "weakest": 519.47,
-    "strongest": 507.15,
+    "weakest": 512.4,
+    "strongest": 508.98,
     "spy": 579.37
    },
    {
     "date": "2025-07-11",
-    "weakest": 517.85,
-    "strongest": 502.02,
+    "weakest": 510.8,
+    "strongest": 503.83,
     "spy": 577.77
    },
    {
     "date": "2025-07-18",
-    "weakest": 534.47,
-    "strongest": 497.29,
+    "weakest": 527.19,
+    "strongest": 499.09,
     "spy": 581.44
    },
    {
     "date": "2025-07-25",
-    "weakest": 544.47,
-    "strongest": 509.46,
+    "weakest": 537.05,
+    "strongest": 511.3,
     "spy": 590.26
    },
    {
     "date": "2025-08-01",
-    "weakest": 509.23,
-    "strongest": 494.7,
+    "weakest": 502.29,
+    "strongest": 496.49,
     "spy": 576.01
    },
    {
     "date": "2025-08-08",
-    "weakest": 517.06,
-    "strongest": 503.31,
+    "weakest": 510.01,
+    "strongest": 505.13,
     "spy": 590.34
    },
    {
     "date": "2025-08-15",
-    "weakest": 545.24,
-    "strongest": 513.09,
+    "weakest": 537.81,
+    "strongest": 514.94,
     "spy": 596.14
    },
    {
     "date": "2025-08-22",
-    "weakest": 560.02,
-    "strongest": 525.72,
+    "weakest": 552.39,
+    "strongest": 527.62,
     "spy": 597.87
    },
    {
     "date": "2025-08-29",
-    "weakest": 560.16,
-    "strongest": 522.94,
+    "weakest": 552.53,
+    "strongest": 524.84,
     "spy": 597.63
    },
    {
     "date": "2025-09-05",
-    "weakest": 567.25,
-    "strongest": 526.15,
+    "weakest": 559.53,
+    "strongest": 528.06,
     "spy": 599.66
    },
    {
     "date": "2025-09-12",
-    "weakest": 569.28,
-    "strongest": 523.23,
+    "weakest": 561.53,
+    "strongest": 525.13,
     "spy": 609.08
    },
    {
     "date": "2025-09-19",
-    "weakest": 593.09,
-    "strongest": 529.5,
+    "weakest": 585.01,
+    "strongest": 531.41,
     "spy": 616.61
    },
    {
     "date": "2025-09-26",
-    "weakest": 599.75,
-    "strongest": 529.55,
+    "weakest": 591.58,
+    "strongest": 531.47,
     "spy": 614.87
    },
    {
     "date": "2025-10-03",
-    "weakest": 627.47,
-    "strongest": 533.97,
+    "weakest": 618.93,
+    "strongest": 535.9,
     "spy": 621.73
    },
    {
     "date": "2025-10-10",
-    "weakest": 610.72,
-    "strongest": 514.26,
+    "weakest": 602.4,
+    "strongest": 516.12,
     "spy": 606.69
    },
    {
     "date": "2025-10-17",
-    "weakest": 626.65,
-    "strongest": 526.42,
+    "weakest": 618.12,
+    "strongest": 528.32,
     "spy": 617.25
    },
    {
     "date": "2025-10-24",
-    "weakest": 653.44,
-    "strongest": 539.55,
+    "weakest": 644.54,
+    "strongest": 541.5,
     "spy": 629.2
    },
    {
     "date": "2025-10-31",
-    "weakest": 651.33,
-    "strongest": 532.94,
+    "weakest": 642.46,
+    "strongest": 534.87,
     "spy": 633.67
    },
    {
     "date": "2025-11-07",
-    "weakest": 610.42,
-    "strongest": 527.35,
+    "weakest": 602.1,
+    "strongest": 529.26,
     "spy": 623.37
    },
    {
     "date": "2025-11-14",
-    "weakest": 598.62,
-    "strongest": 523.21,
+    "weakest": 590.47,
+    "strongest": 525.1,
     "spy": 624.26
    },
    {
     "date": "2025-11-21",
-    "weakest": 591.38,
-    "strongest": 518.33,
+    "weakest": 583.32,
+    "strongest": 520.21,
     "spy": 612.27
    },
    {
     "date": "2025-11-28",
-    "weakest": 635.4,
-    "strongest": 537.0,
+    "weakest": 626.74,
+    "strongest": 538.94,
     "spy": 634.91
    },
    {
     "date": "2025-12-05",
-    "weakest": 654.01,
-    "strongest": 545.5,
+    "weakest": 645.1,
+    "strongest": 547.48,
     "spy": 637.04
    },
    {
     "date": "2025-12-12",
-    "weakest": 650.55,
-    "strongest": 549.26,
+    "weakest": 641.69,
+    "strongest": 551.24,
     "spy": 633.39
    },
    {
     "date": "2025-12-19",
-    "weakest": 643.71,
-    "strongest": 546.76,
+    "weakest": 634.94,
+    "strongest": 548.74,
     "spy": 634.17
    },
    {
     "date": "2025-12-26",
-    "weakest": 646.59,
-    "strongest": 549.28,
+    "weakest": 637.78,
+    "strongest": 551.27,
     "spy": 643.23
    },
    {
     "date": "2026-01-02",
-    "weakest": 640.47,
-    "strongest": 544.36,
+    "weakest": 631.74,
+    "strongest": 546.33,
     "spy": 636.58
    },
    {
     "date": "2026-01-09",
-    "weakest": 666.67,
-    "strongest": 565.7,
+    "weakest": 657.58,
+    "strongest": 567.75,
     "spy": 646.73
    },
    {
     "date": "2026-01-16",
-    "weakest": 658.78,
-    "strongest": 573.38,
+    "weakest": 649.81,
+    "strongest": 575.46,
     "spy": 644.49
    },
    {
     "date": "2026-01-23",
-    "weakest": 665.36,
-    "strongest": 572.72,
+    "weakest": 656.29,
+    "strongest": 574.79,
     "spy": 642.22
    },
    {
     "date": "2026-01-30",
-    "weakest": 626.95,
-    "strongest": 564.47,
+    "weakest": 618.41,
+    "strongest": 566.51,
     "spy": 644.78
    },
    {
     "date": "2026-02-06",
-    "weakest": 606.37,
-    "strongest": 580.76,
+    "weakest": 598.11,
+    "strongest": 582.86,
     "spy": 643.52
    },
    {
     "date": "2026-02-13",
-    "weakest": 584.7,
-    "strongest": 578.21,
+    "weakest": 576.73,
+    "strongest": 580.3,
     "spy": 635.25
    },
    {
     "date": "2026-02-20",
-    "weakest": 592.51,
-    "strongest": 577.48,
+    "weakest": 584.44,
+    "strongest": 579.57,
     "spy": 642.41
    },
    {
     "date": "2026-02-27",
-    "weakest": 597.63,
-    "strongest": 576.05,
+    "weakest": 589.48,
+    "strongest": 578.13,
     "spy": 639.2
    },
    {
     "date": "2026-03-06",
-    "weakest": 587.62,
-    "strongest": 557.02,
+    "weakest": 579.62,
+    "strongest": 559.03,
     "spy": 626.52
    },
    {
     "date": "2026-03-13",
-    "weakest": 572.99,
-    "strongest": 546.47,
+    "weakest": 565.18,
+    "strongest": 548.44,
     "spy": 617.12
    },
    {
     "date": "2026-03-20",
-    "weakest": 556.42,
-    "strongest": 537.72,
+    "weakest": 548.84,
+    "strongest": 539.66,
     "spy": 605.99
    },
    {
     "date": "2026-03-27",
-    "weakest": 542.96,
-    "strongest": 540.85,
+    "weakest": 535.56,
+    "strongest": 542.81,
     "spy": 592.46
    },
    {
     "date": "2026-04-02",
-    "weakest": 578.03,
-    "strongest": 555.67,
+    "weakest": 570.15,
+    "strongest": 557.68,
     "spy": 612.77
    },
    {
     "date": "2026-04-10",
-    "weakest": 579.47,
-    "strongest": 570.65,
+    "weakest": 571.57,
+    "strongest": 572.71,
     "spy": 634.85
    },
    {
     "date": "2026-04-17",
-    "weakest": 644.35,
-    "strongest": 588.66,
+    "weakest": 635.57,
+    "strongest": 590.79,
     "spy": 663.52
    },
    {
     "date": "2026-04-24",
-    "weakest": 635.92,
-    "strongest": 593.45,
+    "weakest": 627.26,
+    "strongest": 595.59,
     "spy": 667.07
    },
    {
     "date": "2026-05-01",
-    "weakest": 651.7,
-    "strongest": 594.47,
+    "weakest": 642.82,
+    "strongest": 596.62,
     "spy": 673.34
    },
    {
     "date": "2026-05-08",
-    "weakest": 669.83,
-    "strongest": 595.89,
+    "weakest": 660.7,
+    "strongest": 598.04,
     "spy": 689.19
    },
    {
     "date": "2026-05-15",
-    "weakest": 650.98,
-    "strongest": 580.98,
+    "weakest": 642.11,
+    "strongest": 583.08,
     "spy": 690.64
    },
    {
     "date": "2026-05-22",
-    "weakest": 678.14,
-    "strongest": 600.93,
+    "weakest": 668.9,
+    "strongest": 603.1,
     "spy": 696.68
    },
    {
     "date": "2026-05-29",
-    "weakest": 726.93,
-    "strongest": 610.81,
+    "weakest": 717.03,
+    "strongest": 613.02,
     "spy": 706.81
    },
    {
     "date": "2026-06-05",
-    "weakest": 683.53,
-    "strongest": 608.63,
+    "weakest": 674.22,
+    "strongest": 610.83,
     "spy": 689.13
    },
    {
     "date": "2026-06-12",
-    "weakest": 687.48,
-    "strongest": 622.51,
+    "weakest": 678.12,
+    "strongest": 624.76,
     "spy": 693.05
    },
    {
     "date": "2026-06-18",
-    "weakest": 704.25,
-    "strongest": 616.56,
+    "weakest": 694.66,
+    "strongest": 618.79,
     "spy": 699.51
    },
    {
     "date": "2026-06-26",
-    "weakest": 718.98,
-    "strongest": 624.73,
+    "weakest": 709.19,
+    "strongest": 626.99,
     "spy": 682.88
    },
    {
     "date": "2026-07-02",
-    "weakest": 736.87,
-    "strongest": 625.1,
+    "weakest": 726.84,
+    "strongest": 627.37,
     "spy": 697.67
    },
    {
     "date": "2026-07-10",
-    "weakest": 719.83,
-    "strongest": 624.26,
+    "weakest": 710.02,
+    "strongest": 626.52,
     "spy": 707.2
    },
    {
     "date": "2026-07-17",
-    "weakest": 687.68,
-    "strongest": 621.72,
+    "weakest": 678.31,
+    "strongest": 623.97,
     "spy": 696.28
    },
    {
     "date": "2026-07-24",
-    "weakest": 661.28,
-    "strongest": 614.96,
+    "weakest": 652.27,
+    "strongest": 617.18,
     "spy": 692.19
    },
    {
     "date": "2026-07-31",
-    "weakest": 662.98,
-    "strongest": 624.16,
+    "weakest": 653.95,
+    "strongest": 626.41,
     "spy": 699.78
    },
    {
     "date": "2026-08-07",
-    "weakest": 733.06,
-    "strongest": 647.33,
+    "weakest": 723.07,
+    "strongest": 649.67,
     "spy": 724.35
    },
    {
     "date": "2026-08-14",
-    "weakest": 754.49,
-    "strongest": 649.59,
+    "weakest": 744.21,
+    "strongest": 651.94,
     "spy": 727.24
    },
    {
     "date": "2026-08-21",
-    "weakest": 750.68,
-    "strongest": 638.38,
+    "weakest": 740.45,
+    "strongest": 640.69,
     "spy": 717.29
    },
    {
     "date": "2026-08-28",
-    "weakest": 733.35,
-    "strongest": 632.82,
+    "weakest": 723.36,
+    "strongest": 635.11,
     "spy": 720.69
    },
    {
     "date": "2026-09-04",
-    "weakest": 731.35,
-    "strongest": 632.53,
+    "weakest": 721.38,
+    "strongest": 634.82,
     "spy": 721.48
    },
    {
     "date": "2026-09-11",
-    "weakest": 700.14,
-    "strongest": 622.36,
+    "weakest": 690.6,
+    "strongest": 624.61,
     "spy": 715.95
    },
    {
     "date": "2026-09-18",
-    "weakest": 695.97,
-    "strongest": 616.74,
+    "weakest": 686.49,
+    "strongest": 618.97,
     "spy": 715.29
    },
    {
     "date": "2026-09-25",
-    "weakest": 692.56,
-    "strongest": 622.83,
+    "weakest": 683.13,
+    "strongest": 625.08,
     "spy": 724.36
    },
    {
     "date": "2026-10-02",
-    "weakest": 679.38,
-    "strongest": 626.41,
+    "weakest": 670.12,
+    "strongest": 628.68,
     "spy": 722.75
    },
    {
     "date": "2026-10-09",
-    "weakest": 666.32,
-    "strongest": 630.06,
+    "weakest": 657.24,
+    "strongest": 632.34,
     "spy": 731.14
    },
    {
     "date": "2026-10-16",
-    "weakest": 597.82,
-    "strongest": 620.64,
+    "weakest": 589.68,
+    "strongest": 622.89,
     "spy": 716.75
    },
    {
     "date": "2026-10-23",
-    "weakest": 603.59,
-    "strongest": 623.48,
+    "weakest": 595.37,
+    "strongest": 625.74,
     "spy": 713.67
    },
    {
     "date": "2026-10-30",
-    "weakest": 614.33,
-    "strongest": 623.81,
+    "weakest": 605.96,
+    "strongest": 626.07,
     "spy": 709.68
    },
    {
     "date": "2026-11-06",
-    "weakest": 597.03,
-    "strongest": 614.31,
+    "weakest": 588.89,
+    "strongest": 616.53,
     "spy": 690.49
    },
    {
     "date": "2026-11-13",
-    "weakest": 589.79,
-    "strongest": 631.94,
+    "weakest": 581.75,
+    "strongest": 634.22,
     "spy": 708.41
    },
    {
     "date": "2026-11-20",
-    "weakest": 507.42,
-    "strongest": 588.24,
+    "weakest": 500.5,
+    "strongest": 590.36,
     "spy": 647.78
    },
    {
     "date": "2026-11-27",
-    "weakest": 565.81,
-    "strongest": 624.99,
+    "weakest": 558.1,
+    "strongest": 627.25,
     "spy": 683.95
    },
    {
     "date": "2026-12-04",
-    "weakest": 591.65,
-    "strongest": 633.23,
+    "weakest": 583.59,
+    "strongest": 635.52,
     "spy": 683.72
    },
    {
     "date": "2026-12-11",
-    "weakest": 547.19,
-    "strongest": 611.66,
+    "weakest": 539.73,
+    "strongest": 613.87,
     "spy": 662.32
    },
    {
     "date": "2026-12-14",
-    "weakest": 539.34,
-    "strongest": 605.87,
+    "weakest": 531.99,
+    "strongest": 608.06,
     "spy": 654.94
    }
   ],
@@ -4673,19 +4673,19 @@
    "2025-05-23"
   ],
   "totals": {
-   "Q1": 439.3,
-   "Q2": 524.5,
+   "Q1": 432.0,
+   "Q2": 515.8,
    "Q3": 459.7,
-   "Q4": 533.4,
-   "Q5": 505.9,
+   "Q4": 534.0,
+   "Q5": 508.1,
    "SPY": 554.9
   },
   "cagr": {
-   "Q1": 12.37,
-   "Q2": 13.51,
+   "Q1": 12.26,
+   "Q2": 13.41,
    "Q3": 12.66,
    "Q4": 13.63,
-   "Q5": 13.28,
+   "Q5": 13.31,
    "SPY": 13.89
   },
   "start": "2012-07-02",
@@ -4694,7 +4694,7 @@
  "meta": [
   {
    "label": "analyze.py",
-   "value": "\"\"\"Step 5. After removing market beta, do weak balance sheets carry extra credit risk when spreads widen? Jul 2010 - Dec 2026.\n\nImplements PREREGISTRATION.md (plus amendments). Inputs from the earlier steps live in $WORK; every number in the\narticle comes from a JSON file this script writes to ./out/.\n\nv2 (after the first adversarial review):\n- eligibility ($1 price) and liquidity rank use prices as traded (fetch_raw.py), not back-adjusted prices\n- fundamentals: the first filing (strictly before the rebalance day) that reports both EBIT and interest for the\n  latest fiscal year; both values from that one filing\n- stock betas: matched-date OLS with intercept\n- weekly cross-sectional regressions skip weeks that straddle a rebalance and the first partial week\n- before/after-hedge comparisons on identical weeks with identical return accounting (daily long-short, compounded)\n- confidence intervals: Newey-West (weekly: 4 lags; daily episode sums: 5 lags)\n- regime thresholds fixed on Jul 2010 - Dec 2026 for every run\nFlags: --profitable, --clip, --from2012, --delist30 (each delisted exit takes an extra -30% on its last day).\n\"\"\"\nimport json, os, sys\nimport numpy as np, pandas as pd, pyarrow.parquet as pq\n\nWORK = os.environ.get(\"JUNK_WORK\", \"/private/tmp/claude-501/s/858678149708/scratchpad/junk\")\nJB = \"/Users/zach/Desktop/github/july-backtester\"\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = f\"{HERE}/out\"; os.makedirs(OUT, exist_ok=True)\nCLIP = \"--clip\" in sys.argv\nPROFITABLE = \"--profitable\" in sys.argv\nFROM2012 = \"--from2012\" in sys.argv\nDELIST30 = \"--delist30\" in sys.argv\nTAG = \"\".join(t for t, f in [(\"_clip\", CLIP), (\"_profitable\", PROFITABLE), (\"_from2012\", FROM2012), (\"_delist30\", DELIST30)] if f)\nQ = [\"Q1\", \"Q2\", \"Q3\", \"Q4\", \"Q5\"]\nLAB = {\"Q1\": \"Weakest fifth\", \"Q2\": \"Q2\", \"Q3\": \"Q3\", \"Q4\": \"Q4\", \"Q5\": \"Strongest fifth\"}\nORDER = [\"Tightening\", \"Quiet\", \"Widening\"]\n\n# ---------------------------------------------------------------- inputs\nclose = pd.read_parquet(f\"{WORK}/close.parquet\").astype(\"float64\")\ncmap = json.load(open(f\"{WORK}/cikmap.json\"))\nfund = pd.read_parquet(f\"{WORK}/fundamentals.parquet\").sort_values([\"cik\", \"end\", \"filed\"])\nraw_scr = pd.read_parquet(f\"{WORK}/raw_screens.parquet\")\nraw_scr[\"R\"] = pd.to_datetime(raw_scr.R)\n\n\ndef fred(s):\n    d = pd.read_csv(f\"{WORK}/fred/{s}.csv\", index_col=0, parse_dates=True)[s]\n    return pd.to_numeric(d, errors=\"coerce\").dropna()\n\n\ndef etf_daily(sym):\n    tb = pq.read_table(f\"{JB}/parquet_data/data/{sym}.parquet\", columns=[\"Datetime\", \"Close\"])\n    c = pd.Series(tb.column(\"Close\").to_numpy(), index=pd.DatetimeIndex(tb.column(\"Datetime\").to_pandas()).tz_convert(None).normalize())\n    return c[~c.index.duplicated(keep=\"last\")].sort_index()\n\n\nbaa = fred(\"BAA10Y\"); hy = fred(\"BAMLH0A0HYM2\"); ccc = fred(\"BAMLH0A3HYC\"); ig = fred(\"BAMLC0A0CM\")\nret = close.pct_change(fill_method=None)\n# repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio\nfor _, u in pd.read_parquet(f\"{WORK}/unadjusted_splits.parquet\").query(\"date >= '2026-04-22'\").iterrows():   # Norgate data before the seam is adjusted\n    if u.sym in ret.columns and u.date in ret.index and pd.notna(ret.loc[u.date, u.sym]):\n        ret.loc[u.date, u.sym] = (1 + ret.loc[u.date, u.sym]) / u.ratio - 1\nbig = ret.gt(3.0)\n# A daily gain above +300% is dropped only when the next close is back within 1.5x the close before the jump (a one-day\n# spike); sustained jumps (takeovers, trial results, AMC in Jan 2021) are kept. Every case in a held stock is listed\n# in universe_summary.\nnxt_ret = ret.shift(-1)\ndropped_300 = big & ((1 + ret) * (1 + nxt_ret)).le(1.5)\nret = ret.mask(dropped_300)\nif CLIP: ret = ret.clip(-0.4, 0.4)\nspy = ret.pop(\"SPY\"); close = close.drop(columns=\"SPY\")\ndays = close.index\nEND = days[-1]\nlast_bar = close.apply(lambda s: s.last_valid_index())\nif DELIST30:\n    for s in close.columns:\n        if \"-\" in s and last_bar[s] is not None and last_bar[s] < END - pd.Timedelta(days=10):\n            d0 = last_bar[s]\n            ret.loc[d0, s] = (1 + (ret.loc[d0, s] if pd.notna(ret.loc[d0, s]) else 0)) * 0.7 - 1\n\n# ---------------------------------------------------------------- yearly universe\nrebal = [days[days <= f\"{y}-06-30\"][-1] for y in range(2012 if FROM2012 else 2010, 2027)]\nsic = {k: v[\"sic\"] for k, v in cmap.items()}\ncik = {k: int(v[\"cik\"]) for k, v in cmap.items() if v[\"cik\"]}\nfund_by = {c: g for c, g in fund.groupby(\"cik\")}\n\n\ndef coverage(c, R):\n    \"\"\"Latest fiscal year (ended within 15 months) with a 10-K filed strictly before R; values from the FIRST such\n    filing that reports interest expense (non-zero) and EBIT (or pre-tax income), both from that same filing.\"\"\"\n    g = fund_by.get(c)\n    if g is None: return None\n    g = g[(g.filed < R) & (g.end >= R - pd.DateOffset(months=15))]\n    if g.empty: return None\n    g = g[g.end == g.end.max()].sort_values(\"filed\")\n    for _, r in g.iterrows():\n        if pd.isna(r.ie) or r.ie == 0: continue\n        if pd.notna(r.oi): ebit, src = r.oi, \"oi\"\n        elif pd.notna(r.pretax): ebit, src = r.pretax + abs(r.ie), \"pretax\"\n        else: continue\n        return {\"coverage\": ebit / abs(r.ie), \"ebit\": ebit, \"ie\": abs(r.ie), \"end\": r.end, \"filed\": r.filed, \"ebit_src\": src}\n    return None\n\n\ndef matched_beta(rr, m, min_obs=120):\n    \"\"\"OLS slope with intercept of each column of rr on m, on dates where both exist.\"\"\"\n    M = pd.DataFrame(np.repeat(m.values[:, None], rr.shape[1], axis=1), index=rr.index, columns=rr.columns).where(rr.notna())\n    n = rr.notna().sum()\n    mx, my = M.mean(), rr.mean()\n    cov = ((M - mx) * (rr - my)).sum() / (n - 1)\n    var = ((M - mx) ** 2).sum() / (n - 1)\n    return (cov / var).where(n >= min_obs)\n\n\nmembers, diag, fallback_rows = [], [], []\nfor i, R in enumerate(rebal):\n    nxt = rebal[i + 1] if i + 1 < len(rebal) else END\n    win = close.loc[:R].iloc[-252:]\n    hist_ok = win.notna().sum() >= 120\n    scr = raw_scr[raw_scr.R == R].set_index(\"sym\")\n    valid = scr.raw_close.notna() & scr.raw_dvol.notna() & (scr.ratio_cv <= 0.02)\n    px_R = scr.raw_close.where(valid).reindex(close.columns)\n    dv_R = scr.raw_dvol.where(valid).reindex(close.columns)\n    no_raw = hist_ok & px_R.isna() & close.loc[R].notna()\n    elig = hist_ok & (px_R >= 1.0) & dv_R.notna()\n    cand = dv_R[elig].sort_values(ascending=False).head(3000)\n    rows, drop = [], {\"no_sic\": 0, \"financial\": 0, \"no_coverage\": 0}\n    for s, dv in cand.items():\n        try: sc = int(sic.get(s)) if sic.get(s) else None\n        except ValueError: sc = None\n        if sc is None: drop[\"no_sic\"] += 1; continue\n        if 6000 <= sc <= 6799: drop[\"financial\"] += 1; continue\n        cv = coverage(cik[s], R)\n        if cv is None: drop[\"no_coverage\"] += 1; continue\n        rows.append({\"sym\": s, \"cik\": cik[s], \"sic\": sc, \"dvol\": dv, \"price\": px_R[s], \"px_src\": str(scr.source.get(s, \"\")).split(\":\")[0], **cv})\n    U = pd.DataFrame(rows).sort_values(\"dvol\", ascending=False).drop_duplicates(\"cik\").set_index(\"sym\")\n    if PROFITABLE: U = U[U.ebit > 0]\n    rr = ret[U.index].loc[:R].iloc[-252:]\n    U[\"beta\"] = matched_beta(rr, spy.loc[rr.index])\n    U[\"logdv\"] = np.log(U.dvol)\n    U[\"rank\"] = U.coverage.rank(method=\"first\")\n    U[\"q\"] = pd.qcut(U[\"rank\"], 5, labels=Q).astype(str)\n    U[\"weak\"] = 1 - (U[\"rank\"] - 1) / (len(U) - 1)          # 1 = weakest, 0 = strongest\n    U[\"top500\"] = U.dvol.rank(ascending=False) <= 500\n    lb = last_bar.reindex(U.index)\n    U[\"died\"] = lb < nxt - pd.Timedelta(days=10)\n    U[\"delisted\"] = U[\"died\"] & pd.Series([\"-\" in s for s in U.index], index=U.index)\n    U[\"start\"], U[\"stop\"] = R, nxt\n    members.append(U)\n    diag.append({\"rebalance\": str(R.date()), \"traded_without_valid_raw_price\": int(no_raw.sum()), \"liquid_candidates\": int(len(cand)), **drop,\n                 \"names\": int(len(U)), \"issuers\": int(U.cik.nunique()), \"rebuilt_price_pct\": round(float((U.px_src == \"rebuilt\").mean() * 100), 1),\n                 **{f\"{q}_median_coverage\": round(float(U.coverage[U.q == q].median()), 2) for q in Q},\n                 **{f\"{q}_beta\": round(float(U.beta[U.q == q].mean()), 2) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_lossmaking_pct\": round(float((U.ebit[U.q == q] < 0).mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_top500_pct\": round(float(U.top500[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_stopped_in_year_pct\": round(float(U.died[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_delisted_in_year_pct\": round(float(U.delisted[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 \"ebit_from_pretax_pct\": round(float((U.ebit_src == \"pretax\").mean() * 100), 1)})\n    print(diag[-1][\"rebalance\"], len(cand), len(U), \"no raw:\", int(no_raw.sum()), flush=True)\nM = pd.concat(members)\n\n\n# ---------------------------------------------------------------- daily baskets and weekly series\ndef baskets(groups):\n    \"\"\"groups: function(U) -> dict name -> list of symbols. Daily equal-weight returns within each holding period.\"\"\"\n    parts = []\n    for U in members:\n        r = ret.loc[(ret.index > U.start.iloc[0]) & (ret.index <= U.stop.iloc[0])]\n        parts.append(pd.DataFrame({k: r[v].mean(axis=1) for k, v in groups(U).items()}))\n    return pd.concat(parts)\n\n\nB = baskets(lambda U: {q: U.index[U.q == q] for q in Q})\nIWM = etf_daily(\"IWM\").pct_change().reindex(B.index)\nB[\"SPY\"] = spy.loc[B.index]; B[\"IWM\"] = IWM\nB[\"LS\"] = B.Q1 - B.Q5\n\n\ndef weekly(s):\n    \"\"\"Compound daily returns to Friday weeks; label each week by its last actual trading day; keep weeks with >= 3 days.\"\"\"\n    p = s.index.to_period(\"W-FRI\")\n    g = (1 + s).groupby(p)\n    out = g.prod(min_count=1) - 1\n    n = s.groupby(p).count()\n    lastday = pd.Series(s.index, index=s.index).groupby(p).max()\n    out.index = lastday.values\n    return out[(n >= 3).values]\n\n\ndef wk_level(s):\n    s = s.dropna(); p = s.index.to_period(\"W-FRI\"); g = s.groupby(p).last(); g.index = pd.Series(s.index, index=s.index).groupby(p).max().values; return g\n\n\nW = pd.DataFrame({c: weekly(B[c]) for c in Q + [\"SPY\", \"IWM\", \"LS\"]})\nW = W[W.index.dayofweek >= 3]                      # weekly label must be a Thu/Fri close (drops the final partial week)\nbaaw = wk_level(baa)\nbaaw.index = baaw.index.to_period(\"W-FRI\")\ndB = (baaw.diff() * 100)\nW[\"dBAA\"] = dB.reindex(W.index.to_period(\"W-FRI\")).values\nW = W.dropna(subset=[\"dBAA\"])\n# regime thresholds: fixed on the full study window, Jul 2010 - Dec 2026, whatever the run's start\nfixed = dB[(dB.index.start_time >= pd.Timestamp(\"2010-06-26\")) & (dB.index.end_time <= END)]\nlo, hi = fixed.quantile(0.10), fixed.quantile(0.90)\nW[\"regime\"] = np.where(W.dBAA >= hi, \"Widening\", np.where(W.dBAA <= lo, \"Tightening\", \"Quiet\"))\nbaa_lvl = wk_level(baa)\nstress_s = (baa_lvl - baa_lvl.rolling(52, min_periods=26).min()) >= 0.50\n\n# ---------------------------------------------------------------- cross-sectional (Fama-MacBeth) weak coefficient\nlr = np.log1p(ret)\np_all = lr.index.to_period(\"W-FRI\")\nwk_stock = np.expm1(lr.groupby(p_all).sum(min_count=3))\nwk_first = pd.Series(lr.index, index=lr.index).groupby(p_all).min()\nwk_last = pd.Series(lr.index, index=lr.index).groupby(p_all).max()\nfm = []\nfor U in members:\n    X = U.dropna(subset=[\"beta\"])\n    b = X.beta.clip(X.beta.quantile(0.01), X.beta.quantile(0.99))\n    z = lambda s: (s - s.mean()) / s.std()\n    Xm = np.column_stack([np.ones(len(X)), X.weak.values, z(b).values, z(X.logdv).values])\n    inside = wk_stock.index[(wk_first > U.start.iloc[0]).values & (wk_last <= U.stop.iloc[0]).values]\n    for p in inside:\n        y = wk_stock.loc[p, X.index].values\n        k = np.isfinite(y)\n        if k.sum() < 200: continue\n        coef = np.linalg.lstsq(Xm[k], y[k], rcond=None)[0]\n        coef_raw = np.linalg.lstsq(Xm[k][:, :2], y[k], rcond=None)[0]\n        fm.append({\"week\": wk_last[p], \"weak\": coef[1], \"weak_raw\": coef_raw[1], \"n\": int(k.sum())})\nF = pd.DataFrame(fm).set_index(\"week\")\nW = W.join(F[[\"weak\", \"weak_raw\"]], how=\"left\")\n\n\n# ---------------------------------------------------------------- statistics\ndef nw_ols(y, X, lags=4, const=True):\n    X = np.column_stack(([np.ones(len(y))] if const else []) + [np.asarray(c, float) for c in X]); y = np.asarray(y, float)\n    b = np.linalg.lstsq(X, y, rcond=None)[0]; e = y - X @ b\n    XtXi = np.linalg.inv(X.T @ X); S = (X * e[:, None]).T @ (X * e[:, None])\n    for L in range(1, lags + 1):\n        w = 1 - L / (lags + 1); G = (X[L:] * e[L:, None]).T @ (X[:-L] * e[:-L, None]); S += w * (G + G.T)\n    V = XtXi @ S @ XtXi\n    return b, np.sqrt(np.diag(V)), V\n\n\ndef regime_stats(s, reg, lags=4):\n    \"\"\"Means by regime from a regression on regime dummies over the consecutive weekly series, Newey-West SEs.\"\"\"\n    d = pd.DataFrame({\"y\": s, \"r\": reg}).dropna()\n    D_ = [(d.r == g).astype(float).values for g in ORDER]\n    b, se, V = nw_ols(d.y.values * 100, D_, lags=lags, const=False)\n    out = {g: {\"avg_weekly_pct\": round(float(b[j]), 3), \"ci_low\": round(float(b[j] - 1.96 * se[j]), 3), \"ci_high\": round(float(b[j] + 1.96 * se[j]), 3),\n               \"weeks\": int((d.r == g).sum())} for j, g in enumerate(ORDER)}\n    diff = b[2] - b[0]; sd = np.sqrt(V[2, 2] + V[0, 0] - 2 * V[0, 2])\n    out[\"Widening minus Tightening\"] = {\"avg_weekly_pct\": round(float(diff), 3), \"t\": round(float(diff / sd), 2)}\n    return out\n\n\ndef daily_sum_ci(h, lags=5):\n    \"\"\"Sum of daily returns with a Newey-West long-run variance.\"\"\"\n    x = h.values - h.values.mean(); n = len(x)\n    lrv = x @ x / n\n    for L in range(1, min(lags, n - 1) + 1):\n        lrv += 2 * (1 - L / (lags + 1)) * (x[L:] @ x[:-L]) / n\n    return h.sum(), np.sqrt(max(lrv, 0) * n)\n\n\nCODE = open(os.path.abspath(__file__)).read()\n\n\ndef save(name, rows, inputs):\n    json.dump({\"rows\": rows, \"meta\": [{\"label\": \"analyze.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"}, {\"label\": \"Input\", \"value\": inputs}]},\n              open(f\"{OUT}/{name}{TAG}.json\", \"w\"), allow_nan=False, indent=1, default=str)\n\n\n# ---------------------------------------------------------------- 1. regime table (pre-registered test 1 and 3)\nreg_rows = []\nnames = {\"LS\": \"Weakest minus strongest\", \"weak\": \"Weak minus strong, beta and size neutral\", \"weak_raw\": \"Weak minus strong, no controls (rank slope)\"}\nfor q in Q + [\"LS\", \"SPY\", \"weak\", \"weak_raw\"]:\n    st = regime_stats(W[q], W.regime)\n    for g in ORDER + [\"Widening minus Tightening\"]:\n        reg_rows.append({\"regime\": g, \"series\": names.get(q, LAB.get(q, q)), **st[g]})\nsave(\"regime_returns\", {\"rows\": reg_rows, \"thresholds_bp\": {\"tightening_at_or_below\": round(float(lo), 2), \"widening_at_or_above\": round(float(hi), 2)},\n                        \"weeks_total\": int(len(W)), \"first_week\": str(W.index[0].date()), \"last_week\": str(W.index[-1].date()),\n                        \"fm_weeks\": int(W.weak.notna().sum())},\n     \"Average weekly return by the week's change in BAA10Y (top/bottom 10% of weekly changes, Jul 2010 - Dec 2026). Weekly long-short = compounded daily Q1-Q5. 95% CI and t: Newey-West, 4 lags, regression on regime dummies.\")\n\n# ---------------------------------------------------------------- 2. time-series regressions (test 2) + HYG-IEF (exploratory)\nts = {}\nW[\"HYX\"] = (weekly(etf_daily(\"HYG\").pct_change().reindex(B.index)) - weekly(etf_daily(\"IEF\").pct_change().reindex(B.index))).reindex(W.index)\nfor q in [\"LS\", \"Q1\", \"Q5\", \"weak\"]:\n    d = W.dropna(subset=[q])\n    b, se, _ = nw_ols(d[q] * 100, [d.SPY * 100, d.dBAA / 10])\n    b2, se2, _ = nw_ols(d[q] * 100, [d.dBAA / 10])\n    ts[q] = {\"alpha_pct_wk\": round(b[0], 3), \"spy_beta\": round(b[1], 3), \"per_10bp_baa_pct\": round(b[2], 3), \"t_baa\": round(b[2] / se[2], 2),\n             \"no_mkt_per_10bp_baa_pct\": round(b2[1], 3), \"no_mkt_t\": round(b2[1] / se2[1], 2), \"weeks\": int(len(d))}\n    if q in (\"LS\", \"weak\"):\n        d = d.dropna(subset=[\"HYX\"])\n        b, se, _ = nw_ols(d[q] * 100, [d.SPY * 100, d.HYX * 100])\n        b2, se2, _ = nw_ols(d[q] * 100, [d.HYX * 100])\n        ts[q + \"_hyg_ief\"] = {\"per_1pct_hyx_after_mkt\": round(b[2], 3), \"t_after_mkt\": round(b[2] / se[2], 2),\n                              \"per_1pct_hyx_alone\": round(b2[1], 3), \"t_alone\": round(b2[1] / se2[1], 2), \"weeks\": int(len(d))}\nsave(\"timeseries_regressions\", ts, \"Weekly return (%) = a + b*SPY (%) + c*(weekly BAA10Y change / 10bp), Newey-West 4 lags (ex post: uses the same week's SPY). HYG-IEF rows added after seeing results.\")\n\n# ---------------------------------------------------------------- 3. growth index (chart 1)\nidx = (1 + B[Q + [\"SPY\"]].fillna(0)).cumprod() * 100\nwi = idx.groupby(idx.index.to_period(\"W-FRI\")).tail(1)\nyrs = (idx.index[-1] - idx.index[0]).days / 365.25\nsave(\"index\", {\"rows\": [{\"date\": str(d.date()), \"weakest\": round(float(r.Q1), 2), \"strongest\": round(float(r.Q5), 2), \"spy\": round(float(r.SPY), 2)} for d, r in wi.iterrows()],\n               \"stress_weeks\": [str(d.date()) for d in stress_s[stress_s].index if d >= B.index[0]],\n               \"totals\": {q: round(float(idx[q].iloc[-1] - 100), 1) for q in Q + [\"SPY\"]},\n               \"cagr\": {q: round(float(((idx[q].iloc[-1] / 100) ** (1 / yrs) - 1) * 100), 2) for q in Q + [\"SPY\"]},\n               \"start\": str(B.index[0].date()), \"end\": str(B.index[-1].date())},\n     \"Equal-weight daily total returns by interest-coverage fifth, rebalanced each June; 100 = first day; dates are actual last trading days of each week. Stress = BAA10Y >= 0.50pp above its trailing 52-week low.\")\n\n# ---------------------------------------------------------------- 4. hedges (revised brief)\nHEDGES = {\"SPY, 1-year beta\": ([\"SPY\"], 252), \"SPY, 2-year beta\": ([\"SPY\"], 504), \"IWM, 1-year beta\": ([\"IWM\"], 252),\n          \"SPY + IWM, 1-year betas\": ([\"SPY\", \"IWM\"], 252), \"SPY + IWM, 2-year betas\": ([\"SPY\", \"IWM\"], 504)}\nD = B[[\"LS\", \"SPY\", \"IWM\"]]\n\n\ndef betas_at(t, cols, win, min_obs=150):\n    h = D.loc[D.index < t].dropna(subset=[\"LS\"] + cols).iloc[-win:]\n    if len(h) < min_obs: return None, len(h)\n    X = np.column_stack([np.ones(len(h))] + [h[c].values for c in cols])\n    return np.linalg.lstsq(X, h.LS.values, rcond=None)[0][1:], len(h)\n\n\ndef spy_window(lo_, hi_):\n    c = (1 + D.SPY.loc[lo_:hi_].fillna(0)).cumprod(); pk = c.idxmax(); tr = c.loc[pk:].idxmin(); return pk, tr\n\n\nEPI = {\"2011 debt ceiling, euro crisis\": (\"2011-03-01\", \"2011-12-31\"), \"2015-16 energy credit stress\": (\"2015-04-01\", \"2016-03-31\"),\n       \"Q4 2018\": (\"2018-09-01\", \"2018-12-31\"), \"2020 Covid crash\": (\"2020-01-01\", \"2020-04-30\"), \"2022 rate shock\": (\"2022-01-01\", \"2022-12-31\")}\nEPI = {k: spy_window(*v) for k, v in EPI.items() if pd.Timestamp(v[0]) > B.index[0]}\nEPI[\"2026, since the high-yield low\"] = (pd.Timestamp(\"2026-08-28\"), END)\n\nep_rows, eh = [], []\nfor k, (a, b_) in EPI.items():\n    seg = D.loc[(D.index > a) & (D.index <= b_)].dropna(subset=[\"LS\"])\n    if len(seg) < 10 or D.loc[D.index < a].LS.notna().sum() < 150: continue\n    r = B.loc[seg.index]; tot = (1 + r.fillna(0)).prod() - 1\n    ep_rows.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"days\": int(len(seg)),\n                    \"weakest_pct\": round(float(tot.Q1 * 100), 1), \"strongest_pct\": round(float(tot.Q5 * 100), 1), \"spy_pct\": round(float(tot.SPY * 100), 1),\n                    \"baa10y_change_bp\": round(float((baa.loc[:b_].iloc[-1] - baa.loc[:a].iloc[-1]) * 100)),\n                    \"hy_oas_change_bp\": round(float((hy.loc[:b_].iloc[-1] - hy.loc[:a].iloc[-1]) * 100)) if a >= hy.index[0] else None,\n                    \"ccc_oas_change_bp\": round(float((ccc.loc[:b_].iloc[-1] - ccc.loc[:a].iloc[-1]) * 100)) if a >= ccc.index[0] else None})\n    for hname, (cols, win) in [(\"Unhedged\", ([], 0))] + list(HEDGES.items()):\n        if cols:\n            bb, used = betas_at(a, cols, win)\n            if bb is None: continue\n            h = seg.LS - seg[cols].fillna(0).values @ bb\n        else:\n            bb, used, h = [], 0, seg.LS\n        tot_, sd = daily_sum_ci(h)\n        path = h.cumsum() * 100\n        eh.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"days\": int(len(seg)), \"hedge\": hname,\n                   \"betas\": [round(float(x), 2) for x in bb], \"beta_days\": int(used),\n                   \"gap_pts\": round(float(tot_ * 100), 1), \"ci_low\": round(float((tot_ - 1.96 * sd) * 100), 1), \"ci_high\": round(float((tot_ + 1.96 * sd) * 100), 1),\n                   \"path_min_pts\": round(float(path.min()), 1), \"path_min_date\": str(path.idxmin().date()),\n                   \"path_max_pts\": round(float(path.max()), 1), \"path_max_date\": str(path.idxmax().date())})\nsave(\"episodes\", ep_rows, \"Cumulative basket returns over each episode window (rule-based: SPY closing peak to the following trough in each named period; 2026 from the ICE HY OAS low).\")\nsave(\"episode_hedges\", eh, \"Weak-minus-strong gap over each episode = sum of daily (Q1 - Q5), percentage points, before and after subtracting beta x benchmark; \"\n     \"betas on the days before the episode (2011: about 210 days, so 1- and 2-year versions coincide). 95% CI: Newey-West long-run variance, 5 lags; ignores \"\n     \"estimation error in the betas. Path min/max = extremes of the running sum.\")\n\n# weekly hedged series, betas re-estimated each month start on prior data; identical weeks for every hedge and the unhedged gap\ndl = {\"Unhedged\": D.LS.copy()}  # masked below to the days every hedge covers\nfor hname, (cols, win) in HEDGES.items():\n    out = pd.Series(np.nan, index=D.index)\n    for _, ix in D.groupby(D.index.to_period(\"M\")).groups.items():\n        bb, _ = betas_at(ix[0], cols, win)\n        if bb is None: continue\n        seg = D.loc[ix]; out.loc[ix] = seg.LS - seg[cols].fillna(0).values @ bb\n    dl[hname] = out\nDL = pd.DataFrame(dl); DL = DL[DL.notna().all(axis=1)]          # identical daily observations for every series\nWH = pd.DataFrame({k: weekly(DL[k]) for k in DL.columns}).reindex(W.index)\ncommon = WH.notna().all(axis=1)\nWH = WH[common]\nrh = []\nfor hname in WH.columns:\n    st = regime_stats(WH[hname], W.regime[common])\n    for g in ORDER + [\"Widening minus Tightening\"]:\n        rh.append({\"hedge\": hname, \"regime\": g, **st[g]})\nsave(\"regime_hedged\", {\"rows\": rh, \"first_week\": str(WH.index[0].date()), \"weeks\": int(len(WH))},\n     \"Weekly weak-minus-strong (compounded daily Q1-Q5) by Baa-Treasury regime, unhedged and after hedging with betas re-estimated each month on the prior 252/504 days; \"\n     \"all on the same weeks (those where every hedge is defined). Newey-West 4 lags.\")\n\n# ---------------------------------------------------------------- 5. recent overlay (ICE OAS, pilot definitions)\ndef lvl_p(v):\n    v = v.dropna(); g = v.groupby(v.index.to_period(\"W-FRI\")).last(); return g\nS = pd.DataFrame({k: lvl_p(v) for k, v in {\"hy\": hy, \"ig\": ig, \"ccc\": ccc}.items()}).diff() * 100   # indexed by calendar week\nJw = W.join(WH[[\"Unhedged\", \"SPY + IWM, 1-year betas\"]], how=\"left\")\nJw.index = Jw.index.to_period(\"W-FRI\")\nJ = Jw.join(S, how=\"inner\").dropna(subset=[\"hy\", \"ig\", \"ccc\"])\nJ = J[J.index >= J.index[0]]\nJ[\"pr\"] = np.select([(J.hy >= 10) & (J.ig >= 3), (J.ccc >= 20) & (J.ig < 3), J.hy <= -10], [\"Broad widening\", \"Narrow widening\", \"Tightening\"], \"Quiet\")\nPR = [\"Tightening\", \"Quiet\", \"Narrow widening\", \"Broad widening\"]\nrec = []\nfor q, lab in [(\"Q1\", \"Weakest fifth\"), (\"Q5\", \"Strongest fifth\"), (\"Unhedged\", \"Weak minus strong, unhedged\"),\n               (\"SPY + IWM, 1-year betas\", \"Weak minus strong, SPY + IWM hedge\"), (\"weak\", \"Weak minus strong, beta and size neutral (rank slope)\")]:\n    d = J[[q, \"pr\"]].copy(); d[q] = d[q].fillna(0); d[\"miss\"] = J[q].isna()   # keep calendar spacing; missing weeks get a dummy\n    X = [(d.pr == g).astype(float).values * (~d.miss).values for g in PR] + ([d.miss.astype(float).values] if d.miss.any() else [])\n    b, se, _ = nw_ols(d[q].values * 100, X, lags=4, const=False)\n    for j, g in enumerate(PR):\n        rec.append({\"regime\": g, \"series\": lab, \"avg_weekly_pct\": round(float(b[j]), 3), \"ci_low\": round(float(b[j] - 1.96 * se[j]), 3),\n                    \"ci_high\": round(float(b[j] + 1.96 * se[j]), 3), \"weeks\": int(((d.pr == g) & ~d.miss).sum())})\nsave(\"recent_overlay\", {\"rows\": rec, \"first_week\": str(J.index[0].end_time.date()), \"last_week\": str(J.index[-1].end_time.date()), \"weeks\": int(len(J))},\n     \"Dec 2023 - Dec 2026 calendar weeks with ICE BofA OAS (FRED), pilot regime definitions, long-window universe. Regime means estimated jointly with regime dummies on the consecutive weekly series; Newey-West 4 lags.\")\n\n# ---------------------------------------------------------------- 6. size split (pre-registered robustness)\nsub = []\nfor lab, sel in [(\"Largest 500 by dollar volume\", lambda U: U.top500), (\"Rest of universe\", lambda U: ~U.top500)]:\n    def grp(U, sel=sel):\n        U2 = U[sel(U)]\n        if len(U2) < 100: return {\"Q1\": [], \"Q5\": []}\n        qq = pd.qcut(U2.coverage.rank(method=\"first\"), 5, labels=Q).astype(str)\n        return {\"Q1\": U2.index[qq == \"Q1\"], \"Q5\": U2.index[qq == \"Q5\"]}\n    bb = baskets(grp).dropna()\n    ls = weekly(bb.Q1 - bb.Q5).reindex(W.index).dropna()\n    st = regime_stats(ls, W.regime.reindex(ls.index))\n    b, se, _ = nw_ols(ls * 100, [W.SPY.reindex(ls.index) * 100, W.dBAA.reindex(ls.index) / 10])\n    sub.append({\"universe\": lab, **{f\"LS_{g.lower()}_pct\": st[g][\"avg_weekly_pct\"] for g in ORDER}, \"LS_per_10bp_after_mkt\": round(b[2], 3), \"t\": round(b[2] / se[2], 2)})\nsave(\"size_split\", sub, \"Weakest-minus-strongest fifth re-sorted inside each size group; regime averages and BAA10Y slope after SPY (Newey-West).\")\n\n# ---------------------------------------------------------------- 7. diagnostics\nheld = {q: set(M.index[M.q == q]) for q in (\"Q1\", \"Q5\")}\naudit = []\nfor (d0, s) in big.stack()[lambda x: x].index:\n    if s == \"SPY\": continue\n    m_ = [U for U in members if U.start.iloc[0] < d0 <= U.stop.iloc[0] and s in U.index]\n    if m_:\n        cs = close[s].dropna(); k = cs.index.get_loc(d0)\n        audit.append({\"date\": str(d0.date()), \"sym\": s, \"fifth\": m_[0].loc[s, \"q\"], \"close_before\": round(float(cs.iloc[k - 1]), 4), \"close\": round(float(cs.iloc[k]), 4),\n                      \"close_next\": round(float(cs.iloc[k + 1]), 4) if k + 1 < len(cs) else None, \"dropped_as_spike\": bool(dropped_300.loc[d0, s])})\nsave(\"universe_summary\", {\"unique_securities\": int(M.index.nunique()), \"unique_issuers\": int(M.cik.nunique()),\n                          \"unique_delisted_securities\": int(sum(\"-\" in x for x in M.index.unique())),\n                          \"unique_delisted_issuers\": int(M[[(\"-\" in x) for x in M.index]].cik.nunique()),\n                          \"stock_years\": int(len(M)), \"stopped_in_holding_year_pct\": round(float(M.died.mean() * 100), 1),\n                          \"q1_lossmaking_pct\": round(float((M.ebit[M.q == \"Q1\"] < 0).mean() * 100), 1),\n                          \"q1_beta_mean\": round(float(M.beta[M.q == \"Q1\"].mean()), 2), \"q5_beta_mean\": round(float(M.beta[M.q == \"Q5\"].mean()), 2),\n                          \"stock_years_ebit_from_pretax_pct\": round(float((M.ebit_src == \"pretax\").mean() * 100), 1),\n                          \"over_300pct_days_in_held_names\": audit},\n     \"Pooled across all yearly rebalances.\")\nsave(\"universe_diagnostics\", diag, \"Per-rebalance universe size and fifth characteristics.\")\n\nprint(pd.DataFrame(reg_rows).query(\"series in ['Weakest minus strongest','Weak minus strong, beta and size neutral']\").to_string())\nprint(json.dumps(ts)); print(pd.DataFrame(eh).query(\"hedge in ['Unhedged','SPY + IWM, 1-year betas']\").to_string()); print(pd.DataFrame(rh).to_string())\nprint(pd.DataFrame(sub).to_string()); print(\"thresholds\", lo, hi, \"weeks\", len(W))\n",
+   "value": "\"\"\"Step 5. After removing market beta, do weak balance sheets carry extra credit risk when spreads widen? Jul 2010 - Dec 2026.\n\nImplements PREREGISTRATION.md (plus amendments). Inputs from the earlier steps live in $WORK; every number in the\narticle comes from a JSON file this script writes to ./out/.\n\nv2 (after the first adversarial review):\n- eligibility ($1 price) and liquidity rank use prices as traded (fetch_raw.py), not back-adjusted prices\n- fundamentals: the first filing (strictly before the rebalance day) that reports both EBIT and interest for the\n  latest fiscal year; both values from that one filing\n- stock betas: matched-date OLS with intercept\n- weekly cross-sectional regressions skip weeks that straddle a rebalance and the first partial week\n- before/after-hedge comparisons on identical weeks with identical return accounting (daily long-short, compounded)\n- confidence intervals: Newey-West (weekly: 4 lags; daily episode sums: 5 lags)\n- regime thresholds fixed on Jul 2010 - Dec 2026 for every run\nFlags: --profitable, --clip, --from2012, --delist30 (each delisted exit takes an extra -30% on its last day).\n\"\"\"\nimport json, os, sys\nimport numpy as np, pandas as pd, pyarrow.parquet as pq\n\nWORK = os.environ.get(\"JUNK_WORK\", \"/private/tmp/claude-501/s/858678149708/scratchpad/junk\")\nJB = \"/Users/zach/Desktop/github/july-backtester\"\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = f\"{HERE}/out\"; os.makedirs(OUT, exist_ok=True)\nCLIP = \"--clip\" in sys.argv\nPROFITABLE = \"--profitable\" in sys.argv\nFROM2012 = \"--from2012\" in sys.argv\nDELIST30 = \"--delist30\" in sys.argv\nTAG = \"\".join(t for t, f in [(\"_clip\", CLIP), (\"_profitable\", PROFITABLE), (\"_from2012\", FROM2012), (\"_delist30\", DELIST30)] if f)\nQ = [\"Q1\", \"Q2\", \"Q3\", \"Q4\", \"Q5\"]\nLAB = {\"Q1\": \"Weakest fifth\", \"Q2\": \"Q2\", \"Q3\": \"Q3\", \"Q4\": \"Q4\", \"Q5\": \"Strongest fifth\"}\nORDER = [\"Tightening\", \"Quiet\", \"Widening\"]\n\n# ---------------------------------------------------------------- inputs\nclose = pd.read_parquet(f\"{WORK}/close.parquet\").astype(\"float64\")\ncmap = json.load(open(f\"{WORK}/cikmap.json\"))\nfund = pd.read_parquet(f\"{WORK}/fundamentals.parquet\").sort_values([\"cik\", \"end\", \"filed\"])\nraw_scr = pd.read_parquet(f\"{WORK}/raw_screens.parquet\")\nraw_scr[\"R\"] = pd.to_datetime(raw_scr.R)\n\n\ndef fred(s):\n    d = pd.read_csv(f\"{WORK}/fred/{s}.csv\", index_col=0, parse_dates=True)[s]\n    return pd.to_numeric(d, errors=\"coerce\").dropna()\n\n\ndef etf_daily(sym):\n    tb = pq.read_table(f\"{JB}/parquet_data/data/{sym}.parquet\", columns=[\"Datetime\", \"Close\"])\n    c = pd.Series(tb.column(\"Close\").to_numpy(), index=pd.DatetimeIndex(tb.column(\"Datetime\").to_pandas()).tz_convert(None).normalize())\n    return c[~c.index.duplicated(keep=\"last\")].sort_index()\n\n\nbaa = fred(\"BAA10Y\"); hy = fred(\"BAMLH0A0HYM2\"); ccc = fred(\"BAMLH0A3HYC\"); ig = fred(\"BAMLC0A0CM\")\nret = close.pct_change(fill_method=None)\n# repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio\nfor _, u in pd.read_parquet(f\"{WORK}/unadjusted_splits.parquet\").query(\"date >= '2026-04-22'\").iterrows():   # Norgate data before the seam is adjusted\n    if u.sym in ret.columns and u.date in ret.index and pd.notna(ret.loc[u.date, u.sym]):\n        ret.loc[u.date, u.sym] = (1 + ret.loc[u.date, u.sym]) / u.ratio - 1\n# documented corporate-action conversions the price files splice as one series (corporate_action_overrides.csv)\nOVR = pd.read_csv(f\"{HERE}/corporate_action_overrides.csv\", parse_dates=[\"date\"])\nfor _, o in OVR.iterrows():\n    if o.sym in ret.columns: ret.loc[o.date, o.sym] = o[\"return\"]\nbig = ret.gt(3.0)\n# A daily gain above +300% is treated as a one-day price error only when the next close is back within 1.5x the close\n# before the jump; then both legs are replaced by their combined move on the second day. Sustained jumps (takeovers,\n# trial results, AMC in Jan 2021) are kept. Every case in a held stock is listed in universe_summary.\nnxt_ret = ret.shift(-1)\ndropped_300 = big & ((1 + ret) * (1 + nxt_ret)).le(1.5)\ncombined = ((1 + ret) * (1 + nxt_ret) - 1).where(dropped_300).shift(1)\nret = ret.mask(dropped_300)\nret = ret.where(combined.isna(), combined)\nif CLIP: ret = ret.clip(-0.4, 0.4)\nspy = ret.pop(\"SPY\"); close = close.drop(columns=\"SPY\")\ndays = close.index\nEND = days[-1]\nlast_bar = close.apply(lambda s: s.last_valid_index())\nif DELIST30:\n    for s in close.columns:\n        if \"-\" in s and last_bar[s] is not None and last_bar[s] < END - pd.Timedelta(days=10):\n            d0 = last_bar[s]\n            ret.loc[d0, s] = (1 + (ret.loc[d0, s] if pd.notna(ret.loc[d0, s]) else 0)) * 0.7 - 1\n\n# ---------------------------------------------------------------- yearly universe\nrebal = [days[days <= f\"{y}-06-30\"][-1] for y in range(2012 if FROM2012 else 2010, 2027)]\nsic = {k: v[\"sic\"] for k, v in cmap.items()}\ncik = {k: int(v[\"cik\"]) for k, v in cmap.items() if v[\"cik\"]}\nfund_by = {c: g for c, g in fund.groupby(\"cik\")}\n\n\ndef coverage(c, R):\n    \"\"\"Latest fiscal year (ended within 15 months) with a 10-K filed strictly before R; values from the FIRST such\n    filing that reports interest expense (non-zero) and EBIT (or pre-tax income), both from that same filing.\"\"\"\n    g = fund_by.get(c)\n    if g is None: return None\n    g = g[(g.filed < R) & (g.end >= R - pd.DateOffset(months=15))]\n    if g.empty: return None\n    g = g[g.end == g.end.max()].sort_values(\"filed\")\n    for _, r in g.iterrows():\n        if pd.isna(r.ie) or r.ie == 0: continue\n        if pd.notna(r.oi): ebit, src = r.oi, \"oi\"\n        elif pd.notna(r.pretax): ebit, src = r.pretax + abs(r.ie), \"pretax\"\n        else: continue\n        return {\"coverage\": ebit / abs(r.ie), \"ebit\": ebit, \"ie\": abs(r.ie), \"end\": r.end, \"filed\": r.filed, \"ebit_src\": src}\n    return None\n\n\ndef matched_beta(rr, m, min_obs=120):\n    \"\"\"OLS slope with intercept of each column of rr on m, on dates where both exist.\"\"\"\n    M = pd.DataFrame(np.repeat(m.values[:, None], rr.shape[1], axis=1), index=rr.index, columns=rr.columns).where(rr.notna())\n    n = rr.notna().sum()\n    mx, my = M.mean(), rr.mean()\n    cov = ((M - mx) * (rr - my)).sum() / (n - 1)\n    var = ((M - mx) ** 2).sum() / (n - 1)\n    return (cov / var).where(n >= min_obs)\n\n\nmembers, diag, fallback_rows = [], [], []\nfor i, R in enumerate(rebal):\n    nxt = rebal[i + 1] if i + 1 < len(rebal) else END\n    win = close.loc[:R].iloc[-252:]\n    hist_ok = win.notna().sum() >= 120\n    scr = raw_scr[raw_scr.R == R].set_index(\"sym\")\n    valid = scr.raw_close.notna() & scr.raw_dvol.notna() & (scr.ratio_cv <= 0.02)\n    px_R = scr.raw_close.where(valid).reindex(close.columns)\n    dv_R = scr.raw_dvol.where(valid).reindex(close.columns)\n    no_raw = hist_ok & px_R.isna() & close.loc[R].notna()\n    elig = hist_ok & (px_R >= 1.0) & dv_R.notna()\n    cand = dv_R[elig].sort_values(ascending=False).head(3000)\n    rows, drop = [], {\"no_sic\": 0, \"financial\": 0, \"no_coverage\": 0}\n    for s, dv in cand.items():\n        try: sc = int(sic.get(s)) if sic.get(s) else None\n        except ValueError: sc = None\n        if sc is None: drop[\"no_sic\"] += 1; continue\n        if 6000 <= sc <= 6799: drop[\"financial\"] += 1; continue\n        cv = coverage(cik[s], R)\n        if cv is None: drop[\"no_coverage\"] += 1; continue\n        rows.append({\"sym\": s, \"cik\": cik[s], \"sic\": sc, \"dvol\": dv, \"price\": px_R[s], \"px_src\": str(scr.source.get(s, \"\")).split(\":\")[0], **cv})\n    U = pd.DataFrame(rows).sort_values(\"dvol\", ascending=False).drop_duplicates(\"cik\").set_index(\"sym\")\n    if PROFITABLE: U = U[U.ebit > 0]\n    rr = ret[U.index].loc[:R].iloc[-252:]\n    U[\"beta\"] = matched_beta(rr, spy.loc[rr.index])\n    U[\"logdv\"] = np.log(U.dvol)\n    U[\"rank\"] = U.coverage.rank(method=\"first\")\n    U[\"q\"] = pd.qcut(U[\"rank\"], 5, labels=Q).astype(str)\n    U[\"weak\"] = 1 - (U[\"rank\"] - 1) / (len(U) - 1)          # 1 = weakest, 0 = strongest\n    U[\"top500\"] = U.dvol.rank(ascending=False) <= 500\n    lb = last_bar.reindex(U.index)\n    U[\"died\"] = lb < nxt - pd.Timedelta(days=10)\n    U[\"delisted\"] = U[\"died\"] & pd.Series([\"-\" in s for s in U.index], index=U.index)\n    U[\"start\"], U[\"stop\"] = R, nxt\n    members.append(U)\n    diag.append({\"rebalance\": str(R.date()), \"traded_without_valid_raw_price\": int(no_raw.sum()), \"liquid_candidates\": int(len(cand)), **drop,\n                 \"names\": int(len(U)), \"issuers\": int(U.cik.nunique()), \"rebuilt_price_pct\": round(float((U.px_src == \"rebuilt\").mean() * 100), 1),\n                 **{f\"{q}_median_coverage\": round(float(U.coverage[U.q == q].median()), 2) for q in Q},\n                 **{f\"{q}_beta\": round(float(U.beta[U.q == q].mean()), 2) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_lossmaking_pct\": round(float((U.ebit[U.q == q] < 0).mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_top500_pct\": round(float(U.top500[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_stopped_in_year_pct\": round(float(U.died[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_delisted_in_year_pct\": round(float(U.delisted[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 \"ebit_from_pretax_pct\": round(float((U.ebit_src == \"pretax\").mean() * 100), 1)})\n    print(diag[-1][\"rebalance\"], len(cand), len(U), \"no raw:\", int(no_raw.sum()), flush=True)\nM = pd.concat(members)\n\n\n# ---------------------------------------------------------------- daily baskets and weekly series\ndef baskets(groups):\n    \"\"\"groups: function(U) -> dict name -> list of symbols. Daily equal-weight returns within each holding period.\"\"\"\n    parts = []\n    for U in members:\n        r = ret.loc[(ret.index > U.start.iloc[0]) & (ret.index <= U.stop.iloc[0])]\n        parts.append(pd.DataFrame({k: r[v].mean(axis=1) for k, v in groups(U).items()}))\n    return pd.concat(parts)\n\n\nB = baskets(lambda U: {q: U.index[U.q == q] for q in Q})\nIWM = etf_daily(\"IWM\").pct_change().reindex(B.index)\nB[\"SPY\"] = spy.loc[B.index]; B[\"IWM\"] = IWM\nB[\"LS\"] = B.Q1 - B.Q5\n\n\ndef weekly(s):\n    \"\"\"Compound daily returns to Friday weeks; label each week by its last actual trading day; keep weeks with >= 3 days.\"\"\"\n    p = s.index.to_period(\"W-FRI\")\n    g = (1 + s).groupby(p)\n    out = g.prod(min_count=1) - 1\n    n = s.groupby(p).count()\n    lastday = pd.Series(s.index, index=s.index).groupby(p).max()\n    out.index = lastday.values\n    return out[(n >= 3).values]\n\n\ndef wk_level(s):\n    s = s.dropna(); p = s.index.to_period(\"W-FRI\"); g = s.groupby(p).last(); g.index = pd.Series(s.index, index=s.index).groupby(p).max().values; return g\n\n\nW = pd.DataFrame({c: weekly(B[c]) for c in Q + [\"SPY\", \"IWM\", \"LS\"]})\nW = W[W.index.dayofweek >= 3]                      # weekly label must be a Thu/Fri close (drops the final partial week)\nbaaw = wk_level(baa)\nbaaw.index = baaw.index.to_period(\"W-FRI\")\ndB = (baaw.diff() * 100)\nW[\"dBAA\"] = dB.reindex(W.index.to_period(\"W-FRI\")).values\nW = W.dropna(subset=[\"dBAA\"])\n# regime thresholds: fixed on the full study window, Jul 2010 - Dec 2026, whatever the run's start\nfixed = dB[(dB.index.start_time >= pd.Timestamp(\"2010-06-26\")) & (dB.index.end_time <= END)]\nlo, hi = fixed.quantile(0.10), fixed.quantile(0.90)\nW[\"regime\"] = np.where(W.dBAA >= hi, \"Widening\", np.where(W.dBAA <= lo, \"Tightening\", \"Quiet\"))\nbaa_lvl = wk_level(baa)\nstress_s = (baa_lvl - baa_lvl.rolling(52, min_periods=26).min()) >= 0.50\n\n# ---------------------------------------------------------------- cross-sectional (Fama-MacBeth) weak coefficient\nlr = np.log1p(ret)\np_all = lr.index.to_period(\"W-FRI\")\nwk_stock = np.expm1(lr.groupby(p_all).sum(min_count=3))\nwk_first = pd.Series(lr.index, index=lr.index).groupby(p_all).min()\nwk_last = pd.Series(lr.index, index=lr.index).groupby(p_all).max()\nfm = []\nfor U in members:\n    X = U.dropna(subset=[\"beta\"])\n    b = X.beta.clip(X.beta.quantile(0.01), X.beta.quantile(0.99))\n    z = lambda s: (s - s.mean()) / s.std()\n    Xm = np.column_stack([np.ones(len(X)), X.weak.values, z(b).values, z(X.logdv).values])\n    inside = wk_stock.index[(wk_first > U.start.iloc[0]).values & (wk_last <= U.stop.iloc[0]).values]\n    for p in inside:\n        y = wk_stock.loc[p, X.index].values\n        k = np.isfinite(y)\n        if k.sum() < 200: continue\n        coef = np.linalg.lstsq(Xm[k], y[k], rcond=None)[0]\n        coef_raw = np.linalg.lstsq(Xm[k][:, :2], y[k], rcond=None)[0]\n        fm.append({\"week\": wk_last[p], \"weak\": coef[1], \"weak_raw\": coef_raw[1], \"n\": int(k.sum())})\nF = pd.DataFrame(fm).set_index(\"week\")\nW = W.join(F[[\"weak\", \"weak_raw\"]], how=\"left\")\n\n\n# ---------------------------------------------------------------- statistics\ndef nw_ols(y, X, lags=4, const=True):\n    X = np.column_stack(([np.ones(len(y))] if const else []) + [np.asarray(c, float) for c in X]); y = np.asarray(y, float)\n    b = np.linalg.lstsq(X, y, rcond=None)[0]; e = y - X @ b\n    XtXi = np.linalg.inv(X.T @ X); S = (X * e[:, None]).T @ (X * e[:, None])\n    for L in range(1, lags + 1):\n        w = 1 - L / (lags + 1); G = (X[L:] * e[L:, None]).T @ (X[:-L] * e[:-L, None]); S += w * (G + G.T)\n    V = XtXi @ S @ XtXi\n    return b, np.sqrt(np.diag(V)), V\n\n\ndef regime_stats(s, reg, lags=4):\n    \"\"\"Means by regime from a regression on regime dummies over the consecutive weekly series, Newey-West SEs.\"\"\"\n    d = pd.DataFrame({\"y\": s, \"r\": reg}).dropna()\n    D_ = [(d.r == g).astype(float).values for g in ORDER]\n    b, se, V = nw_ols(d.y.values * 100, D_, lags=lags, const=False)\n    out = {g: {\"avg_weekly_pct\": round(float(b[j]), 3), \"ci_low\": round(float(b[j] - 1.96 * se[j]), 3), \"ci_high\": round(float(b[j] + 1.96 * se[j]), 3),\n               \"weeks\": int((d.r == g).sum())} for j, g in enumerate(ORDER)}\n    diff = b[2] - b[0]; sd = np.sqrt(V[2, 2] + V[0, 0] - 2 * V[0, 2])\n    out[\"Widening minus Tightening\"] = {\"avg_weekly_pct\": round(float(diff), 3), \"t\": round(float(diff / sd), 2)}\n    return out\n\n\ndef daily_sum_ci(h, lags=5):\n    \"\"\"Sum of daily returns with a Newey-West long-run variance.\"\"\"\n    x = h.values - h.values.mean(); n = len(x)\n    lrv = x @ x / n\n    for L in range(1, min(lags, n - 1) + 1):\n        lrv += 2 * (1 - L / (lags + 1)) * (x[L:] @ x[:-L]) / n\n    return h.sum(), np.sqrt(max(lrv, 0) * n)\n\n\nCODE = open(os.path.abspath(__file__)).read()\n\n\ndef save(name, rows, inputs):\n    json.dump({\"rows\": rows, \"meta\": [{\"label\": \"analyze.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"}, {\"label\": \"Input\", \"value\": inputs}]},\n              open(f\"{OUT}/{name}{TAG}.json\", \"w\"), allow_nan=False, indent=1, default=str)\n\n\n# ---------------------------------------------------------------- 1. regime table (pre-registered test 1 and 3)\nreg_rows = []\nnames = {\"LS\": \"Weakest minus strongest\", \"weak\": \"Weak minus strong, beta and size neutral\", \"weak_raw\": \"Weak minus strong, no controls (rank slope)\"}\nfor q in Q + [\"LS\", \"SPY\", \"weak\", \"weak_raw\"]:\n    st = regime_stats(W[q], W.regime)\n    for g in ORDER + [\"Widening minus Tightening\"]:\n        reg_rows.append({\"regime\": g, \"series\": names.get(q, LAB.get(q, q)), **st[g]})\nsave(\"regime_returns\", {\"rows\": reg_rows, \"thresholds_bp\": {\"tightening_at_or_below\": round(float(lo), 2), \"widening_at_or_above\": round(float(hi), 2)},\n                        \"weeks_total\": int(len(W)), \"first_week\": str(W.index[0].date()), \"last_week\": str(W.index[-1].date()),\n                        \"fm_weeks\": int(W.weak.notna().sum())},\n     \"Average weekly return by the week's change in BAA10Y (top/bottom 10% of weekly changes, Jul 2010 - Dec 2026). Weekly long-short = compounded daily Q1-Q5. 95% CI and t: Newey-West, 4 lags, regression on regime dummies.\")\n\n# ---------------------------------------------------------------- 2. time-series regressions (test 2) + HYG-IEF (exploratory)\nts = {}\nW[\"HYX\"] = (weekly(etf_daily(\"HYG\").pct_change().reindex(B.index)) - weekly(etf_daily(\"IEF\").pct_change().reindex(B.index))).reindex(W.index)\nfor q in [\"LS\", \"Q1\", \"Q5\", \"weak\"]:\n    d = W.dropna(subset=[q])\n    b, se, _ = nw_ols(d[q] * 100, [d.SPY * 100, d.dBAA / 10])\n    b2, se2, _ = nw_ols(d[q] * 100, [d.dBAA / 10])\n    ts[q] = {\"alpha_pct_wk\": round(b[0], 3), \"spy_beta\": round(b[1], 3), \"per_10bp_baa_pct\": round(b[2], 3), \"t_baa\": round(b[2] / se[2], 2),\n             \"no_mkt_per_10bp_baa_pct\": round(b2[1], 3), \"no_mkt_t\": round(b2[1] / se2[1], 2), \"weeks\": int(len(d))}\n    if q in (\"LS\", \"weak\"):\n        d = d.dropna(subset=[\"HYX\"])\n        b, se, _ = nw_ols(d[q] * 100, [d.SPY * 100, d.HYX * 100])\n        b2, se2, _ = nw_ols(d[q] * 100, [d.HYX * 100])\n        ts[q + \"_hyg_ief\"] = {\"per_1pct_hyx_after_mkt\": round(b[2], 3), \"t_after_mkt\": round(b[2] / se[2], 2),\n                              \"per_1pct_hyx_alone\": round(b2[1], 3), \"t_alone\": round(b2[1] / se2[1], 2), \"weeks\": int(len(d))}\nsave(\"timeseries_regressions\", ts, \"Weekly return (%) = a + b*SPY (%) + c*(weekly BAA10Y change / 10bp), Newey-West 4 lags (ex post: uses the same week's SPY). HYG-IEF rows added after seeing results.\")\n\n# ---------------------------------------------------------------- 3. growth index (chart 1)\nidx = (1 + B[Q + [\"SPY\"]].fillna(0)).cumprod() * 100\nwi = idx.groupby(idx.index.to_period(\"W-FRI\")).tail(1)\nyrs = (idx.index[-1] - idx.index[0]).days / 365.25\nsave(\"index\", {\"rows\": [{\"date\": str(d.date()), \"weakest\": round(float(r.Q1), 2), \"strongest\": round(float(r.Q5), 2), \"spy\": round(float(r.SPY), 2)} for d, r in wi.iterrows()],\n               \"stress_weeks\": [str(d.date()) for d in stress_s[stress_s].index if d >= B.index[0]],\n               \"totals\": {q: round(float(idx[q].iloc[-1] - 100), 1) for q in Q + [\"SPY\"]},\n               \"cagr\": {q: round(float(((idx[q].iloc[-1] / 100) ** (1 / yrs) - 1) * 100), 2) for q in Q + [\"SPY\"]},\n               \"start\": str(B.index[0].date()), \"end\": str(B.index[-1].date())},\n     \"Equal-weight daily total returns by interest-coverage fifth, rebalanced each June; 100 = first day; dates are actual last trading days of each week. Stress = BAA10Y >= 0.50pp above its trailing 52-week low.\")\n\n# ---------------------------------------------------------------- 4. hedges (revised brief)\nHEDGES = {\"SPY, 1-year beta\": ([\"SPY\"], 252), \"SPY, 2-year beta\": ([\"SPY\"], 504), \"IWM, 1-year beta\": ([\"IWM\"], 252),\n          \"SPY + IWM, 1-year betas\": ([\"SPY\", \"IWM\"], 252), \"SPY + IWM, 2-year betas\": ([\"SPY\", \"IWM\"], 504)}\nD = B[[\"LS\", \"SPY\", \"IWM\"]]\n\n\ndef betas_at(t, cols, win, min_obs=150):\n    h = D.loc[D.index < t].dropna(subset=[\"LS\"] + cols).iloc[-win:]\n    if len(h) < min_obs: return None, len(h)\n    X = np.column_stack([np.ones(len(h))] + [h[c].values for c in cols])\n    return np.linalg.lstsq(X, h.LS.values, rcond=None)[0][1:], len(h)\n\n\ndef spy_window(lo_, hi_):\n    c = (1 + D.SPY.loc[lo_:hi_].fillna(0)).cumprod(); pk = c.idxmax(); tr = c.loc[pk:].idxmin(); return pk, tr\n\n\nEPI = {\"2011 debt ceiling, euro crisis\": (\"2011-03-01\", \"2011-12-31\"), \"2015-16 energy credit stress\": (\"2015-04-01\", \"2016-03-31\"),\n       \"Q4 2018\": (\"2018-09-01\", \"2018-12-31\"), \"2020 Covid crash\": (\"2020-01-01\", \"2020-04-30\"), \"2022 rate shock\": (\"2022-01-01\", \"2022-12-31\")}\nEPI = {k: spy_window(*v) for k, v in EPI.items() if pd.Timestamp(v[0]) > B.index[0]}\nEPI[\"2026, since the high-yield low\"] = (pd.Timestamp(\"2026-08-28\"), END)\n\nep_rows, eh = [], []\nfor k, (a, b_) in EPI.items():\n    seg = D.loc[(D.index > a) & (D.index <= b_)].dropna(subset=[\"LS\"])\n    if len(seg) < 10 or D.loc[D.index < a].LS.notna().sum() < 150: continue\n    r = B.loc[seg.index]; tot = (1 + r.fillna(0)).prod() - 1\n    ep_rows.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"days\": int(len(seg)),\n                    \"weakest_pct\": round(float(tot.Q1 * 100), 1), \"strongest_pct\": round(float(tot.Q5 * 100), 1), \"spy_pct\": round(float(tot.SPY * 100), 1),\n                    \"baa10y_change_bp\": round(float((baa.loc[:b_].iloc[-1] - baa.loc[:a].iloc[-1]) * 100)),\n                    \"hy_oas_change_bp\": round(float((hy.loc[:b_].iloc[-1] - hy.loc[:a].iloc[-1]) * 100)) if a >= hy.index[0] else None,\n                    \"ccc_oas_change_bp\": round(float((ccc.loc[:b_].iloc[-1] - ccc.loc[:a].iloc[-1]) * 100)) if a >= ccc.index[0] else None})\n    for hname, (cols, win) in [(\"Unhedged\", ([], 0))] + list(HEDGES.items()):\n        if cols:\n            bb, used = betas_at(a, cols, win)\n            if bb is None: continue\n            h = seg.LS - seg[cols].fillna(0).values @ bb\n        else:\n            bb, used, h = [], 0, seg.LS\n        tot_, sd = daily_sum_ci(h)\n        path = h.cumsum() * 100\n        eh.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"days\": int(len(seg)), \"hedge\": hname,\n                   \"betas\": [round(float(x), 2) for x in bb], \"beta_days\": int(used),\n                   \"gap_pts\": round(float(tot_ * 100), 1), \"ci_low\": round(float((tot_ - 1.96 * sd) * 100), 1), \"ci_high\": round(float((tot_ + 1.96 * sd) * 100), 1),\n                   \"path_min_pts\": round(float(path.min()), 1), \"path_min_date\": str(path.idxmin().date()),\n                   \"path_max_pts\": round(float(path.max()), 1), \"path_max_date\": str(path.idxmax().date())})\nsave(\"episodes\", ep_rows, \"Cumulative basket returns over each episode window (rule-based: SPY closing peak to the following trough in each named period; 2026 from the ICE HY OAS low).\")\nsave(\"episode_hedges\", eh, \"Weak-minus-strong gap over each episode = sum of daily (Q1 - Q5), percentage points, before and after subtracting beta x benchmark; \"\n     \"betas on the days before the episode (2011: about 210 days, so 1- and 2-year versions coincide). 95% CI: Newey-West long-run variance, 5 lags; ignores \"\n     \"estimation error in the betas. Path min/max = extremes of the running sum.\")\n\n# weekly hedged series, betas re-estimated each month start on prior data; identical weeks for every hedge and the unhedged gap\ndl = {\"Unhedged\": D.LS.copy()}  # masked below to the days every hedge covers\nfor hname, (cols, win) in HEDGES.items():\n    out = pd.Series(np.nan, index=D.index)\n    for _, ix in D.groupby(D.index.to_period(\"M\")).groups.items():\n        bb, _ = betas_at(ix[0], cols, win)\n        if bb is None: continue\n        seg = D.loc[ix]; out.loc[ix] = seg.LS - seg[cols].fillna(0).values @ bb\n    dl[hname] = out\nDL = pd.DataFrame(dl); DL = DL[DL.notna().all(axis=1)]          # identical daily observations for every series\nWH = pd.DataFrame({k: weekly(DL[k]) for k in DL.columns}).reindex(W.index)\ncommon = WH.notna().all(axis=1)\nWH = WH[common]\nrh = []\nfor hname in WH.columns:\n    st = regime_stats(WH[hname], W.regime[common])\n    for g in ORDER + [\"Widening minus Tightening\"]:\n        rh.append({\"hedge\": hname, \"regime\": g, **st[g]})\nsave(\"regime_hedged\", {\"rows\": rh, \"first_week\": str(WH.index[0].date()), \"weeks\": int(len(WH))},\n     \"Weekly weak-minus-strong (compounded daily Q1-Q5) by Baa-Treasury regime, unhedged and after hedging with betas re-estimated each month on the prior 252/504 days; \"\n     \"all on the same weeks (those where every hedge is defined). Newey-West 4 lags.\")\n\n# ---------------------------------------------------------------- 5. recent overlay (ICE OAS, pilot definitions)\ndef lvl_p(v):\n    v = v.dropna(); g = v.groupby(v.index.to_period(\"W-FRI\")).last(); return g\nS = pd.DataFrame({k: lvl_p(v) for k, v in {\"hy\": hy, \"ig\": ig, \"ccc\": ccc}.items()}).diff() * 100   # indexed by calendar week\nJw = W.join(WH[[\"Unhedged\", \"SPY + IWM, 1-year betas\"]], how=\"left\")\nJw.index = Jw.index.to_period(\"W-FRI\")\nJ = Jw.join(S, how=\"inner\").dropna(subset=[\"hy\", \"ig\", \"ccc\"])\nJ = J[J.index >= J.index[0]]\nJ[\"pr\"] = np.select([(J.hy >= 10) & (J.ig >= 3), (J.ccc >= 20) & (J.ig < 3), J.hy <= -10], [\"Broad widening\", \"Narrow widening\", \"Tightening\"], \"Quiet\")\nPR = [\"Tightening\", \"Quiet\", \"Narrow widening\", \"Broad widening\"]\nrec = []\nfor q, lab in [(\"Q1\", \"Weakest fifth\"), (\"Q5\", \"Strongest fifth\"), (\"Unhedged\", \"Weak minus strong, unhedged\"),\n               (\"SPY + IWM, 1-year betas\", \"Weak minus strong, SPY + IWM hedge\"), (\"weak\", \"Weak minus strong, beta and size neutral (rank slope)\")]:\n    d = J[[q, \"pr\"]].copy(); d[q] = d[q].fillna(0); d[\"miss\"] = J[q].isna()   # keep calendar spacing; missing weeks get a dummy\n    X = [(d.pr == g).astype(float).values * (~d.miss).values for g in PR] + ([d.miss.astype(float).values] if d.miss.any() else [])\n    b, se, _ = nw_ols(d[q].values * 100, X, lags=4, const=False)\n    for j, g in enumerate(PR):\n        rec.append({\"regime\": g, \"series\": lab, \"avg_weekly_pct\": round(float(b[j]), 3), \"ci_low\": round(float(b[j] - 1.96 * se[j]), 3),\n                    \"ci_high\": round(float(b[j] + 1.96 * se[j]), 3), \"weeks\": int(((d.pr == g) & ~d.miss).sum())})\nsave(\"recent_overlay\", {\"rows\": rec, \"first_week\": str(J.index[0].end_time.date()), \"last_week\": str(J.index[-1].end_time.date()), \"weeks\": int(len(J))},\n     \"Dec 2023 - Dec 2026 calendar weeks with ICE BofA OAS (FRED), pilot regime definitions, long-window universe. Regime means estimated jointly with regime dummies on the consecutive weekly series; Newey-West 4 lags.\")\n\n# ---------------------------------------------------------------- 6. size split (pre-registered robustness)\nsub = []\nfor lab, sel in [(\"Largest 500 by dollar volume\", lambda U: U.top500), (\"Rest of universe\", lambda U: ~U.top500)]:\n    def grp(U, sel=sel):\n        U2 = U[sel(U)]\n        if len(U2) < 100: return {\"Q1\": [], \"Q5\": []}\n        qq = pd.qcut(U2.coverage.rank(method=\"first\"), 5, labels=Q).astype(str)\n        return {\"Q1\": U2.index[qq == \"Q1\"], \"Q5\": U2.index[qq == \"Q5\"]}\n    bb = baskets(grp).dropna()\n    ls = weekly(bb.Q1 - bb.Q5).reindex(W.index).dropna()\n    st = regime_stats(ls, W.regime.reindex(ls.index))\n    b, se, _ = nw_ols(ls * 100, [W.SPY.reindex(ls.index) * 100, W.dBAA.reindex(ls.index) / 10])\n    sub.append({\"universe\": lab, **{f\"LS_{g.lower()}_pct\": st[g][\"avg_weekly_pct\"] for g in ORDER}, \"LS_per_10bp_after_mkt\": round(b[2], 3), \"t\": round(b[2] / se[2], 2)})\nsave(\"size_split\", sub, \"Weakest-minus-strongest fifth re-sorted inside each size group; regime averages and BAA10Y slope after SPY (Newey-West).\")\n\n# ---------------------------------------------------------------- 7. diagnostics\nheld = {q: set(M.index[M.q == q]) for q in (\"Q1\", \"Q5\")}\naudit = []\nfor (d0, s) in big.stack()[lambda x: x].index:\n    if s == \"SPY\": continue\n    m_ = [U for U in members if U.start.iloc[0] < d0 <= U.stop.iloc[0] and s in U.index]\n    if m_:\n        cs = close[s].dropna(); k = cs.index.get_loc(d0)\n        audit.append({\"date\": str(d0.date()), \"sym\": s, \"fifth\": m_[0].loc[s, \"q\"], \"close_before\": round(float(cs.iloc[k - 1]), 4), \"close\": round(float(cs.iloc[k]), 4),\n                      \"close_next\": round(float(cs.iloc[k + 1]), 4) if k + 1 < len(cs) else None, \"dropped_as_spike\": bool(dropped_300.loc[d0, s])})\nsave(\"universe_summary\", {\"unique_securities\": int(M.index.nunique()), \"unique_issuers\": int(M.cik.nunique()),\n                          \"unique_delisted_securities\": int(sum(\"-\" in x for x in M.index.unique())),\n                          \"unique_delisted_issuers\": int(M[[(\"-\" in x) for x in M.index]].cik.nunique()),\n                          \"stock_years\": int(len(M)), \"stopped_in_holding_year_pct\": round(float(M.died.mean() * 100), 1),\n                          \"q1_lossmaking_pct\": round(float((M.ebit[M.q == \"Q1\"] < 0).mean() * 100), 1),\n                          \"q1_beta_mean\": round(float(M.beta[M.q == \"Q1\"].mean()), 2), \"q5_beta_mean\": round(float(M.beta[M.q == \"Q5\"].mean()), 2),\n                          \"stock_years_ebit_from_pretax_pct\": round(float((M.ebit_src == \"pretax\").mean() * 100), 1),\n                          \"over_300pct_days_in_held_names\": audit, \"corporate_action_overrides\": OVR.assign(date=OVR.date.astype(str)).to_dict(\"records\")},\n     \"Pooled across all yearly rebalances.\")\nsave(\"universe_diagnostics\", diag, \"Per-rebalance universe size and fifth characteristics.\")\n\nprint(pd.DataFrame(reg_rows).query(\"series in ['Weakest minus strongest','Weak minus strong, beta and size neutral']\").to_string())\nprint(json.dumps(ts)); print(pd.DataFrame(eh).query(\"hedge in ['Unhedged','SPY + IWM, 1-year betas']\").to_string()); print(pd.DataFrame(rh).to_string())\nprint(pd.DataFrame(sub).to_string()); print(\"thresholds\", lo, hi, \"weeks\", len(W))\n",
    "type": "code",
    "lang": "python"
   },
