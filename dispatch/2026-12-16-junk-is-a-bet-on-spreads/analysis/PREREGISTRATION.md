@@ -1,0 +1,60 @@
+# Pre-registration: Junk Is a Bet on Spreads (long window)
+
+Written 2026-12-16, before any long-window return was computed. The 3-year pilot (Dec 2023 to Dec 2026,
+today's S&P 500 + Russell 2000 lists) had already been run, so the pilot thresholds below are not blind; the
+long-window thresholds are new and were fixed without looking at returns.
+
+## Question
+Do stocks with weak balance sheets fall more than strong ones when credit spreads widen, and does that survive
+controlling for market beta and size?
+
+## Universe (rebuilt every year)
+- Norgate US stocks, listed and delisted (survivorship-free daily prices, total return), linked to SEC filers by
+  ticker-as-of-date through Polygon reference data. Common stocks only.
+- Rebalance on the last trading day of June each year, 2010 to 2026. Hold to the next rebalance (last period ends
+  at the last bar in the data).
+- At each rebalance: at least 120 trading days of history in the prior year, a close of at least $1, then the 3,000
+  largest by median daily dollar volume over the prior 63 trading days.
+- Drop SIC 6000-6799 (banks, insurers, REITs, other financials) and names with no SIC.
+
+## Balance-sheet measure
+- Interest coverage = EBIT / |interest expense|, from the latest 10-K annual period that was filed on or before the
+  rebalance date and ended no more than 15 months before it (SEC XBRL companyfacts, `filed` date = point in time).
+- EBIT = OperatingIncomeLoss; if absent, pre-tax income from continuing operations + interest expense.
+- Interest expense: first available of InterestExpense, InterestAndDebtExpense, InterestExpenseNonoperating,
+  InterestExpenseDebt. Reported as zero: coverage set to the maximum (strongest). Not reported at all: excluded.
+- Fifths by coverage at each rebalance. Q1 = weakest, Q5 = strongest.
+
+## Returns
+- Equal-weight daily returns within each fifth (daily-rebalanced), compounded to Friday-to-Friday weeks.
+- A delisted stock simply stops contributing after its last bar (no delisting return is available).
+- Daily returns above +300% treated as data errors (dropped). No other clipping in the main run.
+
+## Credit spread for the long window
+- Moody's Baa corporate yield minus the 10-year Treasury (FRED BAA10Y), weekly (Friday) level and change.
+- BAA10Y is a proxy: an investment-grade-edge spread, not high yield, and not duration-matched. ICE BofA HY/CCC/IG
+  OAS (FRED serves only 3 years) are used for the recent-period overlay only.
+
+## Regimes (fixed now)
+- Long window, by the weekly change in BAA10Y over the full sample:
+  - Widening = top 10% of weekly changes; Tightening = bottom 10%; Quiet = the middle 80%.
+- Spread-stress shading on charts: weeks when BAA10Y is at least 0.50 percentage points above its trailing
+  52-week low.
+- Recent overlay (Dec 2023 to Dec 2026), pilot definitions unchanged: Broad widening = HY +10bp or more and IG +3bp
+  or more; Narrow widening = CCC +20bp or more with IG under +3bp; Tightening = HY -10bp or more; else Quiet.
+
+## Tests
+1. Average weekly return per fifth in each regime, with n and 95% confidence intervals (mean +/- 1.96 standard
+   errors), and the Q1-Q5 difference with its own interval.
+2. Time series: weekly Q1-Q5 regressed on the SPY weekly return and the weekly BAA10Y change (Newey-West, 4 lags).
+   The BAA10Y coefficient is the spread sensitivity left after market beta.
+3. Cross-section (the deciding test): each week, regress stock returns on the weakness rank (0 = strongest,
+   1 = weakest within the year's universe), the stock's market beta (252-day daily beta to SPY at the rebalance)
+   and log dollar volume (size). The weekly weakness coefficient is the return of a beta- and size-neutral
+   weak-minus-strong portfolio. Report its regime averages and its slope on the BAA10Y change. The thesis survives
+   only if this coefficient is still significantly more negative in Widening than in Tightening weeks.
+
+## Robustness (reported whatever they show)
+- Daily returns clipped at +/-40% (pilot convention).
+- Coverage sort restricted to profitable firms (EBIT > 0), so "weak" means indebted rather than loss-making.
+- Same split inside the largest 500 and the rest of the universe.
