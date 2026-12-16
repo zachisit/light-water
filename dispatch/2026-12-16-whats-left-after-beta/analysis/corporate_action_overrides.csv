@@ -1,2 +1,2 @@
-sym,date,return,reason,source
-OTEL-202103,2013-05-28,-0.0033,"Bankruptcy exchange: old IDS units extinguished, 100 IDS units became 20 new common shares; the file splices the two securities. Exchange-adjusted move about -0.33%, not +398%.",https://www.sec.gov/Archives/edgar/data/1288359/000118811213001680/ex99-2.htm
+sym,common_from,reason,source
+OTEL-202103,2013-05-28,"Before the May 2013 bankruptcy exchange the file holds Otelco's IDS units (a share bundled with subordinated debt), not common stock. The old shares were extinguished and the debt component received the new common shares, so the IDS history is dropped and the new common stock starts on its first day with its own history requirement.",https://www.sec.gov/Archives/edgar/data/1288359/000118811213001680/ex99-2.htm

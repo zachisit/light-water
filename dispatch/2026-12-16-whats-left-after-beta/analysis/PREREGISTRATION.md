@@ -101,6 +101,8 @@ profitable subsample belong to Amendment 2 (added after results), not to the pre
 
 Round-3 corrections (same day): the rebuilt price no longer undoes splits that the price files never applied
 (those found by `split_check.py`); rebuilt dollar volume uses the corpus close x volume directly, which is already
-as traded (99.5% within 20% of Polygon unadjusted dollar volume). A one-day spike, if ever found, replaces both legs
-by their combined move. Corporate-action conversions spliced into one price series are corrected from the
-company's filing, listed in `corporate_action_overrides.csv` (Otelco, May 2013).
+as traded (99.5% within 20% of Polygon unadjusted dollar volume). A one-day spike, if ever found, is held flat on the bad
+day and given the combined two-day move on the next, so its weight is kept. Files that splice a non-common
+instrument onto common stock have that history dropped, listed with sources in `corporate_action_overrides.csv`
+(Otelco's IDS units before its May 2013 bankruptcy exchange). The rebuilt screen prices skip only the post-seam
+unapplied splits that `analyze.py` repairs.

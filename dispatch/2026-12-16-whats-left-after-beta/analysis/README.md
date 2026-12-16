@@ -15,7 +15,7 @@ Run in order (Python 3, pandas, numpy, pyarrow, matplotlib). Intermediate data g
 | 3b | `fetch_raw.py` | Unadjusted (as-traded) closes and dollar volume at each June rebalance, for the $1 floor and liquidity rank; renamed tickers re-fetched; otherwise rebuilt by undoing later splits and dividends (validated in `out/raw_fallback_validation.json`). |
 | 3c | `split_check.py` | Splits the price files did not adjust for after the April 2026 seam (`out/unadjusted_splits.json`); `analyze.py` repairs them. Run `fetch_raw.py` again afterwards so the rebuilt screen prices skip them. |
 | 4 | FRED | `curl -o $JUNK_WORK/fred/<ID>.csv "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>"` for BAA10Y, BAMLH0A0HYM2, BAMLH0A3HYC, BAMLC0A0CM. |
-| 4b | `corporate_action_overrides.csv` | Documented corrections for conversions spliced into one price series, with sources. |
+| 4b | `corporate_action_overrides.csv` | Files that splice a non-common instrument onto common stock: that history is dropped (with sources). |
 | 5 | `analyze.py` | Main run. `--profitable` and `--clip` are pre-registered robustness runs; `--from2012` and `--delist30` are extra sensitivity checks (suffix on each JSON). |
 | 5b | `reconcile_2026.py` | Why the 2026 hedged gap differs from the pilot: one ingredient changed at a time (`out/reconcile_2026.json`). |
 | 6 | `mapping_coverage.py` | How many delistings could be linked to a filer. |

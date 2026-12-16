@@ -36,7 +36,7 @@ for _, u in pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= 
         raw.loc[u.date, u.sym] = (1 + raw.loc[u.date, u.sym]) / u.ratio - 1
 _sp = raw.gt(3.0) & ((1 + raw) * (1 + raw.shift(-1))).le(1.5)      # same spike rule as analyze.py
 _cb = ((1 + raw) * (1 + raw.shift(-1)) - 1).where(_sp).shift(1)
-raw = raw.mask(_sp); raw = raw.where(_cb.isna(), _cb)
+raw = raw.mask(_sp, 0.0); raw = raw.where(_cb.isna(), _cb)
 spy = raw.pop("SPY"); close = close.drop(columns="SPY")
 
 

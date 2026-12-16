@@ -50,15 +50,15 @@ def etf_daily(sym):
 
 
 baa = fred("BAA10Y"); hy = fred("BAMLH0A0HYM2"); ccc = fred("BAMLH0A3HYC"); ig = fred("BAMLC0A0CM")
+# instruments that were not common stock for part of their file (corporate_action_overrides.csv): drop that history
+OVR = pd.read_csv(f"{HERE}/corporate_action_overrides.csv", parse_dates=["common_from"])
+for _, o in OVR.iterrows():
+    if o.sym in close.columns: close.loc[close.index < o.common_from, o.sym] = np.nan
 ret = close.pct_change(fill_method=None)
 # repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio
 for _, u in pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= '2026-04-22'").iterrows():   # Norgate data before the seam is adjusted
     if u.sym in ret.columns and u.date in ret.index and pd.notna(ret.loc[u.date, u.sym]):
         ret.loc[u.date, u.sym] = (1 + ret.loc[u.date, u.sym]) / u.ratio - 1
-# documented corporate-action conversions the price files splice as one series (corporate_action_overrides.csv)
-OVR = pd.read_csv(f"{HERE}/corporate_action_overrides.csv", parse_dates=["date"])
-for _, o in OVR.iterrows():
-    if o.sym in ret.columns: ret.loc[o.date, o.sym] = o["return"]
 big = ret.gt(3.0)
 # A daily gain above +300% is treated as a one-day price error only when the next close is back within 1.5x the close
 # before the jump; then both legs are replaced by their combined move on the second day. Sustained jumps (takeovers,
@@ -66,8 +66,8 @@ big = ret.gt(3.0)
 nxt_ret = ret.shift(-1)
 dropped_300 = big & ((1 + ret) * (1 + nxt_ret)).le(1.5)
 combined = ((1 + ret) * (1 + nxt_ret) - 1).where(dropped_300).shift(1)
-ret = ret.mask(dropped_300)
-ret = ret.where(combined.isna(), combined)
+ret = ret.mask(dropped_300, 0.0)                       # keep the stock's weight: flat on the bad day ...
+ret = ret.where(combined.isna(), combined)             # ... and the true two-day move on the next
 if CLIP: ret = ret.clip(-0.4, 0.4)
 spy = ret.pop("SPY"); close = close.drop(columns="SPY")
 days = close.index
@@ -437,7 +437,7 @@ save("universe_summary", {"unique_securities": int(M.index.nunique()), "unique_i
                           "q1_lossmaking_pct": round(float((M.ebit[M.q == "Q1"] < 0).mean() * 100), 1),
                           "q1_beta_mean": round(float(M.beta[M.q == "Q1"].mean()), 2), "q5_beta_mean": round(float(M.beta[M.q == "Q5"].mean()), 2),
                           "stock_years_ebit_from_pretax_pct": round(float((M.ebit_src == "pretax").mean() * 100), 1),
-                          "over_300pct_days_in_held_names": audit, "corporate_action_overrides": OVR.assign(date=OVR.date.astype(str)).to_dict("records")},
+                          "over_300pct_days_in_held_names": audit, "corporate_action_overrides": OVR.assign(common_from=OVR.common_from.astype(str)).to_dict("records")},
      "Pooled across all yearly rebalances.")
 save("universe_diagnostics", diag, "Per-rebalance universe size and fifth characteristics.")
 

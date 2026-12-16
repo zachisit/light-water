@@ -128,7 +128,8 @@ def corp_actions(tickers):
 
 UNADJ = set()
 if os.path.exists(f"{WORK}/unadjusted_splits.parquet"):          # split_check.py: splits the price files never applied
-    _u = pd.read_parquet(f"{WORK}/unadjusted_splits.parquet"); UNADJ = set(zip(_u.sym, _u.split_date))
+    _u = pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= '2026-04-22'")   # same post-seam set analyze.py repairs
+    UNADJ = set(zip(_u.sym, _u.split_date))
 
 
 def rebuild(sym, tickers):
