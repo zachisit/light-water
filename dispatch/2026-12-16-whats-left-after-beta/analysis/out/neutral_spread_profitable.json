@@ -1,0 +1,6029 @@
+{
+ "rows": [
+  {
+   "date": "2010-07-02",
+   "neutral": 100.0,
+   "raw": 99.09,
+   "baa10y": 3.04,
+   "stress": true
+  },
+  {
+   "date": "2010-07-09",
+   "neutral": 100.0,
+   "raw": 100.2,
+   "baa10y": 3.07,
+   "stress": true
+  },
+  {
+   "date": "2010-07-16",
+   "neutral": 100.0,
+   "raw": 99.27,
+   "baa10y": 3.04,
+   "stress": true
+  },
+  {
+   "date": "2010-07-23",
+   "neutral": 100.0,
+   "raw": 100.86,
+   "baa10y": 2.95,
+   "stress": true
+  },
+  {
+   "date": "2010-07-30",
+   "neutral": 100.0,
+   "raw": 101.58,
+   "baa10y": 2.91,
+   "stress": true
+  },
+  {
+   "date": "2010-08-06",
+   "neutral": 100.0,
+   "raw": 101.24,
+   "baa10y": 2.94,
+   "stress": true
+  },
+  {
+   "date": "2010-08-13",
+   "neutral": 100.0,
+   "raw": 100.7,
+   "baa10y": 3.05,
+   "stress": true
+  },
+  {
+   "date": "2010-08-20",
+   "neutral": 100.0,
+   "raw": 99.38,
+   "baa10y": 2.9,
+   "stress": true
+  },
+  {
+   "date": "2010-08-27",
+   "neutral": 100.0,
+   "raw": 99.4,
+   "baa10y": 2.96,
+   "stress": true
+  },
+  {
+   "date": "2010-09-03",
+   "neutral": 100.0,
+   "raw": 99.3,
+   "baa10y": 2.97,
+   "stress": true
+  },
+  {
+   "date": "2010-09-10",
+   "neutral": 100.0,
+   "raw": 98.31,
+   "baa10y": 2.94,
+   "stress": true
+  },
+  {
+   "date": "2010-09-17",
+   "neutral": 100.0,
+   "raw": 96.8,
+   "baa10y": 3.03,
+   "stress": true
+  },
+  {
+   "date": "2010-09-24",
+   "neutral": 100.0,
+   "raw": 96.17,
+   "baa10y": 3.05,
+   "stress": true
+  },
+  {
+   "date": "2010-10-01",
+   "neutral": 100.0,
+   "raw": 97.28,
+   "baa10y": 3.07,
+   "stress": true
+  },
+  {
+   "date": "2010-10-08",
+   "neutral": 100.0,
+   "raw": 99.07,
+   "baa10y": 3.21,
+   "stress": true
+  },
+  {
+   "date": "2010-10-15",
+   "neutral": 100.0,
+   "raw": 97.81,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2010-10-22",
+   "neutral": 100.0,
+   "raw": 97.9,
+   "baa10y": 3.18,
+   "stress": true
+  },
+  {
+   "date": "2010-10-29",
+   "neutral": 100.0,
+   "raw": 96.92,
+   "baa10y": 3.15,
+   "stress": true
+  },
+  {
+   "date": "2010-11-05",
+   "neutral": 100.0,
+   "raw": 97.71,
+   "baa10y": 3.27,
+   "stress": true
+  },
+  {
+   "date": "2010-11-12",
+   "neutral": 100.0,
+   "raw": 97.29,
+   "baa10y": 3.24,
+   "stress": true
+  },
+  {
+   "date": "2010-11-19",
+   "neutral": 100.0,
+   "raw": 96.5,
+   "baa10y": 3.11,
+   "stress": true
+  },
+  {
+   "date": "2010-11-26",
+   "neutral": 100.0,
+   "raw": 94.85,
+   "baa10y": 3.07,
+   "stress": true
+  },
+  {
+   "date": "2010-12-03",
+   "neutral": 100.0,
+   "raw": 95.22,
+   "baa10y": 3.02,
+   "stress": true
+  },
+  {
+   "date": "2010-12-10",
+   "neutral": 100.0,
+   "raw": 96.11,
+   "baa10y": 2.79,
+   "stress": false
+  },
+  {
+   "date": "2010-12-17",
+   "neutral": 100.0,
+   "raw": 97.35,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2010-12-24",
+   "neutral": 100.0,
+   "raw": 97.36,
+   "baa10y": 2.7,
+   "stress": false
+  },
+  {
+   "date": "2010-12-31",
+   "neutral": 100.0,
+   "raw": 98.25,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2011-01-07",
+   "neutral": 100.0,
+   "raw": 98.96,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2011-01-14",
+   "neutral": 100.0,
+   "raw": 96.84,
+   "baa10y": 2.74,
+   "stress": false
+  },
+  {
+   "date": "2011-01-21",
+   "neutral": 100.0,
+   "raw": 97.19,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2011-01-28",
+   "neutral": 100.0,
+   "raw": 97.54,
+   "baa10y": 2.7,
+   "stress": false
+  },
+  {
+   "date": "2011-02-04",
+   "neutral": 100.0,
+   "raw": 97.16,
+   "baa10y": 2.57,
+   "stress": false
+  },
+  {
+   "date": "2011-02-11",
+   "neutral": 100.0,
+   "raw": 97.01,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2011-02-18",
+   "neutral": 100.0,
+   "raw": 96.59,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2011-02-25",
+   "neutral": 100.0,
+   "raw": 96.57,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2011-03-04",
+   "neutral": 100.0,
+   "raw": 96.89,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2011-03-11",
+   "neutral": 100.0,
+   "raw": 98.37,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2011-03-18",
+   "neutral": 100.0,
+   "raw": 98.01,
+   "baa10y": 2.69,
+   "stress": false
+  },
+  {
+   "date": "2011-03-25",
+   "neutral": 100.0,
+   "raw": 98.17,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2011-04-01",
+   "neutral": 100.0,
+   "raw": 97.57,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2011-04-08",
+   "neutral": 100.0,
+   "raw": 97.19,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2011-04-15",
+   "neutral": 100.0,
+   "raw": 97.74,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2011-04-22",
+   "neutral": 100.0,
+   "raw": 96.94,
+   "baa10y": 2.57,
+   "stress": false
+  },
+  {
+   "date": "2011-04-29",
+   "neutral": 100.0,
+   "raw": 97.2,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2011-05-06",
+   "neutral": 100.0,
+   "raw": 97.94,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2011-05-13",
+   "neutral": 100.0,
+   "raw": 97.58,
+   "baa10y": 2.64,
+   "stress": false
+  },
+  {
+   "date": "2011-05-20",
+   "neutral": 100.0,
+   "raw": 97.98,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2011-05-27",
+   "neutral": 100.0,
+   "raw": 97.39,
+   "baa10y": 2.65,
+   "stress": false
+  },
+  {
+   "date": "2011-06-03",
+   "neutral": 100.0,
+   "raw": 97.15,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2011-06-10",
+   "neutral": 100.0,
+   "raw": 97.4,
+   "baa10y": 2.71,
+   "stress": false
+  },
+  {
+   "date": "2011-06-17",
+   "neutral": 100.0,
+   "raw": 97.2,
+   "baa10y": 2.79,
+   "stress": false
+  },
+  {
+   "date": "2011-06-24",
+   "neutral": 100.0,
+   "raw": 97.42,
+   "baa10y": 2.83,
+   "stress": false
+  },
+  {
+   "date": "2011-07-01",
+   "neutral": 99.06,
+   "raw": 95.65,
+   "baa10y": 2.69,
+   "stress": false
+  },
+  {
+   "date": "2011-07-08",
+   "neutral": 97.77,
+   "raw": 94.53,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2011-07-15",
+   "neutral": 99.52,
+   "raw": 96.16,
+   "baa10y": 2.8,
+   "stress": false
+  },
+  {
+   "date": "2011-07-22",
+   "neutral": 98.82,
+   "raw": 95.41,
+   "baa10y": 2.75,
+   "stress": false
+  },
+  {
+   "date": "2011-07-29",
+   "neutral": 99.8,
+   "raw": 96.55,
+   "baa10y": 2.77,
+   "stress": false
+  },
+  {
+   "date": "2011-08-05",
+   "neutral": 97.69,
+   "raw": 95.38,
+   "baa10y": 2.77,
+   "stress": false
+  },
+  {
+   "date": "2011-08-12",
+   "neutral": 97.07,
+   "raw": 94.85,
+   "baa10y": 3.14,
+   "stress": true
+  },
+  {
+   "date": "2011-08-19",
+   "neutral": 99.25,
+   "raw": 97.15,
+   "baa10y": 3.12,
+   "stress": true
+  },
+  {
+   "date": "2011-08-26",
+   "neutral": 97.28,
+   "raw": 95.36,
+   "baa10y": 3.25,
+   "stress": true
+  },
+  {
+   "date": "2011-09-02",
+   "neutral": 99.17,
+   "raw": 96.66,
+   "baa10y": 3.18,
+   "stress": true
+  },
+  {
+   "date": "2011-09-09",
+   "neutral": 98.18,
+   "raw": 95.86,
+   "baa10y": 3.28,
+   "stress": true
+  },
+  {
+   "date": "2011-09-16",
+   "neutral": 96.99,
+   "raw": 94.38,
+   "baa10y": 3.31,
+   "stress": true
+  },
+  {
+   "date": "2011-09-23",
+   "neutral": 96.67,
+   "raw": 94.25,
+   "baa10y": 3.31,
+   "stress": true
+  },
+  {
+   "date": "2011-09-30",
+   "neutral": 97.21,
+   "raw": 95.07,
+   "baa10y": 3.3,
+   "stress": true
+  },
+  {
+   "date": "2011-10-07",
+   "neutral": 95.73,
+   "raw": 93.65,
+   "baa10y": 3.32,
+   "stress": true
+  },
+  {
+   "date": "2011-10-14",
+   "neutral": 95.68,
+   "raw": 93.32,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2011-10-21",
+   "neutral": 97.84,
+   "raw": 95.29,
+   "baa10y": 3.18,
+   "stress": true
+  },
+  {
+   "date": "2011-10-28",
+   "neutral": 97.14,
+   "raw": 94.5,
+   "baa10y": 2.99,
+   "stress": false
+  },
+  {
+   "date": "2011-11-04",
+   "neutral": 98.21,
+   "raw": 95.2,
+   "baa10y": 3.06,
+   "stress": true
+  },
+  {
+   "date": "2011-11-11",
+   "neutral": 98.29,
+   "raw": 95.24,
+   "baa10y": 3.14,
+   "stress": true
+  },
+  {
+   "date": "2011-11-18",
+   "neutral": 98.23,
+   "raw": 95.39,
+   "baa10y": 3.14,
+   "stress": true
+  },
+  {
+   "date": "2011-11-25",
+   "neutral": 98.8,
+   "raw": 95.92,
+   "baa10y": 3.18,
+   "stress": true
+  },
+  {
+   "date": "2011-12-02",
+   "neutral": 98.0,
+   "raw": 94.95,
+   "baa10y": 3.24,
+   "stress": true
+  },
+  {
+   "date": "2011-12-09",
+   "neutral": 97.32,
+   "raw": 94.52,
+   "baa10y": 3.28,
+   "stress": true
+  },
+  {
+   "date": "2011-12-16",
+   "neutral": 99.39,
+   "raw": 96.4,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2011-12-23",
+   "neutral": 99.82,
+   "raw": 96.66,
+   "baa10y": 3.32,
+   "stress": true
+  },
+  {
+   "date": "2011-12-30",
+   "neutral": 100.56,
+   "raw": 97.28,
+   "baa10y": 3.27,
+   "stress": true
+  },
+  {
+   "date": "2012-01-06",
+   "neutral": 100.33,
+   "raw": 96.86,
+   "baa10y": 3.27,
+   "stress": true
+  },
+  {
+   "date": "2012-01-13",
+   "neutral": 99.5,
+   "raw": 96.13,
+   "baa10y": 3.24,
+   "stress": true
+  },
+  {
+   "date": "2012-01-20",
+   "neutral": 97.02,
+   "raw": 94.01,
+   "baa10y": 3.24,
+   "stress": true
+  },
+  {
+   "date": "2012-01-27",
+   "neutral": 97.82,
+   "raw": 94.57,
+   "baa10y": 3.28,
+   "stress": true
+  },
+  {
+   "date": "2012-02-03",
+   "neutral": 97.15,
+   "raw": 93.87,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2012-02-10",
+   "neutral": 97.9,
+   "raw": 94.17,
+   "baa10y": 3.17,
+   "stress": true
+  },
+  {
+   "date": "2012-02-17",
+   "neutral": 97.39,
+   "raw": 93.72,
+   "baa10y": 3.17,
+   "stress": true
+  },
+  {
+   "date": "2012-02-24",
+   "neutral": 97.09,
+   "raw": 93.76,
+   "baa10y": 3.12,
+   "stress": true
+  },
+  {
+   "date": "2012-03-02",
+   "neutral": 98.69,
+   "raw": 94.76,
+   "baa10y": 3.09,
+   "stress": true
+  },
+  {
+   "date": "2012-03-09",
+   "neutral": 98.36,
+   "raw": 94.33,
+   "baa10y": 3.11,
+   "stress": true
+  },
+  {
+   "date": "2012-03-16",
+   "neutral": 98.41,
+   "raw": 94.32,
+   "baa10y": 3.04,
+   "stress": false
+  },
+  {
+   "date": "2012-03-23",
+   "neutral": 97.57,
+   "raw": 93.66,
+   "baa10y": 3.01,
+   "stress": false
+  },
+  {
+   "date": "2012-03-30",
+   "neutral": 97.17,
+   "raw": 93.09,
+   "baa10y": 3.07,
+   "stress": true
+  },
+  {
+   "date": "2012-04-06",
+   "neutral": 97.64,
+   "raw": 93.52,
+   "baa10y": 3.13,
+   "stress": true
+  },
+  {
+   "date": "2012-04-13",
+   "neutral": 96.99,
+   "raw": 93.02,
+   "baa10y": 3.15,
+   "stress": true
+  },
+  {
+   "date": "2012-04-20",
+   "neutral": 97.44,
+   "raw": 93.19,
+   "baa10y": 3.17,
+   "stress": true
+  },
+  {
+   "date": "2012-04-27",
+   "neutral": 98.22,
+   "raw": 93.82,
+   "baa10y": 3.19,
+   "stress": true
+  },
+  {
+   "date": "2012-05-04",
+   "neutral": 99.08,
+   "raw": 94.11,
+   "baa10y": 3.19,
+   "stress": true
+  },
+  {
+   "date": "2012-05-11",
+   "neutral": 99.92,
+   "raw": 94.46,
+   "baa10y": 3.22,
+   "stress": true
+  },
+  {
+   "date": "2012-05-18",
+   "neutral": 98.88,
+   "raw": 93.43,
+   "baa10y": 3.27,
+   "stress": true
+  },
+  {
+   "date": "2012-05-25",
+   "neutral": 99.1,
+   "raw": 93.63,
+   "baa10y": 3.37,
+   "stress": true
+  },
+  {
+   "date": "2012-06-01",
+   "neutral": 100.02,
+   "raw": 94.64,
+   "baa10y": 3.41,
+   "stress": true
+  },
+  {
+   "date": "2012-06-08",
+   "neutral": 99.58,
+   "raw": 94.07,
+   "baa10y": 3.44,
+   "stress": true
+  },
+  {
+   "date": "2012-06-15",
+   "neutral": 100.08,
+   "raw": 94.34,
+   "baa10y": 3.42,
+   "stress": true
+  },
+  {
+   "date": "2012-06-22",
+   "neutral": 100.35,
+   "raw": 94.31,
+   "baa10y": 3.36,
+   "stress": true
+  },
+  {
+   "date": "2012-06-29",
+   "neutral": 101.24,
+   "raw": 95.02,
+   "baa10y": 3.39,
+   "stress": true
+  },
+  {
+   "date": "2012-07-06",
+   "neutral": 102.85,
+   "raw": 96.41,
+   "baa10y": 3.41,
+   "stress": true
+  },
+  {
+   "date": "2012-07-13",
+   "neutral": 103.03,
+   "raw": 96.35,
+   "baa10y": 3.37,
+   "stress": true
+  },
+  {
+   "date": "2012-07-20",
+   "neutral": 102.67,
+   "raw": 95.7,
+   "baa10y": 3.31,
+   "stress": true
+  },
+  {
+   "date": "2012-07-27",
+   "neutral": 101.93,
+   "raw": 95.11,
+   "baa10y": 3.29,
+   "stress": true
+  },
+  {
+   "date": "2012-08-03",
+   "neutral": 102.9,
+   "raw": 95.94,
+   "baa10y": 3.26,
+   "stress": false
+  },
+  {
+   "date": "2012-08-10",
+   "neutral": 102.67,
+   "raw": 96.22,
+   "baa10y": 3.23,
+   "stress": false
+  },
+  {
+   "date": "2012-08-17",
+   "neutral": 102.05,
+   "raw": 95.98,
+   "baa10y": 3.25,
+   "stress": false
+  },
+  {
+   "date": "2012-08-24",
+   "neutral": 103.03,
+   "raw": 96.7,
+   "baa10y": 3.21,
+   "stress": false
+  },
+  {
+   "date": "2012-08-31",
+   "neutral": 103.29,
+   "raw": 96.98,
+   "baa10y": 3.21,
+   "stress": false
+  },
+  {
+   "date": "2012-09-07",
+   "neutral": 103.66,
+   "raw": 97.25,
+   "baa10y": 3.2,
+   "stress": false
+  },
+  {
+   "date": "2012-09-14",
+   "neutral": 104.93,
+   "raw": 98.58,
+   "baa10y": 3.15,
+   "stress": false
+  },
+  {
+   "date": "2012-09-21",
+   "neutral": 105.98,
+   "raw": 99.5,
+   "baa10y": 3.06,
+   "stress": false
+  },
+  {
+   "date": "2012-09-28",
+   "neutral": 105.93,
+   "raw": 99.16,
+   "baa10y": 3.07,
+   "stress": false
+  },
+  {
+   "date": "2012-10-05",
+   "neutral": 107.4,
+   "raw": 100.41,
+   "baa10y": 2.98,
+   "stress": false
+  },
+  {
+   "date": "2012-10-12",
+   "neutral": 108.61,
+   "raw": 101.46,
+   "baa10y": 2.85,
+   "stress": false
+  },
+  {
+   "date": "2012-10-19",
+   "neutral": 109.39,
+   "raw": 101.96,
+   "baa10y": 2.71,
+   "stress": false
+  },
+  {
+   "date": "2012-10-26",
+   "neutral": 108.64,
+   "raw": 101.43,
+   "baa10y": 2.76,
+   "stress": false
+  },
+  {
+   "date": "2012-11-02",
+   "neutral": 108.94,
+   "raw": 101.98,
+   "baa10y": 2.77,
+   "stress": false
+  },
+  {
+   "date": "2012-11-09",
+   "neutral": 108.63,
+   "raw": 101.94,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2012-11-16",
+   "neutral": 107.56,
+   "raw": 101.08,
+   "baa10y": 2.9,
+   "stress": false
+  },
+  {
+   "date": "2012-11-23",
+   "neutral": 107.32,
+   "raw": 101.28,
+   "baa10y": 2.89,
+   "stress": false
+  },
+  {
+   "date": "2012-11-30",
+   "neutral": 107.66,
+   "raw": 101.71,
+   "baa10y": 2.95,
+   "stress": false
+  },
+  {
+   "date": "2012-12-07",
+   "neutral": 108.16,
+   "raw": 102.01,
+   "baa10y": 2.96,
+   "stress": false
+  },
+  {
+   "date": "2012-12-14",
+   "neutral": 108.67,
+   "raw": 102.71,
+   "baa10y": 2.9,
+   "stress": false
+  },
+  {
+   "date": "2012-12-21",
+   "neutral": 108.63,
+   "raw": 102.85,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2012-12-28",
+   "neutral": 108.15,
+   "raw": 102.69,
+   "baa10y": 2.85,
+   "stress": false
+  },
+  {
+   "date": "2013-01-04",
+   "neutral": 109.28,
+   "raw": 103.69,
+   "baa10y": 2.81,
+   "stress": false
+  },
+  {
+   "date": "2013-01-11",
+   "neutral": 109.12,
+   "raw": 103.67,
+   "baa10y": 2.8,
+   "stress": false
+  },
+  {
+   "date": "2013-01-18",
+   "neutral": 109.72,
+   "raw": 104.18,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-01-25",
+   "neutral": 110.02,
+   "raw": 104.3,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-02-01",
+   "neutral": 110.51,
+   "raw": 104.72,
+   "baa10y": 2.84,
+   "stress": false
+  },
+  {
+   "date": "2013-02-08",
+   "neutral": 110.41,
+   "raw": 104.66,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2013-02-15",
+   "neutral": 110.86,
+   "raw": 105.29,
+   "baa10y": 2.85,
+   "stress": false
+  },
+  {
+   "date": "2013-02-22",
+   "neutral": 110.54,
+   "raw": 105.21,
+   "baa10y": 2.87,
+   "stress": false
+  },
+  {
+   "date": "2013-03-01",
+   "neutral": 111.2,
+   "raw": 105.71,
+   "baa10y": 2.9,
+   "stress": false
+  },
+  {
+   "date": "2013-03-08",
+   "neutral": 112.76,
+   "raw": 107.35,
+   "baa10y": 2.88,
+   "stress": false
+  },
+  {
+   "date": "2013-03-15",
+   "neutral": 113.92,
+   "raw": 108.39,
+   "baa10y": 2.89,
+   "stress": false
+  },
+  {
+   "date": "2013-03-22",
+   "neutral": 115.44,
+   "raw": 109.63,
+   "baa10y": 2.9,
+   "stress": false
+  },
+  {
+   "date": "2013-03-29",
+   "neutral": 115.66,
+   "raw": 109.84,
+   "baa10y": 2.96,
+   "stress": false
+  },
+  {
+   "date": "2013-04-05",
+   "neutral": 115.58,
+   "raw": 109.5,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-04-12",
+   "neutral": 116.83,
+   "raw": 110.45,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-04-19",
+   "neutral": 118.12,
+   "raw": 110.82,
+   "baa10y": 2.81,
+   "stress": false
+  },
+  {
+   "date": "2013-04-26",
+   "neutral": 118.87,
+   "raw": 112.21,
+   "baa10y": 2.81,
+   "stress": false
+  },
+  {
+   "date": "2013-05-03",
+   "neutral": 119.01,
+   "raw": 112.54,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-05-10",
+   "neutral": 118.16,
+   "raw": 112.28,
+   "baa10y": 2.82,
+   "stress": false
+  },
+  {
+   "date": "2013-05-17",
+   "neutral": 117.51,
+   "raw": 111.64,
+   "baa10y": 2.81,
+   "stress": false
+  },
+  {
+   "date": "2013-05-24",
+   "neutral": 117.44,
+   "raw": 111.68,
+   "baa10y": 2.75,
+   "stress": false
+  },
+  {
+   "date": "2013-05-31",
+   "neutral": 115.84,
+   "raw": 110.4,
+   "baa10y": 2.79,
+   "stress": false
+  },
+  {
+   "date": "2013-06-07",
+   "neutral": 115.26,
+   "raw": 110.19,
+   "baa10y": 2.89,
+   "stress": false
+  },
+  {
+   "date": "2013-06-14",
+   "neutral": 115.88,
+   "raw": 110.49,
+   "baa10y": 2.93,
+   "stress": false
+  },
+  {
+   "date": "2013-06-21",
+   "neutral": 113.98,
+   "raw": 109.02,
+   "baa10y": 2.87,
+   "stress": false
+  },
+  {
+   "date": "2013-06-28",
+   "neutral": 116.13,
+   "raw": 110.52,
+   "baa10y": 2.83,
+   "stress": false
+  },
+  {
+   "date": "2013-07-05",
+   "neutral": 115.03,
+   "raw": 109.86,
+   "baa10y": 2.77,
+   "stress": false
+  },
+  {
+   "date": "2013-07-12",
+   "neutral": 115.61,
+   "raw": 110.52,
+   "baa10y": 2.77,
+   "stress": false
+  },
+  {
+   "date": "2013-07-19",
+   "neutral": 116.73,
+   "raw": 111.26,
+   "baa10y": 2.74,
+   "stress": false
+  },
+  {
+   "date": "2013-07-26",
+   "neutral": 116.38,
+   "raw": 110.77,
+   "baa10y": 2.67,
+   "stress": false
+  },
+  {
+   "date": "2013-08-02",
+   "neutral": 116.55,
+   "raw": 110.87,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2013-08-09",
+   "neutral": 115.53,
+   "raw": 110.05,
+   "baa10y": 2.74,
+   "stress": false
+  },
+  {
+   "date": "2013-08-16",
+   "neutral": 115.03,
+   "raw": 109.66,
+   "baa10y": 2.7,
+   "stress": false
+  },
+  {
+   "date": "2013-08-23",
+   "neutral": 115.19,
+   "raw": 110.02,
+   "baa10y": 2.67,
+   "stress": false
+  },
+  {
+   "date": "2013-08-30",
+   "neutral": 115.58,
+   "raw": 110.39,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2013-09-06",
+   "neutral": 114.66,
+   "raw": 109.88,
+   "baa10y": 2.59,
+   "stress": false
+  },
+  {
+   "date": "2013-09-13",
+   "neutral": 114.1,
+   "raw": 109.66,
+   "baa10y": 2.64,
+   "stress": false
+  },
+  {
+   "date": "2013-09-20",
+   "neutral": 113.58,
+   "raw": 109.41,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2013-09-27",
+   "neutral": 113.74,
+   "raw": 109.22,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2013-10-04",
+   "neutral": 114.42,
+   "raw": 109.93,
+   "baa10y": 2.76,
+   "stress": false
+  },
+  {
+   "date": "2013-10-11",
+   "neutral": 115.24,
+   "raw": 110.55,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2013-10-18",
+   "neutral": 115.58,
+   "raw": 110.88,
+   "baa10y": 2.66,
+   "stress": false
+  },
+  {
+   "date": "2013-10-25",
+   "neutral": 117.22,
+   "raw": 111.83,
+   "baa10y": 2.66,
+   "stress": false
+  },
+  {
+   "date": "2013-11-01",
+   "neutral": 116.85,
+   "raw": 111.85,
+   "baa10y": 2.64,
+   "stress": false
+  },
+  {
+   "date": "2013-11-08",
+   "neutral": 115.3,
+   "raw": 110.79,
+   "baa10y": 2.69,
+   "stress": false
+  },
+  {
+   "date": "2013-11-15",
+   "neutral": 115.27,
+   "raw": 110.83,
+   "baa10y": 2.7,
+   "stress": false
+  },
+  {
+   "date": "2013-11-22",
+   "neutral": 114.08,
+   "raw": 110.32,
+   "baa10y": 2.65,
+   "stress": false
+  },
+  {
+   "date": "2013-11-29",
+   "neutral": 113.64,
+   "raw": 109.96,
+   "baa10y": 2.61,
+   "stress": false
+  },
+  {
+   "date": "2013-12-06",
+   "neutral": 113.9,
+   "raw": 110.39,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2013-12-13",
+   "neutral": 114.82,
+   "raw": 111.48,
+   "baa10y": 2.5,
+   "stress": false
+  },
+  {
+   "date": "2013-12-20",
+   "neutral": 114.82,
+   "raw": 111.3,
+   "baa10y": 2.38,
+   "stress": false
+  },
+  {
+   "date": "2013-12-27",
+   "neutral": 115.47,
+   "raw": 111.94,
+   "baa10y": 2.37,
+   "stress": false
+  },
+  {
+   "date": "2014-01-03",
+   "neutral": 115.81,
+   "raw": 112.18,
+   "baa10y": 2.34,
+   "stress": false
+  },
+  {
+   "date": "2014-01-10",
+   "neutral": 116.45,
+   "raw": 112.93,
+   "baa10y": 2.32,
+   "stress": false
+  },
+  {
+   "date": "2014-01-17",
+   "neutral": 116.55,
+   "raw": 113.22,
+   "baa10y": 2.33,
+   "stress": false
+  },
+  {
+   "date": "2014-01-24",
+   "neutral": 117.45,
+   "raw": 113.43,
+   "baa10y": 2.35,
+   "stress": false
+  },
+  {
+   "date": "2014-01-31",
+   "neutral": 119.9,
+   "raw": 115.31,
+   "baa10y": 2.4,
+   "stress": false
+  },
+  {
+   "date": "2014-02-07",
+   "neutral": 119.89,
+   "raw": 115.66,
+   "baa10y": 2.42,
+   "stress": false
+  },
+  {
+   "date": "2014-02-14",
+   "neutral": 119.74,
+   "raw": 115.82,
+   "baa10y": 2.38,
+   "stress": false
+  },
+  {
+   "date": "2014-02-21",
+   "neutral": 119.87,
+   "raw": 115.94,
+   "baa10y": 2.38,
+   "stress": false
+  },
+  {
+   "date": "2014-02-28",
+   "neutral": 118.68,
+   "raw": 115.0,
+   "baa10y": 2.35,
+   "stress": false
+  },
+  {
+   "date": "2014-03-07",
+   "neutral": 117.37,
+   "raw": 114.19,
+   "baa10y": 2.34,
+   "stress": false
+  },
+  {
+   "date": "2014-03-14",
+   "neutral": 118.48,
+   "raw": 114.82,
+   "baa10y": 2.4,
+   "stress": false
+  },
+  {
+   "date": "2014-03-21",
+   "neutral": 117.89,
+   "raw": 114.43,
+   "baa10y": 2.32,
+   "stress": false
+  },
+  {
+   "date": "2014-03-28",
+   "neutral": 119.22,
+   "raw": 115.39,
+   "baa10y": 2.25,
+   "stress": false
+  },
+  {
+   "date": "2014-04-04",
+   "neutral": 120.13,
+   "raw": 116.06,
+   "baa10y": 2.25,
+   "stress": false
+  },
+  {
+   "date": "2014-04-11",
+   "neutral": 121.03,
+   "raw": 116.8,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2014-04-18",
+   "neutral": 120.47,
+   "raw": 116.74,
+   "baa10y": 2.16,
+   "stress": false
+  },
+  {
+   "date": "2014-04-25",
+   "neutral": 121.62,
+   "raw": 117.62,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2014-05-02",
+   "neutral": 122.95,
+   "raw": 118.85,
+   "baa10y": 2.14,
+   "stress": false
+  },
+  {
+   "date": "2014-05-09",
+   "neutral": 122.64,
+   "raw": 118.84,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2014-05-16",
+   "neutral": 123.99,
+   "raw": 120.07,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2014-05-23",
+   "neutral": 124.55,
+   "raw": 120.57,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2014-05-30",
+   "neutral": 125.33,
+   "raw": 121.47,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2014-06-06",
+   "neutral": 125.63,
+   "raw": 121.98,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2014-06-13",
+   "neutral": 125.16,
+   "raw": 121.44,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2014-06-20",
+   "neutral": 125.53,
+   "raw": 121.81,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2014-06-27",
+   "neutral": 126.97,
+   "raw": 122.48,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2014-07-04",
+   "neutral": 125.53,
+   "raw": 121.5,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2014-07-11",
+   "neutral": 126.18,
+   "raw": 122.1,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2014-07-18",
+   "neutral": 127.31,
+   "raw": 123.01,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2014-07-25",
+   "neutral": 126.97,
+   "raw": 122.65,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2014-08-01",
+   "neutral": 125.76,
+   "raw": 121.67,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2014-08-08",
+   "neutral": 124.32,
+   "raw": 120.56,
+   "baa10y": 2.27,
+   "stress": false
+  },
+  {
+   "date": "2014-08-15",
+   "neutral": 125.44,
+   "raw": 121.23,
+   "baa10y": 2.29,
+   "stress": false
+  },
+  {
+   "date": "2014-08-22",
+   "neutral": 124.79,
+   "raw": 120.46,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2014-08-29",
+   "neutral": 125.64,
+   "raw": 121.27,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2014-09-05",
+   "neutral": 125.04,
+   "raw": 120.45,
+   "baa10y": 2.29,
+   "stress": false
+  },
+  {
+   "date": "2014-09-12",
+   "neutral": 123.85,
+   "raw": 119.65,
+   "baa10y": 2.27,
+   "stress": false
+  },
+  {
+   "date": "2014-09-19",
+   "neutral": 123.92,
+   "raw": 119.91,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2014-09-26",
+   "neutral": 122.26,
+   "raw": 118.24,
+   "baa10y": 2.27,
+   "stress": false
+  },
+  {
+   "date": "2014-10-03",
+   "neutral": 121.68,
+   "raw": 117.64,
+   "baa10y": 2.29,
+   "stress": false
+  },
+  {
+   "date": "2014-10-10",
+   "neutral": 118.94,
+   "raw": 115.39,
+   "baa10y": 2.36,
+   "stress": false
+  },
+  {
+   "date": "2014-10-17",
+   "neutral": 118.79,
+   "raw": 115.03,
+   "baa10y": 2.44,
+   "stress": false
+  },
+  {
+   "date": "2014-10-24",
+   "neutral": 119.14,
+   "raw": 115.27,
+   "baa10y": 2.43,
+   "stress": false
+  },
+  {
+   "date": "2014-10-31",
+   "neutral": 117.93,
+   "raw": 114.03,
+   "baa10y": 2.39,
+   "stress": false
+  },
+  {
+   "date": "2014-11-07",
+   "neutral": 118.7,
+   "raw": 114.53,
+   "baa10y": 2.43,
+   "stress": false
+  },
+  {
+   "date": "2014-11-14",
+   "neutral": 118.48,
+   "raw": 114.49,
+   "baa10y": 2.48,
+   "stress": false
+  },
+  {
+   "date": "2014-11-21",
+   "neutral": 120.37,
+   "raw": 116.17,
+   "baa10y": 2.49,
+   "stress": false
+  },
+  {
+   "date": "2014-11-28",
+   "neutral": 119.09,
+   "raw": 114.8,
+   "baa10y": 2.52,
+   "stress": false
+  },
+  {
+   "date": "2014-12-05",
+   "neutral": 118.18,
+   "raw": 113.91,
+   "baa10y": 2.48,
+   "stress": false
+  },
+  {
+   "date": "2014-12-12",
+   "neutral": 117.29,
+   "raw": 113.03,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2014-12-19",
+   "neutral": 119.2,
+   "raw": 114.76,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2014-12-26",
+   "neutral": 119.84,
+   "raw": 115.2,
+   "baa10y": 2.5,
+   "stress": false
+  },
+  {
+   "date": "2015-01-02",
+   "neutral": 121.17,
+   "raw": 116.51,
+   "baa10y": 2.51,
+   "stress": false
+  },
+  {
+   "date": "2015-01-09",
+   "neutral": 120.92,
+   "raw": 116.12,
+   "baa10y": 2.55,
+   "stress": false
+  },
+  {
+   "date": "2015-01-16",
+   "neutral": 120.66,
+   "raw": 115.81,
+   "baa10y": 2.62,
+   "stress": false
+  },
+  {
+   "date": "2015-01-23",
+   "neutral": 121.16,
+   "raw": 116.08,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2015-01-30",
+   "neutral": 121.21,
+   "raw": 115.93,
+   "baa10y": 2.61,
+   "stress": false
+  },
+  {
+   "date": "2015-02-06",
+   "neutral": 123.05,
+   "raw": 117.46,
+   "baa10y": 2.55,
+   "stress": false
+  },
+  {
+   "date": "2015-02-13",
+   "neutral": 123.23,
+   "raw": 118.0,
+   "baa10y": 2.55,
+   "stress": false
+  },
+  {
+   "date": "2015-02-20",
+   "neutral": 124.24,
+   "raw": 118.71,
+   "baa10y": 2.5,
+   "stress": false
+  },
+  {
+   "date": "2015-02-27",
+   "neutral": 122.83,
+   "raw": 117.71,
+   "baa10y": 2.46,
+   "stress": false
+  },
+  {
+   "date": "2015-03-06",
+   "neutral": 123.47,
+   "raw": 118.17,
+   "baa10y": 2.45,
+   "stress": false
+  },
+  {
+   "date": "2015-03-13",
+   "neutral": 122.6,
+   "raw": 117.28,
+   "baa10y": 2.47,
+   "stress": false
+  },
+  {
+   "date": "2015-03-20",
+   "neutral": 123.35,
+   "raw": 117.85,
+   "baa10y": 2.51,
+   "stress": false
+  },
+  {
+   "date": "2015-03-27",
+   "neutral": 122.45,
+   "raw": 117.47,
+   "baa10y": 2.53,
+   "stress": false
+  },
+  {
+   "date": "2015-04-03",
+   "neutral": 123.81,
+   "raw": 118.45,
+   "baa10y": 2.58,
+   "stress": false
+  },
+  {
+   "date": "2015-04-10",
+   "neutral": 123.45,
+   "raw": 118.28,
+   "baa10y": 2.53,
+   "stress": false
+  },
+  {
+   "date": "2015-04-17",
+   "neutral": 123.95,
+   "raw": 118.98,
+   "baa10y": 2.53,
+   "stress": false
+  },
+  {
+   "date": "2015-04-24",
+   "neutral": 123.69,
+   "raw": 118.66,
+   "baa10y": 2.56,
+   "stress": false
+  },
+  {
+   "date": "2015-05-01",
+   "neutral": 125.09,
+   "raw": 120.26,
+   "baa10y": 2.61,
+   "stress": false
+  },
+  {
+   "date": "2015-05-08",
+   "neutral": 123.67,
+   "raw": 119.18,
+   "baa10y": 2.65,
+   "stress": false
+  },
+  {
+   "date": "2015-05-15",
+   "neutral": 124.38,
+   "raw": 119.84,
+   "baa10y": 2.72,
+   "stress": true
+  },
+  {
+   "date": "2015-05-22",
+   "neutral": 124.14,
+   "raw": 119.43,
+   "baa10y": 2.74,
+   "stress": true
+  },
+  {
+   "date": "2015-05-29",
+   "neutral": 123.99,
+   "raw": 119.58,
+   "baa10y": 2.72,
+   "stress": true
+  },
+  {
+   "date": "2015-06-05",
+   "neutral": 122.32,
+   "raw": 118.31,
+   "baa10y": 2.69,
+   "stress": true
+  },
+  {
+   "date": "2015-06-12",
+   "neutral": 121.54,
+   "raw": 117.76,
+   "baa10y": 2.7,
+   "stress": true
+  },
+  {
+   "date": "2015-06-19",
+   "neutral": 122.1,
+   "raw": 118.42,
+   "baa10y": 2.82,
+   "stress": true
+  },
+  {
+   "date": "2015-06-26",
+   "neutral": 122.11,
+   "raw": 118.82,
+   "baa10y": 2.81,
+   "stress": true
+  },
+  {
+   "date": "2015-07-03",
+   "neutral": 121.58,
+   "raw": 118.63,
+   "baa10y": 2.86,
+   "stress": true
+  },
+  {
+   "date": "2015-07-10",
+   "neutral": 121.25,
+   "raw": 118.43,
+   "baa10y": 2.9,
+   "stress": true
+  },
+  {
+   "date": "2015-07-17",
+   "neutral": 121.61,
+   "raw": 118.93,
+   "baa10y": 2.87,
+   "stress": true
+  },
+  {
+   "date": "2015-07-24",
+   "neutral": 120.85,
+   "raw": 118.08,
+   "baa10y": 2.87,
+   "stress": true
+  },
+  {
+   "date": "2015-07-31",
+   "neutral": 121.44,
+   "raw": 117.99,
+   "baa10y": 2.94,
+   "stress": true
+  },
+  {
+   "date": "2015-08-07",
+   "neutral": 119.77,
+   "raw": 116.93,
+   "baa10y": 2.91,
+   "stress": true
+  },
+  {
+   "date": "2015-08-14",
+   "neutral": 121.07,
+   "raw": 117.75,
+   "baa10y": 2.97,
+   "stress": true
+  },
+  {
+   "date": "2015-08-21",
+   "neutral": 120.38,
+   "raw": 117.1,
+   "baa10y": 3.1,
+   "stress": true
+  },
+  {
+   "date": "2015-08-28",
+   "neutral": 120.1,
+   "raw": 116.93,
+   "baa10y": 3.13,
+   "stress": true
+  },
+  {
+   "date": "2015-09-04",
+   "neutral": 119.37,
+   "raw": 116.47,
+   "baa10y": 3.15,
+   "stress": true
+  },
+  {
+   "date": "2015-09-11",
+   "neutral": 118.53,
+   "raw": 116.08,
+   "baa10y": 3.11,
+   "stress": true
+  },
+  {
+   "date": "2015-09-18",
+   "neutral": 119.89,
+   "raw": 117.03,
+   "baa10y": 3.15,
+   "stress": true
+  },
+  {
+   "date": "2015-09-25",
+   "neutral": 118.03,
+   "raw": 114.93,
+   "baa10y": 3.19,
+   "stress": true
+  },
+  {
+   "date": "2015-10-02",
+   "neutral": 118.76,
+   "raw": 115.21,
+   "baa10y": 3.34,
+   "stress": true
+  },
+  {
+   "date": "2015-10-09",
+   "neutral": 120.04,
+   "raw": 116.02,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2015-10-16",
+   "neutral": 120.66,
+   "raw": 116.52,
+   "baa10y": 3.28,
+   "stress": true
+  },
+  {
+   "date": "2015-10-23",
+   "neutral": 119.06,
+   "raw": 115.24,
+   "baa10y": 3.23,
+   "stress": true
+  },
+  {
+   "date": "2015-10-30",
+   "neutral": 118.47,
+   "raw": 114.93,
+   "baa10y": 3.19,
+   "stress": true
+  },
+  {
+   "date": "2015-11-06",
+   "neutral": 116.92,
+   "raw": 113.83,
+   "baa10y": 3.17,
+   "stress": true
+  },
+  {
+   "date": "2015-11-13",
+   "neutral": 117.96,
+   "raw": 114.8,
+   "baa10y": 3.2,
+   "stress": true
+  },
+  {
+   "date": "2015-11-20",
+   "neutral": 115.95,
+   "raw": 113.22,
+   "baa10y": 3.2,
+   "stress": true
+  },
+  {
+   "date": "2015-11-27",
+   "neutral": 115.2,
+   "raw": 112.55,
+   "baa10y": 3.22,
+   "stress": true
+  },
+  {
+   "date": "2015-12-04",
+   "neutral": 113.37,
+   "raw": 111.1,
+   "baa10y": 3.15,
+   "stress": true
+  },
+  {
+   "date": "2015-12-11",
+   "neutral": 112.65,
+   "raw": 110.22,
+   "baa10y": 3.24,
+   "stress": true
+  },
+  {
+   "date": "2015-12-18",
+   "neutral": 112.3,
+   "raw": 109.93,
+   "baa10y": 3.25,
+   "stress": true
+  },
+  {
+   "date": "2015-12-25",
+   "neutral": 113.69,
+   "raw": 110.94,
+   "baa10y": 3.22,
+   "stress": true
+  },
+  {
+   "date": "2016-01-01",
+   "neutral": 114.04,
+   "raw": 111.26,
+   "baa10y": 3.23,
+   "stress": true
+  },
+  {
+   "date": "2016-01-08",
+   "neutral": 113.33,
+   "raw": 110.24,
+   "baa10y": 3.31,
+   "stress": true
+  },
+  {
+   "date": "2016-01-15",
+   "neutral": 110.45,
+   "raw": 107.47,
+   "baa10y": 3.38,
+   "stress": true
+  },
+  {
+   "date": "2016-01-22",
+   "neutral": 109.42,
+   "raw": 106.73,
+   "baa10y": 3.42,
+   "stress": true
+  },
+  {
+   "date": "2016-01-29",
+   "neutral": 109.41,
+   "raw": 106.07,
+   "baa10y": 3.48,
+   "stress": true
+  },
+  {
+   "date": "2016-02-05",
+   "neutral": 109.8,
+   "raw": 106.45,
+   "baa10y": 3.52,
+   "stress": true
+  },
+  {
+   "date": "2016-02-12",
+   "neutral": 106.71,
+   "raw": 104.12,
+   "baa10y": 3.6,
+   "stress": true
+  },
+  {
+   "date": "2016-02-19",
+   "neutral": 107.5,
+   "raw": 104.1,
+   "baa10y": 3.56,
+   "stress": true
+  },
+  {
+   "date": "2016-02-26",
+   "neutral": 108.95,
+   "raw": 105.34,
+   "baa10y": 3.56,
+   "stress": true
+  },
+  {
+   "date": "2016-03-04",
+   "neutral": 113.98,
+   "raw": 109.23,
+   "baa10y": 3.43,
+   "stress": true
+  },
+  {
+   "date": "2016-03-11",
+   "neutral": 114.44,
+   "raw": 109.19,
+   "baa10y": 3.26,
+   "stress": true
+  },
+  {
+   "date": "2016-03-18",
+   "neutral": 115.6,
+   "raw": 109.81,
+   "baa10y": 3.17,
+   "stress": true
+  },
+  {
+   "date": "2016-03-25",
+   "neutral": 115.9,
+   "raw": 109.92,
+   "baa10y": 3.06,
+   "stress": true
+  },
+  {
+   "date": "2016-04-01",
+   "neutral": 116.3,
+   "raw": 110.43,
+   "baa10y": 3.1,
+   "stress": true
+  },
+  {
+   "date": "2016-04-08",
+   "neutral": 118.26,
+   "raw": 112.17,
+   "baa10y": 3.07,
+   "stress": true
+  },
+  {
+   "date": "2016-04-15",
+   "neutral": 118.83,
+   "raw": 112.98,
+   "baa10y": 2.99,
+   "stress": false
+  },
+  {
+   "date": "2016-04-22",
+   "neutral": 120.3,
+   "raw": 114.18,
+   "baa10y": 2.89,
+   "stress": false
+  },
+  {
+   "date": "2016-04-29",
+   "neutral": 122.24,
+   "raw": 115.02,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2016-05-06",
+   "neutral": 122.4,
+   "raw": 115.37,
+   "baa10y": 2.87,
+   "stress": false
+  },
+  {
+   "date": "2016-05-13",
+   "neutral": 123.0,
+   "raw": 115.66,
+   "baa10y": 2.9,
+   "stress": false
+  },
+  {
+   "date": "2016-05-20",
+   "neutral": 122.27,
+   "raw": 115.48,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2016-05-27",
+   "neutral": 121.89,
+   "raw": 115.41,
+   "baa10y": 2.85,
+   "stress": false
+  },
+  {
+   "date": "2016-06-03",
+   "neutral": 123.91,
+   "raw": 117.1,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2016-06-10",
+   "neutral": 123.44,
+   "raw": 116.87,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2016-06-17",
+   "neutral": 123.79,
+   "raw": 116.72,
+   "baa10y": 2.89,
+   "stress": false
+  },
+  {
+   "date": "2016-06-24",
+   "neutral": 123.75,
+   "raw": 116.76,
+   "baa10y": 2.98,
+   "stress": false
+  },
+  {
+   "date": "2016-07-01",
+   "neutral": 123.92,
+   "raw": 117.28,
+   "baa10y": 2.86,
+   "stress": false
+  },
+  {
+   "date": "2016-07-08",
+   "neutral": 123.04,
+   "raw": 116.66,
+   "baa10y": 2.78,
+   "stress": false
+  },
+  {
+   "date": "2016-07-15",
+   "neutral": 123.32,
+   "raw": 117.57,
+   "baa10y": 2.66,
+   "stress": false
+  },
+  {
+   "date": "2016-07-22",
+   "neutral": 123.08,
+   "raw": 117.32,
+   "baa10y": 2.66,
+   "stress": false
+  },
+  {
+   "date": "2016-07-29",
+   "neutral": 122.28,
+   "raw": 116.55,
+   "baa10y": 2.71,
+   "stress": false
+  },
+  {
+   "date": "2016-08-05",
+   "neutral": 120.25,
+   "raw": 115.57,
+   "baa10y": 2.73,
+   "stress": false
+  },
+  {
+   "date": "2016-08-12",
+   "neutral": 120.78,
+   "raw": 115.56,
+   "baa10y": 2.71,
+   "stress": false
+  },
+  {
+   "date": "2016-08-19",
+   "neutral": 119.23,
+   "raw": 114.63,
+   "baa10y": 2.67,
+   "stress": false
+  },
+  {
+   "date": "2016-08-26",
+   "neutral": 118.61,
+   "raw": 114.4,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2016-09-02",
+   "neutral": 119.02,
+   "raw": 114.82,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2016-09-09",
+   "neutral": 119.51,
+   "raw": 115.32,
+   "baa10y": 2.67,
+   "stress": false
+  },
+  {
+   "date": "2016-09-16",
+   "neutral": 118.87,
+   "raw": 114.2,
+   "baa10y": 2.71,
+   "stress": false
+  },
+  {
+   "date": "2016-09-23",
+   "neutral": 120.04,
+   "raw": 115.2,
+   "baa10y": 2.68,
+   "stress": false
+  },
+  {
+   "date": "2016-09-30",
+   "neutral": 119.44,
+   "raw": 115.87,
+   "baa10y": 2.69,
+   "stress": false
+  },
+  {
+   "date": "2016-10-07",
+   "neutral": 118.09,
+   "raw": 115.24,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2016-10-14",
+   "neutral": 118.81,
+   "raw": 115.07,
+   "baa10y": 2.63,
+   "stress": false
+  },
+  {
+   "date": "2016-10-21",
+   "neutral": 120.42,
+   "raw": 116.75,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2016-10-28",
+   "neutral": 120.15,
+   "raw": 116.4,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2016-11-04",
+   "neutral": 118.7,
+   "raw": 114.5,
+   "baa10y": 2.67,
+   "stress": false
+  },
+  {
+   "date": "2016-11-11",
+   "neutral": 114.67,
+   "raw": 113.17,
+   "baa10y": 2.6,
+   "stress": false
+  },
+  {
+   "date": "2016-11-18",
+   "neutral": 115.49,
+   "raw": 113.97,
+   "baa10y": 2.52,
+   "stress": false
+  },
+  {
+   "date": "2016-11-25",
+   "neutral": 115.31,
+   "raw": 114.05,
+   "baa10y": 2.48,
+   "stress": false
+  },
+  {
+   "date": "2016-12-02",
+   "neutral": 115.21,
+   "raw": 114.31,
+   "baa10y": 2.42,
+   "stress": false
+  },
+  {
+   "date": "2016-12-09",
+   "neutral": 115.51,
+   "raw": 115.1,
+   "baa10y": 2.43,
+   "stress": false
+  },
+  {
+   "date": "2016-12-16",
+   "neutral": 116.32,
+   "raw": 115.4,
+   "baa10y": 2.28,
+   "stress": false
+  },
+  {
+   "date": "2016-12-23",
+   "neutral": 117.59,
+   "raw": 116.77,
+   "baa10y": 2.25,
+   "stress": false
+  },
+  {
+   "date": "2016-12-30",
+   "neutral": 117.45,
+   "raw": 116.23,
+   "baa10y": 2.28,
+   "stress": false
+  },
+  {
+   "date": "2017-01-06",
+   "neutral": 118.83,
+   "raw": 118.05,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-01-13",
+   "neutral": 118.43,
+   "raw": 117.69,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2017-01-20",
+   "neutral": 118.68,
+   "raw": 117.99,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2017-01-27",
+   "neutral": 119.28,
+   "raw": 119.1,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2017-02-03",
+   "neutral": 119.86,
+   "raw": 119.67,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-02-10",
+   "neutral": 119.03,
+   "raw": 118.39,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2017-02-17",
+   "neutral": 119.36,
+   "raw": 118.66,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2017-02-24",
+   "neutral": 119.5,
+   "raw": 118.24,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2017-03-03",
+   "neutral": 120.81,
+   "raw": 119.84,
+   "baa10y": 2.16,
+   "stress": false
+  },
+  {
+   "date": "2017-03-10",
+   "neutral": 119.08,
+   "raw": 117.65,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2017-03-17",
+   "neutral": 119.51,
+   "raw": 117.78,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2017-03-24",
+   "neutral": 120.03,
+   "raw": 117.85,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2017-03-31",
+   "neutral": 120.25,
+   "raw": 118.89,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-04-07",
+   "neutral": 122.44,
+   "raw": 120.07,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-04-14",
+   "neutral": 123.05,
+   "raw": 120.12,
+   "baa10y": 2.28,
+   "stress": false
+  },
+  {
+   "date": "2017-04-21",
+   "neutral": 121.0,
+   "raw": 118.23,
+   "baa10y": 2.29,
+   "stress": false
+  },
+  {
+   "date": "2017-04-28",
+   "neutral": 120.49,
+   "raw": 118.05,
+   "baa10y": 2.28,
+   "stress": false
+  },
+  {
+   "date": "2017-05-05",
+   "neutral": 117.65,
+   "raw": 115.16,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-05-12",
+   "neutral": 118.55,
+   "raw": 115.94,
+   "baa10y": 2.25,
+   "stress": false
+  },
+  {
+   "date": "2017-05-19",
+   "neutral": 119.99,
+   "raw": 117.47,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2017-05-26",
+   "neutral": 120.45,
+   "raw": 117.23,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-06-02",
+   "neutral": 119.85,
+   "raw": 116.54,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2017-06-09",
+   "neutral": 119.19,
+   "raw": 115.84,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2017-06-16",
+   "neutral": 120.45,
+   "raw": 116.3,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2017-06-23",
+   "neutral": 119.56,
+   "raw": 115.88,
+   "baa10y": 2.15,
+   "stress": false
+  },
+  {
+   "date": "2017-06-30",
+   "neutral": 119.17,
+   "raw": 116.42,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2017-07-07",
+   "neutral": 118.36,
+   "raw": 116.22,
+   "baa10y": 2.08,
+   "stress": false
+  },
+  {
+   "date": "2017-07-14",
+   "neutral": 119.72,
+   "raw": 118.1,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2017-07-21",
+   "neutral": 121.01,
+   "raw": 118.47,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2017-07-28",
+   "neutral": 120.94,
+   "raw": 117.95,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2017-08-04",
+   "neutral": 120.53,
+   "raw": 117.31,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2017-08-11",
+   "neutral": 120.15,
+   "raw": 116.85,
+   "baa10y": 2.12,
+   "stress": false
+  },
+  {
+   "date": "2017-08-18",
+   "neutral": 121.12,
+   "raw": 117.3,
+   "baa10y": 2.12,
+   "stress": false
+  },
+  {
+   "date": "2017-08-25",
+   "neutral": 121.12,
+   "raw": 117.5,
+   "baa10y": 2.12,
+   "stress": false
+  },
+  {
+   "date": "2017-09-01",
+   "neutral": 121.63,
+   "raw": 118.78,
+   "baa10y": 2.15,
+   "stress": false
+  },
+  {
+   "date": "2017-09-08",
+   "neutral": 120.93,
+   "raw": 118.04,
+   "baa10y": 2.17,
+   "stress": false
+  },
+  {
+   "date": "2017-09-15",
+   "neutral": 120.1,
+   "raw": 117.65,
+   "baa10y": 2.1,
+   "stress": false
+  },
+  {
+   "date": "2017-09-22",
+   "neutral": 119.85,
+   "raw": 118.15,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2017-09-29",
+   "neutral": 118.66,
+   "raw": 117.61,
+   "baa10y": 2.0,
+   "stress": false
+  },
+  {
+   "date": "2017-10-06",
+   "neutral": 118.81,
+   "raw": 117.71,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2017-10-13",
+   "neutral": 119.46,
+   "raw": 118.14,
+   "baa10y": 1.97,
+   "stress": false
+  },
+  {
+   "date": "2017-10-20",
+   "neutral": 117.93,
+   "raw": 116.94,
+   "baa10y": 1.94,
+   "stress": false
+  },
+  {
+   "date": "2017-10-27",
+   "neutral": 116.18,
+   "raw": 115.32,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2017-11-03",
+   "neutral": 116.1,
+   "raw": 114.9,
+   "baa10y": 1.91,
+   "stress": false
+  },
+  {
+   "date": "2017-11-10",
+   "neutral": 116.38,
+   "raw": 115.15,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2017-11-17",
+   "neutral": 115.24,
+   "raw": 114.32,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2017-11-24",
+   "neutral": 115.57,
+   "raw": 115.04,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2017-12-01",
+   "neutral": 115.07,
+   "raw": 114.08,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2017-12-08",
+   "neutral": 114.58,
+   "raw": 113.7,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2017-12-15",
+   "neutral": 115.03,
+   "raw": 114.24,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2017-12-22",
+   "neutral": 115.43,
+   "raw": 115.22,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2017-12-29",
+   "neutral": 116.29,
+   "raw": 115.79,
+   "baa10y": 1.77,
+   "stress": false
+  },
+  {
+   "date": "2018-01-05",
+   "neutral": 115.61,
+   "raw": 115.98,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2018-01-12",
+   "neutral": 116.3,
+   "raw": 117.44,
+   "baa10y": 1.68,
+   "stress": false
+  },
+  {
+   "date": "2018-01-19",
+   "neutral": 114.92,
+   "raw": 116.32,
+   "baa10y": 1.64,
+   "stress": false
+  },
+  {
+   "date": "2018-01-26",
+   "neutral": 115.69,
+   "raw": 117.06,
+   "baa10y": 1.6,
+   "stress": false
+  },
+  {
+   "date": "2018-02-02",
+   "neutral": 116.8,
+   "raw": 117.19,
+   "baa10y": 1.58,
+   "stress": false
+  },
+  {
+   "date": "2018-02-09",
+   "neutral": 114.86,
+   "raw": 115.4,
+   "baa10y": 1.67,
+   "stress": false
+  },
+  {
+   "date": "2018-02-16",
+   "neutral": 115.21,
+   "raw": 116.15,
+   "baa10y": 1.66,
+   "stress": false
+  },
+  {
+   "date": "2018-02-23",
+   "neutral": 116.0,
+   "raw": 117.03,
+   "baa10y": 1.68,
+   "stress": false
+  },
+  {
+   "date": "2018-03-02",
+   "neutral": 116.04,
+   "raw": 117.11,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2018-03-09",
+   "neutral": 114.14,
+   "raw": 116.18,
+   "baa10y": 1.77,
+   "stress": false
+  },
+  {
+   "date": "2018-03-16",
+   "neutral": 113.8,
+   "raw": 115.49,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2018-03-23",
+   "neutral": 114.3,
+   "raw": 115.26,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2018-03-30",
+   "neutral": 114.04,
+   "raw": 114.66,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2018-04-06",
+   "neutral": 114.72,
+   "raw": 114.79,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2018-04-13",
+   "neutral": 114.52,
+   "raw": 115.41,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2018-04-20",
+   "neutral": 116.71,
+   "raw": 117.19,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2018-04-27",
+   "neutral": 117.2,
+   "raw": 116.69,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2018-05-04",
+   "neutral": 116.01,
+   "raw": 115.58,
+   "baa10y": 1.86,
+   "stress": false
+  },
+  {
+   "date": "2018-05-11",
+   "neutral": 115.94,
+   "raw": 116.02,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2018-05-18",
+   "neutral": 115.25,
+   "raw": 115.98,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2018-05-25",
+   "neutral": 114.16,
+   "raw": 114.78,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2018-06-01",
+   "neutral": 113.72,
+   "raw": 114.7,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2018-06-08",
+   "neutral": 112.39,
+   "raw": 113.94,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2018-06-15",
+   "neutral": 113.13,
+   "raw": 114.39,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2018-06-22",
+   "neutral": 114.36,
+   "raw": 114.36,
+   "baa10y": 1.97,
+   "stress": false
+  },
+  {
+   "date": "2018-06-29",
+   "neutral": 114.99,
+   "raw": 114.14,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2018-07-06",
+   "neutral": 115.35,
+   "raw": 114.65,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2018-07-13",
+   "neutral": 115.2,
+   "raw": 114.51,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2018-07-20",
+   "neutral": 113.39,
+   "raw": 112.87,
+   "baa10y": 1.91,
+   "stress": false
+  },
+  {
+   "date": "2018-07-27",
+   "neutral": 114.74,
+   "raw": 114.07,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2018-08-03",
+   "neutral": 114.0,
+   "raw": 113.62,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2018-08-10",
+   "neutral": 114.35,
+   "raw": 113.91,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2018-08-17",
+   "neutral": 113.31,
+   "raw": 113.01,
+   "baa10y": 1.89,
+   "stress": false
+  },
+  {
+   "date": "2018-08-24",
+   "neutral": 114.52,
+   "raw": 114.0,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2018-08-31",
+   "neutral": 113.16,
+   "raw": 112.85,
+   "baa10y": 1.92,
+   "stress": false
+  },
+  {
+   "date": "2018-09-07",
+   "neutral": 112.14,
+   "raw": 112.11,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2018-09-14",
+   "neutral": 113.01,
+   "raw": 112.54,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2018-09-21",
+   "neutral": 114.37,
+   "raw": 113.92,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2018-09-28",
+   "neutral": 113.46,
+   "raw": 113.06,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2018-10-05",
+   "neutral": 115.93,
+   "raw": 115.07,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2018-10-12",
+   "neutral": 116.57,
+   "raw": 115.02,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2018-10-19",
+   "neutral": 116.54,
+   "raw": 114.87,
+   "baa10y": 1.92,
+   "stress": false
+  },
+  {
+   "date": "2018-10-26",
+   "neutral": 112.24,
+   "raw": 111.74,
+   "baa10y": 2.02,
+   "stress": false
+  },
+  {
+   "date": "2018-11-02",
+   "neutral": 111.91,
+   "raw": 111.48,
+   "baa10y": 2.02,
+   "stress": false
+  },
+  {
+   "date": "2018-11-09",
+   "neutral": 110.6,
+   "raw": 109.48,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2018-11-16",
+   "neutral": 110.12,
+   "raw": 109.2,
+   "baa10y": 2.13,
+   "stress": true
+  },
+  {
+   "date": "2018-11-23",
+   "neutral": 109.33,
+   "raw": 108.69,
+   "baa10y": 2.18,
+   "stress": true
+  },
+  {
+   "date": "2018-11-30",
+   "neutral": 109.61,
+   "raw": 108.62,
+   "baa10y": 2.27,
+   "stress": true
+  },
+  {
+   "date": "2018-12-07",
+   "neutral": 111.74,
+   "raw": 109.74,
+   "baa10y": 2.31,
+   "stress": true
+  },
+  {
+   "date": "2018-12-14",
+   "neutral": 110.51,
+   "raw": 108.74,
+   "baa10y": 2.25,
+   "stress": true
+  },
+  {
+   "date": "2018-12-21",
+   "neutral": 107.68,
+   "raw": 106.34,
+   "baa10y": 2.31,
+   "stress": true
+  },
+  {
+   "date": "2018-12-28",
+   "neutral": 106.43,
+   "raw": 105.68,
+   "baa10y": 2.44,
+   "stress": true
+  },
+  {
+   "date": "2019-01-04",
+   "neutral": 109.64,
+   "raw": 108.57,
+   "baa10y": 2.45,
+   "stress": true
+  },
+  {
+   "date": "2019-01-11",
+   "neutral": 111.38,
+   "raw": 109.83,
+   "baa10y": 2.42,
+   "stress": true
+  },
+  {
+   "date": "2019-01-18",
+   "neutral": 111.68,
+   "raw": 109.92,
+   "baa10y": 2.38,
+   "stress": true
+  },
+  {
+   "date": "2019-01-25",
+   "neutral": 111.38,
+   "raw": 109.37,
+   "baa10y": 2.34,
+   "stress": true
+  },
+  {
+   "date": "2019-02-01",
+   "neutral": 112.03,
+   "raw": 110.17,
+   "baa10y": 2.31,
+   "stress": true
+  },
+  {
+   "date": "2019-02-08",
+   "neutral": 110.78,
+   "raw": 108.9,
+   "baa10y": 2.3,
+   "stress": true
+  },
+  {
+   "date": "2019-02-15",
+   "neutral": 110.71,
+   "raw": 109.38,
+   "baa10y": 2.28,
+   "stress": true
+  },
+  {
+   "date": "2019-02-22",
+   "neutral": 111.07,
+   "raw": 109.66,
+   "baa10y": 2.25,
+   "stress": true
+  },
+  {
+   "date": "2019-03-01",
+   "neutral": 110.63,
+   "raw": 109.17,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2019-03-08",
+   "neutral": 110.37,
+   "raw": 108.84,
+   "baa10y": 2.27,
+   "stress": false
+  },
+  {
+   "date": "2019-03-15",
+   "neutral": 112.08,
+   "raw": 110.25,
+   "baa10y": 2.28,
+   "stress": false
+  },
+  {
+   "date": "2019-03-22",
+   "neutral": 113.7,
+   "raw": 111.25,
+   "baa10y": 2.3,
+   "stress": true
+  },
+  {
+   "date": "2019-03-29",
+   "neutral": 111.46,
+   "raw": 109.55,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-04-05",
+   "neutral": 112.45,
+   "raw": 110.59,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2019-04-12",
+   "neutral": 112.45,
+   "raw": 110.6,
+   "baa10y": 2.15,
+   "stress": false
+  },
+  {
+   "date": "2019-04-19",
+   "neutral": 111.39,
+   "raw": 109.79,
+   "baa10y": 2.12,
+   "stress": false
+  },
+  {
+   "date": "2019-04-26",
+   "neutral": 111.05,
+   "raw": 109.6,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2019-05-03",
+   "neutral": 111.28,
+   "raw": 109.57,
+   "baa10y": 2.11,
+   "stress": false
+  },
+  {
+   "date": "2019-05-10",
+   "neutral": 111.13,
+   "raw": 109.64,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2019-05-17",
+   "neutral": 112.26,
+   "raw": 110.48,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2019-05-24",
+   "neutral": 111.13,
+   "raw": 109.7,
+   "baa10y": 2.31,
+   "stress": false
+  },
+  {
+   "date": "2019-05-31",
+   "neutral": 111.08,
+   "raw": 109.76,
+   "baa10y": 2.37,
+   "stress": true
+  },
+  {
+   "date": "2019-06-07",
+   "neutral": 110.79,
+   "raw": 109.24,
+   "baa10y": 2.42,
+   "stress": true
+  },
+  {
+   "date": "2019-06-14",
+   "neutral": 109.64,
+   "raw": 108.45,
+   "baa10y": 2.42,
+   "stress": true
+  },
+  {
+   "date": "2019-06-21",
+   "neutral": 111.54,
+   "raw": 110.01,
+   "baa10y": 2.35,
+   "stress": true
+  },
+  {
+   "date": "2019-06-28",
+   "neutral": 111.82,
+   "raw": 110.55,
+   "baa10y": 2.31,
+   "stress": false
+  },
+  {
+   "date": "2019-07-05",
+   "neutral": 113.49,
+   "raw": 111.26,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-07-12",
+   "neutral": 112.97,
+   "raw": 110.36,
+   "baa10y": 2.25,
+   "stress": false
+  },
+  {
+   "date": "2019-07-19",
+   "neutral": 111.37,
+   "raw": 109.32,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-07-26",
+   "neutral": 110.78,
+   "raw": 109.17,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2019-08-02",
+   "neutral": 111.78,
+   "raw": 109.91,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2019-08-09",
+   "neutral": 109.85,
+   "raw": 108.18,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2019-08-16",
+   "neutral": 109.51,
+   "raw": 108.07,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-08-23",
+   "neutral": 110.6,
+   "raw": 108.81,
+   "baa10y": 2.27,
+   "stress": false
+  },
+  {
+   "date": "2019-08-30",
+   "neutral": 110.23,
+   "raw": 108.56,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-09-06",
+   "neutral": 111.62,
+   "raw": 109.79,
+   "baa10y": 2.26,
+   "stress": false
+  },
+  {
+   "date": "2019-09-13",
+   "neutral": 112.86,
+   "raw": 111.98,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2019-09-20",
+   "neutral": 113.24,
+   "raw": 111.96,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2019-09-27",
+   "neutral": 112.92,
+   "raw": 111.7,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2019-10-04",
+   "neutral": 112.4,
+   "raw": 110.99,
+   "baa10y": 2.29,
+   "stress": false
+  },
+  {
+   "date": "2019-10-11",
+   "neutral": 111.87,
+   "raw": 110.38,
+   "baa10y": 2.22,
+   "stress": false
+  },
+  {
+   "date": "2019-10-18",
+   "neutral": 111.63,
+   "raw": 110.53,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2019-10-25",
+   "neutral": 110.71,
+   "raw": 109.98,
+   "baa10y": 2.16,
+   "stress": false
+  },
+  {
+   "date": "2019-11-01",
+   "neutral": 110.04,
+   "raw": 109.83,
+   "baa10y": 2.16,
+   "stress": false
+  },
+  {
+   "date": "2019-11-08",
+   "neutral": 111.36,
+   "raw": 111.18,
+   "baa10y": 2.11,
+   "stress": false
+  },
+  {
+   "date": "2019-11-15",
+   "neutral": 109.64,
+   "raw": 109.83,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2019-11-22",
+   "neutral": 109.91,
+   "raw": 110.06,
+   "baa10y": 2.14,
+   "stress": false
+  },
+  {
+   "date": "2019-11-29",
+   "neutral": 109.29,
+   "raw": 109.67,
+   "baa10y": 2.08,
+   "stress": false
+  },
+  {
+   "date": "2019-12-06",
+   "neutral": 109.42,
+   "raw": 110.12,
+   "baa10y": 2.07,
+   "stress": false
+  },
+  {
+   "date": "2019-12-13",
+   "neutral": 109.15,
+   "raw": 110.18,
+   "baa10y": 2.02,
+   "stress": false
+  },
+  {
+   "date": "2019-12-20",
+   "neutral": 109.33,
+   "raw": 110.18,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2019-12-27",
+   "neutral": 109.7,
+   "raw": 110.6,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2020-01-03",
+   "neutral": 109.81,
+   "raw": 110.87,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2020-01-10",
+   "neutral": 109.09,
+   "raw": 109.66,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2020-01-17",
+   "neutral": 109.56,
+   "raw": 110.34,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2020-01-24",
+   "neutral": 109.14,
+   "raw": 109.58,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2020-01-31",
+   "neutral": 110.25,
+   "raw": 110.41,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2020-02-07",
+   "neutral": 110.51,
+   "raw": 110.08,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2020-02-14",
+   "neutral": 110.94,
+   "raw": 110.62,
+   "baa10y": 2.04,
+   "stress": false
+  },
+  {
+   "date": "2020-02-21",
+   "neutral": 111.39,
+   "raw": 110.91,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2020-02-28",
+   "neutral": 109.13,
+   "raw": 109.08,
+   "baa10y": 2.38,
+   "stress": false
+  },
+  {
+   "date": "2020-03-06",
+   "neutral": 105.22,
+   "raw": 105.01,
+   "baa10y": 2.55,
+   "stress": true
+  },
+  {
+   "date": "2020-03-13",
+   "neutral": 99.87,
+   "raw": 100.2,
+   "baa10y": 3.3,
+   "stress": true
+  },
+  {
+   "date": "2020-03-20",
+   "neutral": 96.2,
+   "raw": 98.8,
+   "baa10y": 4.23,
+   "stress": true
+  },
+  {
+   "date": "2020-03-27",
+   "neutral": 97.67,
+   "raw": 99.2,
+   "baa10y": 3.98,
+   "stress": true
+  },
+  {
+   "date": "2020-04-03",
+   "neutral": 91.58,
+   "raw": 93.57,
+   "baa10y": 3.92,
+   "stress": true
+  },
+  {
+   "date": "2020-04-10",
+   "neutral": 98.57,
+   "raw": 99.11,
+   "baa10y": 3.61,
+   "stress": true
+  },
+  {
+   "date": "2020-04-17",
+   "neutral": 97.53,
+   "raw": 98.18,
+   "baa10y": 3.27,
+   "stress": true
+  },
+  {
+   "date": "2020-04-24",
+   "neutral": 98.82,
+   "raw": 99.29,
+   "baa10y": 3.25,
+   "stress": true
+  },
+  {
+   "date": "2020-05-01",
+   "neutral": 101.69,
+   "raw": 102.76,
+   "baa10y": 3.25,
+   "stress": true
+  },
+  {
+   "date": "2020-05-08",
+   "neutral": 100.9,
+   "raw": 102.15,
+   "baa10y": 3.37,
+   "stress": true
+  },
+  {
+   "date": "2020-05-15",
+   "neutral": 99.67,
+   "raw": 100.81,
+   "baa10y": 3.41,
+   "stress": true
+  },
+  {
+   "date": "2020-05-22",
+   "neutral": 101.45,
+   "raw": 102.97,
+   "baa10y": 3.18,
+   "stress": true
+  },
+  {
+   "date": "2020-05-29",
+   "neutral": 101.54,
+   "raw": 103.01,
+   "baa10y": 3.08,
+   "stress": true
+  },
+  {
+   "date": "2020-06-05",
+   "neutral": 107.57,
+   "raw": 108.9,
+   "baa10y": 2.86,
+   "stress": true
+  },
+  {
+   "date": "2020-06-12",
+   "neutral": 106.68,
+   "raw": 107.74,
+   "baa10y": 2.91,
+   "stress": true
+  },
+  {
+   "date": "2020-06-19",
+   "neutral": 105.37,
+   "raw": 106.48,
+   "baa10y": 2.87,
+   "stress": true
+  },
+  {
+   "date": "2020-06-26",
+   "neutral": 102.15,
+   "raw": 103.72,
+   "baa10y": 2.92,
+   "stress": true
+  },
+  {
+   "date": "2020-07-03",
+   "neutral": 102.32,
+   "raw": 103.48,
+   "baa10y": 2.87,
+   "stress": true
+  },
+  {
+   "date": "2020-07-10",
+   "neutral": 102.97,
+   "raw": 102.85,
+   "baa10y": 2.74,
+   "stress": true
+  },
+  {
+   "date": "2020-07-17",
+   "neutral": 102.27,
+   "raw": 103.6,
+   "baa10y": 2.68,
+   "stress": true
+  },
+  {
+   "date": "2020-07-24",
+   "neutral": 103.13,
+   "raw": 105.08,
+   "baa10y": 2.58,
+   "stress": true
+  },
+  {
+   "date": "2020-07-31",
+   "neutral": 103.66,
+   "raw": 104.88,
+   "baa10y": 2.6,
+   "stress": true
+  },
+  {
+   "date": "2020-08-07",
+   "neutral": 104.74,
+   "raw": 108.31,
+   "baa10y": 2.57,
+   "stress": true
+  },
+  {
+   "date": "2020-08-14",
+   "neutral": 103.85,
+   "raw": 109.1,
+   "baa10y": 2.61,
+   "stress": true
+  },
+  {
+   "date": "2020-08-21",
+   "neutral": 103.72,
+   "raw": 107.5,
+   "baa10y": 2.64,
+   "stress": true
+  },
+  {
+   "date": "2020-08-28",
+   "neutral": 103.2,
+   "raw": 107.9,
+   "baa10y": 2.71,
+   "stress": true
+  },
+  {
+   "date": "2020-09-04",
+   "neutral": 102.69,
+   "raw": 106.98,
+   "baa10y": 2.68,
+   "stress": true
+  },
+  {
+   "date": "2020-09-11",
+   "neutral": 101.77,
+   "raw": 105.68,
+   "baa10y": 2.69,
+   "stress": true
+  },
+  {
+   "date": "2020-09-18",
+   "neutral": 101.28,
+   "raw": 106.67,
+   "baa10y": 2.66,
+   "stress": true
+  },
+  {
+   "date": "2020-09-25",
+   "neutral": 101.32,
+   "raw": 104.18,
+   "baa10y": 2.74,
+   "stress": true
+  },
+  {
+   "date": "2020-10-02",
+   "neutral": 100.89,
+   "raw": 104.58,
+   "baa10y": 2.76,
+   "stress": true
+  },
+  {
+   "date": "2020-10-09",
+   "neutral": 101.75,
+   "raw": 106.17,
+   "baa10y": 2.67,
+   "stress": true
+  },
+  {
+   "date": "2020-10-16",
+   "neutral": 101.41,
+   "raw": 105.32,
+   "baa10y": 2.64,
+   "stress": true
+  },
+  {
+   "date": "2020-10-23",
+   "neutral": 101.65,
+   "raw": 105.7,
+   "baa10y": 2.6,
+   "stress": true
+  },
+  {
+   "date": "2020-10-30",
+   "neutral": 99.57,
+   "raw": 102.84,
+   "baa10y": 2.61,
+   "stress": true
+  },
+  {
+   "date": "2020-11-06",
+   "neutral": 99.3,
+   "raw": 103.28,
+   "baa10y": 2.51,
+   "stress": true
+  },
+  {
+   "date": "2020-11-13",
+   "neutral": 101.19,
+   "raw": 107.45,
+   "baa10y": 2.44,
+   "stress": false
+  },
+  {
+   "date": "2020-11-20",
+   "neutral": 101.65,
+   "raw": 109.89,
+   "baa10y": 2.35,
+   "stress": false
+  },
+  {
+   "date": "2020-11-27",
+   "neutral": 103.81,
+   "raw": 113.85,
+   "baa10y": 2.32,
+   "stress": false
+  },
+  {
+   "date": "2020-12-04",
+   "neutral": 103.01,
+   "raw": 114.21,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2020-12-11",
+   "neutral": 103.87,
+   "raw": 115.38,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2020-12-18",
+   "neutral": 102.95,
+   "raw": 114.58,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2020-12-25",
+   "neutral": 102.66,
+   "raw": 114.59,
+   "baa10y": 2.23,
+   "stress": false
+  },
+  {
+   "date": "2021-01-01",
+   "neutral": 103.01,
+   "raw": 114.65,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2021-01-08",
+   "neutral": 102.07,
+   "raw": 116.26,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2021-01-15",
+   "neutral": 103.1,
+   "raw": 118.68,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2021-01-22",
+   "neutral": 102.6,
+   "raw": 118.52,
+   "baa10y": 2.14,
+   "stress": false
+  },
+  {
+   "date": "2021-01-29",
+   "neutral": 104.21,
+   "raw": 118.57,
+   "baa10y": 2.17,
+   "stress": false
+  },
+  {
+   "date": "2021-02-05",
+   "neutral": 104.83,
+   "raw": 121.11,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2021-02-12",
+   "neutral": 104.13,
+   "raw": 121.52,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2021-02-19",
+   "neutral": 104.39,
+   "raw": 122.54,
+   "baa10y": 2.14,
+   "stress": false
+  },
+  {
+   "date": "2021-02-26",
+   "neutral": 103.05,
+   "raw": 122.99,
+   "baa10y": 2.12,
+   "stress": false
+  },
+  {
+   "date": "2021-03-05",
+   "neutral": 104.01,
+   "raw": 125.85,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2021-03-12",
+   "neutral": 105.3,
+   "raw": 128.71,
+   "baa10y": 2.19,
+   "stress": false
+  },
+  {
+   "date": "2021-03-19",
+   "neutral": 104.81,
+   "raw": 126.59,
+   "baa10y": 2.1,
+   "stress": false
+  },
+  {
+   "date": "2021-03-26",
+   "neutral": 103.15,
+   "raw": 123.59,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2021-04-02",
+   "neutral": 103.05,
+   "raw": 124.02,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2021-04-09",
+   "neutral": 103.45,
+   "raw": 123.94,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2021-04-16",
+   "neutral": 103.92,
+   "raw": 123.59,
+   "baa10y": 1.97,
+   "stress": false
+  },
+  {
+   "date": "2021-04-23",
+   "neutral": 103.84,
+   "raw": 123.9,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2021-04-30",
+   "neutral": 104.42,
+   "raw": 125.09,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2021-05-07",
+   "neutral": 103.94,
+   "raw": 127.26,
+   "baa10y": 1.97,
+   "stress": false
+  },
+  {
+   "date": "2021-05-14",
+   "neutral": 104.97,
+   "raw": 128.02,
+   "baa10y": 2.03,
+   "stress": false
+  },
+  {
+   "date": "2021-05-21",
+   "neutral": 107.42,
+   "raw": 130.41,
+   "baa10y": 2.01,
+   "stress": false
+  },
+  {
+   "date": "2021-05-28",
+   "neutral": 108.04,
+   "raw": 131.98,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2021-06-04",
+   "neutral": 109.51,
+   "raw": 134.53,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2021-06-11",
+   "neutral": 110.69,
+   "raw": 135.39,
+   "baa10y": 1.97,
+   "stress": false
+  },
+  {
+   "date": "2021-06-18",
+   "neutral": 111.01,
+   "raw": 134.09,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2021-06-25",
+   "neutral": 110.2,
+   "raw": 134.46,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2021-07-02",
+   "neutral": 109.22,
+   "raw": 132.7,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2021-07-09",
+   "neutral": 108.3,
+   "raw": 131.66,
+   "baa10y": 1.91,
+   "stress": false
+  },
+  {
+   "date": "2021-07-16",
+   "neutral": 107.08,
+   "raw": 129.5,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2021-07-23",
+   "neutral": 104.97,
+   "raw": 128.01,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2021-07-30",
+   "neutral": 104.14,
+   "raw": 127.14,
+   "baa10y": 1.95,
+   "stress": false
+  },
+  {
+   "date": "2021-08-06",
+   "neutral": 103.64,
+   "raw": 126.16,
+   "baa10y": 1.94,
+   "stress": false
+  },
+  {
+   "date": "2021-08-13",
+   "neutral": 103.42,
+   "raw": 125.58,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2021-08-20",
+   "neutral": 101.39,
+   "raw": 122.67,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2021-08-27",
+   "neutral": 102.78,
+   "raw": 125.45,
+   "baa10y": 1.92,
+   "stress": false
+  },
+  {
+   "date": "2021-09-03",
+   "neutral": 102.08,
+   "raw": 124.33,
+   "baa10y": 1.91,
+   "stress": false
+  },
+  {
+   "date": "2021-09-10",
+   "neutral": 101.63,
+   "raw": 123.86,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2021-09-17",
+   "neutral": 102.17,
+   "raw": 125.23,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2021-09-24",
+   "neutral": 102.42,
+   "raw": 125.38,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2021-10-01",
+   "neutral": 105.47,
+   "raw": 128.81,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2021-10-08",
+   "neutral": 104.35,
+   "raw": 127.71,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2021-10-15",
+   "neutral": 104.6,
+   "raw": 128.36,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2021-10-22",
+   "neutral": 102.87,
+   "raw": 126.47,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2021-10-29",
+   "neutral": 99.77,
+   "raw": 123.34,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2021-11-05",
+   "neutral": 100.44,
+   "raw": 124.45,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2021-11-12",
+   "neutral": 98.5,
+   "raw": 122.85,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2021-11-19",
+   "neutral": 95.94,
+   "raw": 119.53,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2021-11-26",
+   "neutral": 96.81,
+   "raw": 119.95,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2021-12-03",
+   "neutral": 96.99,
+   "raw": 119.56,
+   "baa10y": 1.81,
+   "stress": false
+  },
+  {
+   "date": "2021-12-10",
+   "neutral": 97.0,
+   "raw": 119.2,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2021-12-17",
+   "neutral": 97.97,
+   "raw": 119.64,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2021-12-24",
+   "neutral": 98.29,
+   "raw": 120.19,
+   "baa10y": 1.86,
+   "stress": false
+  },
+  {
+   "date": "2021-12-31",
+   "neutral": 97.31,
+   "raw": 119.13,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2022-01-07",
+   "neutral": 101.41,
+   "raw": 123.01,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2022-01-14",
+   "neutral": 102.13,
+   "raw": 123.5,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2022-01-21",
+   "neutral": 101.9,
+   "raw": 122.17,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2022-01-28",
+   "neutral": 103.01,
+   "raw": 122.5,
+   "baa10y": 1.91,
+   "stress": false
+  },
+  {
+   "date": "2022-02-04",
+   "neutral": 103.51,
+   "raw": 122.81,
+   "baa10y": 1.92,
+   "stress": false
+  },
+  {
+   "date": "2022-02-11",
+   "neutral": 105.89,
+   "raw": 125.4,
+   "baa10y": 2.0,
+   "stress": false
+  },
+  {
+   "date": "2022-02-18",
+   "neutral": 106.52,
+   "raw": 126.23,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2022-02-25",
+   "neutral": 107.05,
+   "raw": 126.83,
+   "baa10y": 2.2,
+   "stress": true
+  },
+  {
+   "date": "2022-03-04",
+   "neutral": 106.73,
+   "raw": 125.78,
+   "baa10y": 2.31,
+   "stress": true
+  },
+  {
+   "date": "2022-03-11",
+   "neutral": 108.36,
+   "raw": 127.53,
+   "baa10y": 2.35,
+   "stress": true
+  },
+  {
+   "date": "2022-03-18",
+   "neutral": 105.79,
+   "raw": 126.45,
+   "baa10y": 2.14,
+   "stress": false
+  },
+  {
+   "date": "2022-03-25",
+   "neutral": 109.5,
+   "raw": 129.44,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2022-04-01",
+   "neutral": 111.61,
+   "raw": 130.75,
+   "baa10y": 1.81,
+   "stress": false
+  },
+  {
+   "date": "2022-04-08",
+   "neutral": 111.46,
+   "raw": 129.64,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2022-04-15",
+   "neutral": 115.03,
+   "raw": 133.36,
+   "baa10y": 1.93,
+   "stress": false
+  },
+  {
+   "date": "2022-04-22",
+   "neutral": 113.5,
+   "raw": 131.84,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2022-04-29",
+   "neutral": 112.16,
+   "raw": 130.52,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2022-05-06",
+   "neutral": 112.37,
+   "raw": 130.57,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2022-05-13",
+   "neutral": 110.54,
+   "raw": 128.73,
+   "baa10y": 2.24,
+   "stress": true
+  },
+  {
+   "date": "2022-05-20",
+   "neutral": 112.21,
+   "raw": 130.65,
+   "baa10y": 2.36,
+   "stress": true
+  },
+  {
+   "date": "2022-05-27",
+   "neutral": 112.48,
+   "raw": 131.23,
+   "baa10y": 2.26,
+   "stress": true
+  },
+  {
+   "date": "2022-06-03",
+   "neutral": 111.86,
+   "raw": 130.71,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2022-06-10",
+   "neutral": 110.82,
+   "raw": 129.46,
+   "baa10y": 2.04,
+   "stress": false
+  },
+  {
+   "date": "2022-06-17",
+   "neutral": 108.09,
+   "raw": 125.73,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2022-06-24",
+   "neutral": 106.84,
+   "raw": 124.22,
+   "baa10y": 2.22,
+   "stress": true
+  },
+  {
+   "date": "2022-07-01",
+   "neutral": 107.56,
+   "raw": 124.57,
+   "baa10y": 2.42,
+   "stress": true
+  },
+  {
+   "date": "2022-07-08",
+   "neutral": 104.4,
+   "raw": 120.75,
+   "baa10y": 2.31,
+   "stress": true
+  },
+  {
+   "date": "2022-07-15",
+   "neutral": 104.0,
+   "raw": 120.14,
+   "baa10y": 2.3,
+   "stress": true
+  },
+  {
+   "date": "2022-07-22",
+   "neutral": 103.43,
+   "raw": 119.15,
+   "baa10y": 2.28,
+   "stress": true
+  },
+  {
+   "date": "2022-07-29",
+   "neutral": 103.95,
+   "raw": 119.54,
+   "baa10y": 2.36,
+   "stress": true
+  },
+  {
+   "date": "2022-08-05",
+   "neutral": 104.94,
+   "raw": 120.56,
+   "baa10y": 2.29,
+   "stress": true
+  },
+  {
+   "date": "2022-08-12",
+   "neutral": 107.27,
+   "raw": 122.76,
+   "baa10y": 2.27,
+   "stress": true
+  },
+  {
+   "date": "2022-08-19",
+   "neutral": 105.49,
+   "raw": 121.39,
+   "baa10y": 2.25,
+   "stress": true
+  },
+  {
+   "date": "2022-08-26",
+   "neutral": 107.32,
+   "raw": 123.17,
+   "baa10y": 2.19,
+   "stress": true
+  },
+  {
+   "date": "2022-09-02",
+   "neutral": 108.49,
+   "raw": 123.94,
+   "baa10y": 2.24,
+   "stress": true
+  },
+  {
+   "date": "2022-09-09",
+   "neutral": 108.9,
+   "raw": 123.8,
+   "baa10y": 2.2,
+   "stress": true
+  },
+  {
+   "date": "2022-09-16",
+   "neutral": 108.84,
+   "raw": 123.87,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2022-09-23",
+   "neutral": 104.87,
+   "raw": 120.55,
+   "baa10y": 2.09,
+   "stress": false
+  },
+  {
+   "date": "2022-09-30",
+   "neutral": 103.19,
+   "raw": 119.15,
+   "baa10y": 2.24,
+   "stress": true
+  },
+  {
+   "date": "2022-10-07",
+   "neutral": 105.23,
+   "raw": 120.87,
+   "baa10y": 2.17,
+   "stress": false
+  },
+  {
+   "date": "2022-10-14",
+   "neutral": 104.59,
+   "raw": 120.98,
+   "baa10y": 2.28,
+   "stress": true
+  },
+  {
+   "date": "2022-10-21",
+   "neutral": 106.94,
+   "raw": 123.82,
+   "baa10y": 2.36,
+   "stress": true
+  },
+  {
+   "date": "2022-10-28",
+   "neutral": 107.35,
+   "raw": 124.59,
+   "baa10y": 2.3,
+   "stress": true
+  },
+  {
+   "date": "2022-11-04",
+   "neutral": 106.72,
+   "raw": 123.93,
+   "baa10y": 2.22,
+   "stress": true
+  },
+  {
+   "date": "2022-11-11",
+   "neutral": 103.4,
+   "raw": 119.41,
+   "baa10y": 2.36,
+   "stress": true
+  },
+  {
+   "date": "2022-11-18",
+   "neutral": 102.46,
+   "raw": 118.63,
+   "baa10y": 2.13,
+   "stress": false
+  },
+  {
+   "date": "2022-11-25",
+   "neutral": 102.71,
+   "raw": 118.56,
+   "baa10y": 2.06,
+   "stress": false
+  },
+  {
+   "date": "2022-12-02",
+   "neutral": 102.51,
+   "raw": 118.33,
+   "baa10y": 2.03,
+   "stress": false
+  },
+  {
+   "date": "2022-12-09",
+   "neutral": 101.44,
+   "raw": 116.99,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2022-12-16",
+   "neutral": 102.57,
+   "raw": 118.32,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2022-12-23",
+   "neutral": 102.55,
+   "raw": 118.81,
+   "baa10y": 2.0,
+   "stress": false
+  },
+  {
+   "date": "2022-12-30",
+   "neutral": 103.1,
+   "raw": 119.37,
+   "baa10y": 1.99,
+   "stress": false
+  },
+  {
+   "date": "2023-01-06",
+   "neutral": 103.71,
+   "raw": 119.57,
+   "baa10y": 2.07,
+   "stress": false
+  },
+  {
+   "date": "2023-01-13",
+   "neutral": 103.37,
+   "raw": 119.59,
+   "baa10y": 1.95,
+   "stress": false
+  },
+  {
+   "date": "2023-01-20",
+   "neutral": 103.58,
+   "raw": 119.51,
+   "baa10y": 1.98,
+   "stress": false
+  },
+  {
+   "date": "2023-01-27",
+   "neutral": 104.21,
+   "raw": 119.9,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2023-02-03",
+   "neutral": 101.31,
+   "raw": 117.79,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2023-02-10",
+   "neutral": 101.07,
+   "raw": 116.72,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2023-02-17",
+   "neutral": 99.99,
+   "raw": 116.17,
+   "baa10y": 1.89,
+   "stress": false
+  },
+  {
+   "date": "2023-02-24",
+   "neutral": 100.33,
+   "raw": 116.45,
+   "baa10y": 1.86,
+   "stress": false
+  },
+  {
+   "date": "2023-03-03",
+   "neutral": 100.07,
+   "raw": 116.49,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2023-03-10",
+   "neutral": 97.63,
+   "raw": 113.72,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2023-03-17",
+   "neutral": 96.39,
+   "raw": 111.37,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2023-03-24",
+   "neutral": 96.15,
+   "raw": 111.4,
+   "baa10y": 2.24,
+   "stress": false
+  },
+  {
+   "date": "2023-03-31",
+   "neutral": 98.15,
+   "raw": 113.14,
+   "baa10y": 2.11,
+   "stress": false
+  },
+  {
+   "date": "2023-04-07",
+   "neutral": 99.83,
+   "raw": 114.47,
+   "baa10y": 2.11,
+   "stress": false
+  },
+  {
+   "date": "2023-04-14",
+   "neutral": 97.93,
+   "raw": 113.2,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2023-04-21",
+   "neutral": 97.26,
+   "raw": 112.24,
+   "baa10y": 2.04,
+   "stress": false
+  },
+  {
+   "date": "2023-04-28",
+   "neutral": 98.2,
+   "raw": 113.25,
+   "baa10y": 2.08,
+   "stress": false
+  },
+  {
+   "date": "2023-05-05",
+   "neutral": 96.37,
+   "raw": 111.83,
+   "baa10y": 2.2,
+   "stress": false
+  },
+  {
+   "date": "2023-05-12",
+   "neutral": 96.39,
+   "raw": 112.36,
+   "baa10y": 2.21,
+   "stress": false
+  },
+  {
+   "date": "2023-05-19",
+   "neutral": 96.7,
+   "raw": 112.76,
+   "baa10y": 2.18,
+   "stress": false
+  },
+  {
+   "date": "2023-05-26",
+   "neutral": 96.18,
+   "raw": 111.83,
+   "baa10y": 2.1,
+   "stress": false
+  },
+  {
+   "date": "2023-06-02",
+   "neutral": 97.17,
+   "raw": 112.95,
+   "baa10y": 2.11,
+   "stress": false
+  },
+  {
+   "date": "2023-06-09",
+   "neutral": 96.88,
+   "raw": 112.58,
+   "baa10y": 2.05,
+   "stress": false
+  },
+  {
+   "date": "2023-06-16",
+   "neutral": 97.02,
+   "raw": 112.1,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2023-06-23",
+   "neutral": 95.61,
+   "raw": 111.42,
+   "baa10y": 1.96,
+   "stress": false
+  },
+  {
+   "date": "2023-06-30",
+   "neutral": 96.4,
+   "raw": 111.76,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2023-07-07",
+   "neutral": 98.02,
+   "raw": 113.18,
+   "baa10y": 1.81,
+   "stress": false
+  },
+  {
+   "date": "2023-07-14",
+   "neutral": 97.82,
+   "raw": 112.95,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2023-07-21",
+   "neutral": 98.07,
+   "raw": 113.02,
+   "baa10y": 1.85,
+   "stress": false
+  },
+  {
+   "date": "2023-07-28",
+   "neutral": 95.88,
+   "raw": 110.51,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2023-08-04",
+   "neutral": 95.81,
+   "raw": 110.8,
+   "baa10y": 1.9,
+   "stress": false
+  },
+  {
+   "date": "2023-08-11",
+   "neutral": 95.24,
+   "raw": 110.32,
+   "baa10y": 1.87,
+   "stress": false
+  },
+  {
+   "date": "2023-08-18",
+   "neutral": 93.53,
+   "raw": 109.11,
+   "baa10y": 1.89,
+   "stress": false
+  },
+  {
+   "date": "2023-08-25",
+   "neutral": 92.77,
+   "raw": 108.06,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2023-09-01",
+   "neutral": 92.26,
+   "raw": 107.23,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2023-09-08",
+   "neutral": 92.45,
+   "raw": 106.91,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2023-09-15",
+   "neutral": 94.15,
+   "raw": 108.34,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2023-09-22",
+   "neutral": 93.45,
+   "raw": 107.78,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2023-09-29",
+   "neutral": 91.14,
+   "raw": 106.25,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2023-10-06",
+   "neutral": 89.05,
+   "raw": 104.17,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2023-10-13",
+   "neutral": 88.91,
+   "raw": 103.41,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2023-10-20",
+   "neutral": 90.01,
+   "raw": 104.72,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2023-10-27",
+   "neutral": 89.89,
+   "raw": 104.69,
+   "baa10y": 1.88,
+   "stress": false
+  },
+  {
+   "date": "2023-11-03",
+   "neutral": 93.12,
+   "raw": 107.79,
+   "baa10y": 1.86,
+   "stress": false
+  },
+  {
+   "date": "2023-11-10",
+   "neutral": 93.13,
+   "raw": 107.52,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2023-11-17",
+   "neutral": 93.17,
+   "raw": 107.86,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2023-11-24",
+   "neutral": 93.25,
+   "raw": 108.05,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2023-12-01",
+   "neutral": 94.38,
+   "raw": 108.43,
+   "baa10y": 1.71,
+   "stress": false
+  },
+  {
+   "date": "2023-12-08",
+   "neutral": 94.3,
+   "raw": 108.53,
+   "baa10y": 1.61,
+   "stress": false
+  },
+  {
+   "date": "2023-12-15",
+   "neutral": 92.69,
+   "raw": 107.08,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2023-12-22",
+   "neutral": 92.33,
+   "raw": 107.05,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2023-12-29",
+   "neutral": 92.83,
+   "raw": 107.47,
+   "baa10y": 1.61,
+   "stress": false
+  },
+  {
+   "date": "2024-01-05",
+   "neutral": 94.68,
+   "raw": 108.8,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2024-01-12",
+   "neutral": 94.01,
+   "raw": 107.46,
+   "baa10y": 1.64,
+   "stress": false
+  },
+  {
+   "date": "2024-01-19",
+   "neutral": 93.17,
+   "raw": 106.38,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2024-01-26",
+   "neutral": 94.97,
+   "raw": 108.45,
+   "baa10y": 1.58,
+   "stress": false
+  },
+  {
+   "date": "2024-02-02",
+   "neutral": 94.51,
+   "raw": 107.68,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2024-02-09",
+   "neutral": 92.46,
+   "raw": 105.64,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2024-02-16",
+   "neutral": 93.76,
+   "raw": 107.04,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2024-02-23",
+   "neutral": 93.42,
+   "raw": 105.97,
+   "baa10y": 1.49,
+   "stress": false
+  },
+  {
+   "date": "2024-03-01",
+   "neutral": 92.43,
+   "raw": 105.85,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2024-03-08",
+   "neutral": 94.21,
+   "raw": 107.56,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2024-03-15",
+   "neutral": 94.29,
+   "raw": 107.51,
+   "baa10y": 1.49,
+   "stress": false
+  },
+  {
+   "date": "2024-03-22",
+   "neutral": 93.19,
+   "raw": 106.45,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2024-03-29",
+   "neutral": 94.25,
+   "raw": 107.75,
+   "baa10y": 1.5,
+   "stress": false
+  },
+  {
+   "date": "2024-04-05",
+   "neutral": 93.89,
+   "raw": 107.93,
+   "baa10y": 1.49,
+   "stress": false
+  },
+  {
+   "date": "2024-04-12",
+   "neutral": 93.69,
+   "raw": 107.34,
+   "baa10y": 1.45,
+   "stress": false
+  },
+  {
+   "date": "2024-04-19",
+   "neutral": 95.06,
+   "raw": 108.47,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2024-04-26",
+   "neutral": 94.46,
+   "raw": 107.79,
+   "baa10y": 1.45,
+   "stress": false
+  },
+  {
+   "date": "2024-05-03",
+   "neutral": 94.6,
+   "raw": 107.95,
+   "baa10y": 1.49,
+   "stress": false
+  },
+  {
+   "date": "2024-05-10",
+   "neutral": 94.88,
+   "raw": 108.65,
+   "baa10y": 1.48,
+   "stress": false
+  },
+  {
+   "date": "2024-05-17",
+   "neutral": 95.83,
+   "raw": 109.27,
+   "baa10y": 1.48,
+   "stress": false
+  },
+  {
+   "date": "2024-05-24",
+   "neutral": 94.82,
+   "raw": 108.39,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2024-05-31",
+   "neutral": 95.85,
+   "raw": 109.63,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2024-06-07",
+   "neutral": 96.75,
+   "raw": 109.99,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2024-06-14",
+   "neutral": 96.23,
+   "raw": 109.07,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2024-06-21",
+   "neutral": 96.71,
+   "raw": 109.23,
+   "baa10y": 1.55,
+   "stress": false
+  },
+  {
+   "date": "2024-06-28",
+   "neutral": 96.75,
+   "raw": 109.77,
+   "baa10y": 1.55,
+   "stress": false
+  },
+  {
+   "date": "2024-07-05",
+   "neutral": 96.82,
+   "raw": 109.3,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2024-07-12",
+   "neutral": 96.56,
+   "raw": 110.17,
+   "baa10y": 1.58,
+   "stress": false
+  },
+  {
+   "date": "2024-07-19",
+   "neutral": 97.83,
+   "raw": 112.46,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2024-07-26",
+   "neutral": 97.3,
+   "raw": 113.55,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2024-08-02",
+   "neutral": 97.83,
+   "raw": 111.55,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2024-08-09",
+   "neutral": 97.89,
+   "raw": 110.16,
+   "baa10y": 1.77,
+   "stress": false
+  },
+  {
+   "date": "2024-08-16",
+   "neutral": 97.74,
+   "raw": 109.96,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2024-08-23",
+   "neutral": 97.99,
+   "raw": 110.88,
+   "baa10y": 1.7,
+   "stress": false
+  },
+  {
+   "date": "2024-08-30",
+   "neutral": 98.84,
+   "raw": 111.4,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2024-09-06",
+   "neutral": 101.2,
+   "raw": 112.55,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2024-09-13",
+   "neutral": 100.97,
+   "raw": 112.77,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2024-09-20",
+   "neutral": 100.82,
+   "raw": 112.7,
+   "baa10y": 1.67,
+   "stress": false
+  },
+  {
+   "date": "2024-09-27",
+   "neutral": 100.84,
+   "raw": 112.55,
+   "baa10y": 1.66,
+   "stress": false
+  },
+  {
+   "date": "2024-10-04",
+   "neutral": 102.02,
+   "raw": 113.37,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2024-10-11",
+   "neutral": 101.61,
+   "raw": 113.49,
+   "baa10y": 1.54,
+   "stress": false
+  },
+  {
+   "date": "2024-10-18",
+   "neutral": 102.94,
+   "raw": 114.58,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2024-10-25",
+   "neutral": 103.54,
+   "raw": 114.48,
+   "baa10y": 1.51,
+   "stress": false
+  },
+  {
+   "date": "2024-11-01",
+   "neutral": 104.39,
+   "raw": 114.46,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2024-11-08",
+   "neutral": 102.83,
+   "raw": 113.9,
+   "baa10y": 1.38,
+   "stress": false
+  },
+  {
+   "date": "2024-11-15",
+   "neutral": 104.22,
+   "raw": 114.63,
+   "baa10y": 1.41,
+   "stress": false
+  },
+  {
+   "date": "2024-11-22",
+   "neutral": 104.57,
+   "raw": 115.03,
+   "baa10y": 1.43,
+   "stress": false
+  },
+  {
+   "date": "2024-11-29",
+   "neutral": 104.61,
+   "raw": 114.92,
+   "baa10y": 1.44,
+   "stress": false
+  },
+  {
+   "date": "2024-12-06",
+   "neutral": 103.68,
+   "raw": 114.11,
+   "baa10y": 1.42,
+   "stress": false
+  },
+  {
+   "date": "2024-12-13",
+   "neutral": 102.38,
+   "raw": 113.1,
+   "baa10y": 1.42,
+   "stress": false
+  },
+  {
+   "date": "2024-12-20",
+   "neutral": 103.82,
+   "raw": 112.92,
+   "baa10y": 1.43,
+   "stress": false
+  },
+  {
+   "date": "2024-12-27",
+   "neutral": 104.87,
+   "raw": 113.91,
+   "baa10y": 1.4,
+   "stress": false
+  },
+  {
+   "date": "2025-01-03",
+   "neutral": 105.29,
+   "raw": 114.37,
+   "baa10y": 1.44,
+   "stress": false
+  },
+  {
+   "date": "2025-01-10",
+   "neutral": 105.12,
+   "raw": 113.39,
+   "baa10y": 1.42,
+   "stress": false
+  },
+  {
+   "date": "2025-01-17",
+   "neutral": 104.52,
+   "raw": 113.39,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2025-01-24",
+   "neutral": 103.79,
+   "raw": 112.61,
+   "baa10y": 1.43,
+   "stress": false
+  },
+  {
+   "date": "2025-01-31",
+   "neutral": 105.08,
+   "raw": 113.34,
+   "baa10y": 1.45,
+   "stress": false
+  },
+  {
+   "date": "2025-02-07",
+   "neutral": 104.94,
+   "raw": 112.84,
+   "baa10y": 1.45,
+   "stress": false
+  },
+  {
+   "date": "2025-02-14",
+   "neutral": 104.88,
+   "raw": 112.98,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2025-02-21",
+   "neutral": 105.75,
+   "raw": 113.0,
+   "baa10y": 1.49,
+   "stress": false
+  },
+  {
+   "date": "2025-02-28",
+   "neutral": 106.71,
+   "raw": 113.22,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2025-03-07",
+   "neutral": 104.42,
+   "raw": 111.44,
+   "baa10y": 1.61,
+   "stress": false
+  },
+  {
+   "date": "2025-03-14",
+   "neutral": 105.07,
+   "raw": 110.96,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2025-03-21",
+   "neutral": 106.56,
+   "raw": 111.83,
+   "baa10y": 1.68,
+   "stress": false
+  },
+  {
+   "date": "2025-03-28",
+   "neutral": 105.98,
+   "raw": 110.92,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2025-04-04",
+   "neutral": 104.46,
+   "raw": 109.85,
+   "baa10y": 1.94,
+   "stress": true
+  },
+  {
+   "date": "2025-04-11",
+   "neutral": 101.55,
+   "raw": 106.79,
+   "baa10y": 1.9,
+   "stress": true
+  },
+  {
+   "date": "2025-04-18",
+   "neutral": 102.42,
+   "raw": 107.27,
+   "baa10y": 1.92,
+   "stress": true
+  },
+  {
+   "date": "2025-04-25",
+   "neutral": 103.67,
+   "raw": 108.85,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2025-05-02",
+   "neutral": 103.32,
+   "raw": 109.18,
+   "baa10y": 1.9,
+   "stress": true
+  },
+  {
+   "date": "2025-05-09",
+   "neutral": 103.3,
+   "raw": 110.24,
+   "baa10y": 1.89,
+   "stress": true
+  },
+  {
+   "date": "2025-05-16",
+   "neutral": 101.6,
+   "raw": 109.13,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2025-05-23",
+   "neutral": 101.54,
+   "raw": 108.39,
+   "baa10y": 1.88,
+   "stress": true
+  },
+  {
+   "date": "2025-05-30",
+   "neutral": 103.17,
+   "raw": 110.23,
+   "baa10y": 1.84,
+   "stress": false
+  },
+  {
+   "date": "2025-06-06",
+   "neutral": 102.9,
+   "raw": 110.82,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2025-06-13",
+   "neutral": 101.56,
+   "raw": 108.88,
+   "baa10y": 1.75,
+   "stress": false
+  },
+  {
+   "date": "2025-06-20",
+   "neutral": 101.98,
+   "raw": 109.47,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2025-06-27",
+   "neutral": 101.91,
+   "raw": 109.93,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2025-07-04",
+   "neutral": 101.79,
+   "raw": 111.43,
+   "baa10y": 1.67,
+   "stress": false
+  },
+  {
+   "date": "2025-07-11",
+   "neutral": 103.08,
+   "raw": 112.3,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2025-07-18",
+   "neutral": 103.35,
+   "raw": 111.64,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2025-07-25",
+   "neutral": 102.93,
+   "raw": 111.93,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2025-08-01",
+   "neutral": 100.5,
+   "raw": 108.38,
+   "baa10y": 1.75,
+   "stress": false
+  },
+  {
+   "date": "2025-08-08",
+   "neutral": 100.92,
+   "raw": 109.98,
+   "baa10y": 1.74,
+   "stress": false
+  },
+  {
+   "date": "2025-08-15",
+   "neutral": 102.8,
+   "raw": 112.13,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2025-08-22",
+   "neutral": 103.13,
+   "raw": 113.19,
+   "baa10y": 1.73,
+   "stress": false
+  },
+  {
+   "date": "2025-08-29",
+   "neutral": 103.99,
+   "raw": 114.16,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2025-09-05",
+   "neutral": 103.33,
+   "raw": 113.78,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2025-09-12",
+   "neutral": 103.94,
+   "raw": 113.88,
+   "baa10y": 1.7,
+   "stress": false
+  },
+  {
+   "date": "2025-09-19",
+   "neutral": 102.23,
+   "raw": 113.0,
+   "baa10y": 1.68,
+   "stress": false
+  },
+  {
+   "date": "2025-09-26",
+   "neutral": 101.78,
+   "raw": 112.47,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2025-10-03",
+   "neutral": 102.8,
+   "raw": 113.16,
+   "baa10y": 1.66,
+   "stress": false
+  },
+  {
+   "date": "2025-10-10",
+   "neutral": 101.54,
+   "raw": 110.64,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2025-10-17",
+   "neutral": 101.6,
+   "raw": 111.08,
+   "baa10y": 1.7,
+   "stress": false
+  },
+  {
+   "date": "2025-10-24",
+   "neutral": 102.48,
+   "raw": 113.07,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2025-10-31",
+   "neutral": 99.74,
+   "raw": 110.95,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2025-11-07",
+   "neutral": 99.39,
+   "raw": 110.84,
+   "baa10y": 1.75,
+   "stress": false
+  },
+  {
+   "date": "2025-11-14",
+   "neutral": 99.97,
+   "raw": 110.65,
+   "baa10y": 1.77,
+   "stress": false
+  },
+  {
+   "date": "2025-11-21",
+   "neutral": 99.75,
+   "raw": 110.55,
+   "baa10y": 1.82,
+   "stress": false
+  },
+  {
+   "date": "2025-11-28",
+   "neutral": 101.69,
+   "raw": 113.11,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2025-12-05",
+   "neutral": 99.21,
+   "raw": 112.24,
+   "baa10y": 1.74,
+   "stress": false
+  },
+  {
+   "date": "2025-12-12",
+   "neutral": 100.55,
+   "raw": 113.74,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2025-12-19",
+   "neutral": 99.92,
+   "raw": 112.25,
+   "baa10y": 1.76,
+   "stress": false
+  },
+  {
+   "date": "2025-12-26",
+   "neutral": 100.36,
+   "raw": 112.35,
+   "baa10y": 1.75,
+   "stress": false
+  },
+  {
+   "date": "2026-01-02",
+   "neutral": 101.26,
+   "raw": 113.16,
+   "baa10y": 1.74,
+   "stress": false
+  },
+  {
+   "date": "2026-01-09",
+   "neutral": 100.78,
+   "raw": 114.32,
+   "baa10y": 1.7,
+   "stress": false
+  },
+  {
+   "date": "2026-01-16",
+   "neutral": 101.38,
+   "raw": 115.53,
+   "baa10y": 1.63,
+   "stress": false
+  },
+  {
+   "date": "2026-01-23",
+   "neutral": 101.78,
+   "raw": 115.74,
+   "baa10y": 1.61,
+   "stress": false
+  },
+  {
+   "date": "2026-01-30",
+   "neutral": 102.81,
+   "raw": 116.38,
+   "baa10y": 1.62,
+   "stress": false
+  },
+  {
+   "date": "2026-02-06",
+   "neutral": 103.47,
+   "raw": 117.56,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2026-02-13",
+   "neutral": 102.61,
+   "raw": 116.82,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2026-02-20",
+   "neutral": 104.61,
+   "raw": 118.63,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2026-02-27",
+   "neutral": 104.39,
+   "raw": 118.22,
+   "baa10y": 1.8,
+   "stress": false
+  },
+  {
+   "date": "2026-03-06",
+   "neutral": 104.46,
+   "raw": 117.4,
+   "baa10y": 1.75,
+   "stress": false
+  },
+  {
+   "date": "2026-03-13",
+   "neutral": 103.31,
+   "raw": 115.09,
+   "baa10y": 1.83,
+   "stress": false
+  },
+  {
+   "date": "2026-03-20",
+   "neutral": 102.46,
+   "raw": 115.23,
+   "baa10y": 1.79,
+   "stress": false
+  },
+  {
+   "date": "2026-03-27",
+   "neutral": 102.92,
+   "raw": 116.63,
+   "baa10y": 1.78,
+   "stress": false
+  },
+  {
+   "date": "2026-04-03",
+   "neutral": 103.23,
+   "raw": 116.4,
+   "baa10y": 1.74,
+   "stress": false
+  },
+  {
+   "date": "2026-04-10",
+   "neutral": 102.98,
+   "raw": 117.32,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2026-04-17",
+   "neutral": 104.76,
+   "raw": 119.93,
+   "baa10y": 1.72,
+   "stress": false
+  },
+  {
+   "date": "2026-04-24",
+   "neutral": 102.48,
+   "raw": 118.89,
+   "baa10y": 1.7,
+   "stress": false
+  },
+  {
+   "date": "2026-05-01",
+   "neutral": 103.71,
+   "raw": 120.56,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2026-05-08",
+   "neutral": 102.93,
+   "raw": 121.12,
+   "baa10y": 1.65,
+   "stress": false
+  },
+  {
+   "date": "2026-05-15",
+   "neutral": 102.68,
+   "raw": 120.66,
+   "baa10y": 1.62,
+   "stress": false
+  },
+  {
+   "date": "2026-05-22",
+   "neutral": 102.23,
+   "raw": 120.46,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2026-05-29",
+   "neutral": 101.59,
+   "raw": 119.56,
+   "baa10y": 1.57,
+   "stress": false
+  },
+  {
+   "date": "2026-06-05",
+   "neutral": 99.65,
+   "raw": 117.63,
+   "baa10y": 1.51,
+   "stress": false
+  },
+  {
+   "date": "2026-06-12",
+   "neutral": 100.46,
+   "raw": 119.46,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2026-06-19",
+   "neutral": 100.29,
+   "raw": 120.04,
+   "baa10y": 1.51,
+   "stress": false
+  },
+  {
+   "date": "2026-06-26",
+   "neutral": 102.45,
+   "raw": 120.77,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2026-07-03",
+   "neutral": 102.48,
+   "raw": 120.27,
+   "baa10y": 1.54,
+   "stress": false
+  },
+  {
+   "date": "2026-07-10",
+   "neutral": 101.97,
+   "raw": 119.86,
+   "baa10y": 1.58,
+   "stress": false
+  },
+  {
+   "date": "2026-07-17",
+   "neutral": 102.5,
+   "raw": 121.04,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2026-07-24",
+   "neutral": 103.82,
+   "raw": 121.49,
+   "baa10y": 1.59,
+   "stress": false
+  },
+  {
+   "date": "2026-07-31",
+   "neutral": 101.8,
+   "raw": 120.23,
+   "baa10y": 1.63,
+   "stress": false
+  },
+  {
+   "date": "2026-08-07",
+   "neutral": 99.9,
+   "raw": 118.45,
+   "baa10y": 1.64,
+   "stress": false
+  },
+  {
+   "date": "2026-08-14",
+   "neutral": 102.15,
+   "raw": 120.01,
+   "baa10y": 1.69,
+   "stress": false
+  },
+  {
+   "date": "2026-08-21",
+   "neutral": 102.13,
+   "raw": 120.14,
+   "baa10y": 1.63,
+   "stress": false
+  },
+  {
+   "date": "2026-08-28",
+   "neutral": 102.38,
+   "raw": 120.05,
+   "baa10y": 1.54,
+   "stress": false
+  },
+  {
+   "date": "2026-09-04",
+   "neutral": 102.66,
+   "raw": 120.69,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2026-09-11",
+   "neutral": 101.98,
+   "raw": 119.38,
+   "baa10y": 1.5,
+   "stress": false
+  },
+  {
+   "date": "2026-09-18",
+   "neutral": 100.05,
+   "raw": 117.45,
+   "baa10y": 1.4,
+   "stress": false
+  },
+  {
+   "date": "2026-09-25",
+   "neutral": 98.34,
+   "raw": 115.97,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2026-10-02",
+   "neutral": 97.28,
+   "raw": 114.78,
+   "baa10y": 1.47,
+   "stress": false
+  },
+  {
+   "date": "2026-10-09",
+   "neutral": 97.83,
+   "raw": 115.21,
+   "baa10y": 1.45,
+   "stress": false
+  },
+  {
+   "date": "2026-10-16",
+   "neutral": 97.92,
+   "raw": 114.71,
+   "baa10y": 1.46,
+   "stress": false
+  },
+  {
+   "date": "2026-10-23",
+   "neutral": 98.74,
+   "raw": 115.64,
+   "baa10y": 1.47,
+   "stress": false
+  },
+  {
+   "date": "2026-10-30",
+   "neutral": 102.5,
+   "raw": 119.33,
+   "baa10y": 1.53,
+   "stress": false
+  },
+  {
+   "date": "2026-11-06",
+   "neutral": 103.54,
+   "raw": 120.02,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2026-11-13",
+   "neutral": 103.33,
+   "raw": 119.27,
+   "baa10y": 1.47,
+   "stress": false
+  },
+  {
+   "date": "2026-11-20",
+   "neutral": 100.94,
+   "raw": 116.23,
+   "baa10y": 1.61,
+   "stress": false
+  },
+  {
+   "date": "2026-11-27",
+   "neutral": 101.49,
+   "raw": 117.22,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2026-12-04",
+   "neutral": 101.95,
+   "raw": 117.78,
+   "baa10y": 1.56,
+   "stress": false
+  },
+  {
+   "date": "2026-12-11",
+   "neutral": 100.18,
+   "raw": 115.99,
+   "baa10y": 1.6,
+   "stress": false
+  }
+ ],
+ "meta": [
+  {
+   "label": "analyze.py",
+   "value": "\"\"\"Step 5. Do weak balance sheets get hit first when credit spreads widen? July 2010 - December 2026.\n\nImplements PREREGISTRATION.md. Inputs from the earlier steps live in $WORK; every number in the article comes from\na JSON file this script writes to ./out/.\n\"\"\"\nimport json, os, sys\nimport numpy as np, pandas as pd\n\nWORK = os.environ.get(\"JUNK_WORK\", \"/private/tmp/claude-501/s/858678149708/scratchpad/junk\")\nHERE = os.path.dirname(os.path.abspath(__file__))\nOUT = f\"{HERE}/out\"; os.makedirs(OUT, exist_ok=True)\nCLIP = \"--clip\" in sys.argv          # robustness: pilot's +/-40% daily clip\nPROFITABLE = \"--profitable\" in sys.argv  # robustness: sort only firms with EBIT > 0\nFROM2012 = \"--from2012\" in sys.argv      # robustness: skip 2010-11, when few small companies filed XBRL\nTAG = (\"_clip\" if CLIP else \"\") + (\"_profitable\" if PROFITABLE else \"\") + (\"_from2012\" if FROM2012 else \"\")\nQ = [\"Q1\", \"Q2\", \"Q3\", \"Q4\", \"Q5\"]\nLAB = {\"Q1\": \"Weakest fifth\", \"Q2\": \"Q2\", \"Q3\": \"Q3\", \"Q4\": \"Q4\", \"Q5\": \"Strongest fifth\"}\n\n# ---------------------------------------------------------------- inputs\nclose = pd.read_parquet(f\"{WORK}/close.parquet\").astype(\"float64\")\ndvol = pd.read_parquet(f\"{WORK}/dvol.parquet\").astype(\"float64\")\ncmap = json.load(open(f\"{WORK}/cikmap.json\"))\nfund = pd.read_parquet(f\"{WORK}/fundamentals.parquet\")\nfund = fund.sort_values([\"cik\", \"end\", \"filed\"])\n\n\ndef fred(s):\n    d = pd.read_csv(f\"{WORK}/fred/{s}.csv\", index_col=0, parse_dates=True)[s]\n    return pd.to_numeric(d, errors=\"coerce\").dropna()\n\n\nbaa = fred(\"BAA10Y\"); hy = fred(\"BAMLH0A0HYM2\"); ccc = fred(\"BAMLH0A3HYC\"); ig = fred(\"BAMLC0A0CM\")\n\nret = close.pct_change(fill_method=None)\nret = ret.mask(ret > 3.0)                      # >+300% in a day: data error\nif CLIP: ret = ret.clip(-0.4, 0.4)\nspy = ret.pop(\"SPY\"); close = close.drop(columns=\"SPY\"); dvol = dvol.drop(columns=\"SPY\")\ndays = close.index\nEND = days[-1]\n\n# ---------------------------------------------------------------- yearly universe\nrebal = [days[days <= f\"{y}-06-30\"][-1] for y in range(2012 if FROM2012 else 2010, 2027)]\nsic = {k: v[\"sic\"] for k, v in cmap.items()}\ncik = {k: int(v[\"cik\"]) for k, v in cmap.items() if v[\"cik\"]}\nfund_by = {c: g for c, g in fund.groupby(\"cik\")}\n\n\ndef coverage(c, R):\n    g = fund_by.get(c)\n    if g is None: return None\n    g = g[(g.filed <= R) & (g.end >= R - pd.DateOffset(months=15))]\n    if g.empty: return None\n    g = g[g.end == g.end.max()].sort_values(\"filed\", ascending=False)\n    first = lambda col: next((v for v in g[col] if pd.notna(v)), None)\n    ie, oi, pre = first(\"ie\"), first(\"oi\"), first(\"pretax\")\n    if ie is None or ie == 0: return None\n    ebit = oi if oi is not None else (pre + abs(ie) if pre is not None else None)\n    if ebit is None: return None\n    return {\"coverage\": ebit / abs(ie), \"ebit\": ebit, \"ie\": abs(ie), \"end\": g.end.iloc[0], \"ebit_src\": \"oi\" if oi is not None else \"pretax\"}\n\n\nmembers, diag = [], []\nfor i, R in enumerate(rebal):\n    nxt = rebal[i + 1] if i + 1 < len(rebal) else END\n    win = close.loc[:R].iloc[-252:]\n    ok = (win.notna().sum() >= 120) & (close.loc[R] >= 1.0)\n    med = dvol.loc[:R].iloc[-63:].median()\n    cand = med[ok & med.notna()].sort_values(ascending=False).head(3000)\n    rows, drop = [], {\"no_sic\": 0, \"financial\": 0, \"no_coverage\": 0}\n    for s, dv in cand.items():\n        try: sc = int(sic.get(s)) if sic.get(s) else None\n        except ValueError: sc = None\n        if sc is None: drop[\"no_sic\"] += 1; continue\n        if 6000 <= sc <= 6799: drop[\"financial\"] += 1; continue\n        cv = coverage(cik[s], R)\n        if cv is None: drop[\"no_coverage\"] += 1; continue\n        rows.append({\"sym\": s, \"cik\": cik[s], \"sic\": sc, \"dvol\": dv, **cv})\n    U = pd.DataFrame(rows).sort_values(\"dvol\", ascending=False).drop_duplicates(\"cik\").set_index(\"sym\")\n    if PROFITABLE: U = U[U.ebit > 0]\n    # beta to SPY, 252 trading days to R\n    rr = ret[U.index].loc[:R].iloc[-252:]; m = spy.loc[rr.index]\n    cov_ = rr.sub(rr.mean()).mul(m - m.mean(), axis=0).sum() / (rr.notna().sum() - 1)\n    U[\"beta\"] = (cov_ / m.var()).where(rr.notna().sum() >= 120)\n    U[\"logdv\"] = np.log(U.dvol)\n    U[\"rank\"] = U.coverage.rank(method=\"first\")\n    U[\"q\"] = pd.qcut(U[\"rank\"], 5, labels=Q).astype(str)\n    U[\"weak\"] = 1 - (U[\"rank\"] - 1) / (len(U) - 1)          # 1 = weakest, 0 = strongest\n    U[\"top500\"] = U.dvol.rank(ascending=False) <= 500\n    last = close[U.index].loc[:nxt].apply(lambda s: s.last_valid_index())\n    U[\"died\"] = last < nxt - pd.Timedelta(days=10)\n    U[\"delisted\"] = U[\"died\"] & pd.Series([\"-\" in s for s in U.index], index=U.index)\n    U[\"start\"], U[\"stop\"] = R, nxt\n    members.append(U)\n    diag.append({\"rebalance\": str(R.date()), \"liquid_candidates\": int(len(cand)), **drop, \"names\": int(len(U)),\n                 **{f\"{q}_median_coverage\": round(float(U.coverage[U.q == q].median()), 2) for q in Q},\n                 **{f\"{q}_beta\": round(float(U.beta[U.q == q].mean()), 2) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_lossmaking_pct\": round(float((U.ebit[U.q == q] < 0).mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_top500_pct\": round(float(U.top500[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 **{f\"{q}_delisted_in_year_pct\": round(float(U.delisted[U.q == q].mean() * 100), 1) for q in (\"Q1\", \"Q5\")},\n                 \"ebit_from_pretax_pct\": round(float((U.ebit_src == \"pretax\").mean() * 100), 1)})\n    print(diag[-1][\"rebalance\"], len(cand), len(U), flush=True)\nM = pd.concat(members)\n\n# ---------------------------------------------------------------- daily baskets\ndef baskets(sel):\n    parts = []\n    for U in members:\n        U = U[sel(U)]\n        r = ret.loc[(ret.index > U.start.iloc[0]) & (ret.index <= U.stop.iloc[0])]\n        parts.append(pd.DataFrame({q: r[U.index[U.q == q]].mean(axis=1) for q in Q}))\n    return pd.concat(parts)\n\n\nB = baskets(lambda U: U.q.notna())\nB[\"SPY\"] = spy.loc[B.index]\nwkid = B.index.to_period(\"W-FRI\")\nW = (1 + B).groupby(wkid).prod() - 1                 # weekly returns\nW.index = W.index.to_timestamp(how=\"end\").normalize()\nW = W.iloc[:-1] if B.index[-1].dayofweek != 4 else W  # drop the final partial week from weekly tests\nW[\"LS\"] = W.Q1 - W.Q5\n\n\ndef wk_level(s):\n    s = s.dropna(); g = s.groupby(s.index.to_period(\"W-FRI\")).last(); g.index = g.index.to_timestamp(how=\"end\").normalize(); return g\n\n\nbaaw = wk_level(baa)\ndB = (baaw.diff() * 100).reindex(W.index)            # weekly change, bp\nW[\"dBAA\"] = dB\nW = W.dropna(subset=[\"dBAA\"])\nlo, hi = W.dBAA.quantile(0.10), W.dBAA.quantile(0.90)\nW[\"regime\"] = np.where(W.dBAA >= hi, \"Widening\", np.where(W.dBAA <= lo, \"Tightening\", \"Quiet\"))\nlvl = baaw.reindex(W.index)\nstress = (baaw - baaw.rolling(52, min_periods=26).min()).reindex(W.index) >= 0.50\n\n# ---------------------------------------------------------------- cross-sectional (Fama-MacBeth) weak coefficient\nlr = np.log1p(ret)\nwk_stock = np.expm1(lr.groupby(lr.index.to_period(\"W-FRI\")).sum(min_count=3))\nwk_stock.index = wk_stock.index.to_timestamp(how=\"end\").normalize()\nfm = []\nfor U in members:\n    X = U.dropna(subset=[\"beta\"])\n    wks = W.index[(W.index > U.start.iloc[0]) & (W.index <= U.stop.iloc[0] + pd.Timedelta(days=6))]\n    b = X.beta.clip(X.beta.quantile(0.01), X.beta.quantile(0.99))\n    z = lambda s: (s - s.mean()) / s.std()\n    Xm = np.column_stack([np.ones(len(X)), X.weak.values, z(b).values, z(X.logdv).values])\n    for w in wks:\n        y = wk_stock.loc[w, X.index].values if w in wk_stock.index else None\n        if y is None: continue\n        k = np.isfinite(y)\n        if k.sum() < 200: continue\n        coef = np.linalg.lstsq(Xm[k], y[k], rcond=None)[0]\n        coef_raw = np.linalg.lstsq(Xm[k][:, :2], y[k], rcond=None)[0]\n        fm.append({\"week\": w, \"weak\": coef[1], \"beta\": coef[2], \"size\": coef[3], \"weak_raw\": coef_raw[1], \"n\": int(k.sum())})\nF = pd.DataFrame(fm).drop_duplicates(\"week\").set_index(\"week\")\nW = W.join(F[[\"weak\", \"weak_raw\", \"beta\", \"size\"]], how=\"left\")\n\n\n# ---------------------------------------------------------------- stats helpers\ndef ci(x):\n    x = pd.Series(x).dropna(); m = x.mean(); se = x.std(ddof=1) / np.sqrt(len(x))\n    return round(float(m * 100), 3), round(float((m - 1.96 * se) * 100), 3), round(float((m + 1.96 * se) * 100), 3), int(len(x))\n\n\ndef nw_ols(y, X, lags=4):\n    X = np.column_stack([np.ones(len(y))] + [np.asarray(c, float) for c in X]); y = np.asarray(y, float)\n    b = np.linalg.lstsq(X, y, rcond=None)[0]; e = y - X @ b; n = len(y)\n    XtXi = np.linalg.inv(X.T @ X); S = (X * e[:, None]).T @ (X * e[:, None])\n    for L in range(1, lags + 1):\n        w = 1 - L / (lags + 1); G = (X[L:] * e[L:, None]).T @ (X[:-L] * e[:-L, None]); S += w * (G + G.T)\n    V = XtXi @ S @ XtXi\n    return b, np.sqrt(np.diag(V))\n\n\nCODE = open(os.path.abspath(__file__)).read()\n\n\ndef save(name, rows, inputs):\n    json.dump({\"rows\": rows, \"meta\": [{\"label\": \"analyze.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n                                      {\"label\": \"Input\", \"value\": inputs}]},\n              open(f\"{OUT}/{name}{TAG}.json\", \"w\"), allow_nan=False, indent=1, default=str)\n\n\nORDER = [\"Tightening\", \"Quiet\", \"Widening\"]\nreg_rows = []\nfor g in ORDER:\n    x = W[W.regime == g]\n    for q in Q + [\"LS\", \"SPY\", \"weak\", \"weak_raw\"]:\n        m, l, h, n = ci(x[q])\n        reg_rows.append({\"regime\": g, \"series\": {\"LS\": \"Weakest minus strongest\", \"weak\": \"Weak minus strong, beta and size neutral\",\n                                                  \"weak_raw\": \"Weak minus strong, no controls (rank slope)\"}.get(q, LAB.get(q, q)),\n                         \"avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n})\n# difference Widening - Tightening for the neutral coefficient\ndif = {}\nfor q in [\"LS\", \"weak\", \"weak_raw\"]:\n    a, b_ = W.loc[W.regime == \"Widening\", q].dropna(), W.loc[W.regime == \"Tightening\", q].dropna()\n    d = a.mean() - b_.mean(); se = np.sqrt(a.var() / len(a) + b_.var() / len(b_))\n    dif[q] = {\"widening_minus_tightening_pct\": round(float(d * 100), 3), \"t\": round(float(d / se), 2)}\nsave(\"regime_returns\", {\"rows\": reg_rows, \"thresholds_bp\": {\"tightening_at_or_below\": round(float(lo), 2), \"widening_at_or_above\": round(float(hi), 2)},\n                        \"widening_minus_tightening\": dif, \"weeks_total\": int(len(W)), \"first_week\": str(W.index[0].date()), \"last_week\": str(W.index[-1].date())},\n     \"Average weekly return by the week's change in BAA10Y (top/bottom 10% of weekly changes = Widening/Tightening). 95% CI = mean +/- 1.96 SE.\")\n\n# time-series regressions\nts = {}\nfor q in [\"LS\", \"Q1\", \"Q5\", \"weak\"]:\n    d = W.dropna(subset=[q])\n    b, se = nw_ols(d[q] * 100, [d.SPY * 100, d.dBAA / 10])\n    ts[q] = {\"alpha_pct_wk\": round(b[0], 3), \"spy_beta\": round(b[1], 3), \"spy_beta_se\": round(se[1], 3),\n             \"per_10bp_baa_pct\": round(b[2], 3), \"per_10bp_baa_se\": round(se[2], 3), \"t_baa\": round(b[2] / se[2], 2), \"weeks\": int(len(d))}\n    b2, se2 = nw_ols(d[q] * 100, [d.dBAA / 10])\n    ts[q].update({\"no_mkt_per_10bp_baa_pct\": round(b2[1], 3), \"no_mkt_t\": round(b2[1] / se2[1], 2)})\n# exploratory (added after seeing the BAA10Y results, not pre-registered): high-yield proxy HYG minus IEF weekly return\nimport pyarrow.parquet as pq\ndef etf(sym):\n    tb = pq.read_table(f\"/Users/zach/Desktop/github/july-backtester/parquet_data/data/{sym}.parquet\", columns=[\"Datetime\", \"Close\"])\n    c = pd.Series(tb.column(\"Close\").to_numpy(), index=pd.DatetimeIndex(tb.column(\"Datetime\").to_pandas()).tz_convert(None).normalize())\n    return wk_level(c).pct_change()\nW[\"HYX\"] = (etf(\"HYG\") - etf(\"IEF\")).reindex(W.index)\nfor q in [\"LS\", \"weak\"]:\n    d = W.dropna(subset=[q, \"HYX\"])\n    b, se = nw_ols(d[q] * 100, [d.SPY * 100, d.HYX * 100])\n    b2, se2 = nw_ols(d[q] * 100, [d.HYX * 100])\n    ts[q + \"_hyg_ief\"] = {\"spy_beta\": round(b[1], 3), \"per_1pct_hyx_after_mkt\": round(b[2], 3), \"t_after_mkt\": round(b[2] / se[2], 2),\n                          \"per_1pct_hyx_alone\": round(b2[1], 3), \"t_alone\": round(b2[1] / se2[1], 2), \"weeks\": int(len(d))}\nsave(\"timeseries_regressions\", ts, \"Weekly return (%) = a + b*SPY weekly return (%) + c*(weekly BAA10Y change / 10bp); Newey-West 4 lags. weak = beta/size-neutral cross-sectional coefficient.\")\n\n# market-hedged weak-minus-strong by decile of the weekly BAA10Y change (chart 3)\nd = W.dropna(subset=[\"LS\"]).copy()\nbL, _ = nw_ols(d.LS, [d.SPY])\nd[\"hedged\"] = d.LS - bL[1] * d.SPY                   # remove the full-sample SPY beta of the long-short\nd[\"dec\"] = pd.qcut(d.dBAA.rank(method=\"first\"), 10, labels=range(1, 11)).astype(int)\ndec = []\nfor k, x in d.groupby(\"dec\"):\n    m, l, h, n = ci(x.hedged)\n    dec.append({\"decile\": int(k), \"dBAA_low_bp\": round(float(x.dBAA.min()), 1), \"dBAA_high_bp\": round(float(x.dBAA.max()), 1),\n                \"dBAA_mean_bp\": round(float(x.dBAA.mean()), 2), \"hedged_avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n,\n                \"spy_avg_weekly_pct\": round(float(x.SPY.mean() * 100), 3)})\nsave(\"hedged_by_decile\", {\"rows\": dec, \"ls_spy_beta\": round(float(bL[1]), 3)},\n     \"Weakest-minus-strongest weekly return minus its full-sample SPY beta x SPY weekly return, averaged by decile of the weekly BAA10Y change; 95% CI.\")\n\n# cumulative indices (chart 1) and neutral spread (chart 3)\nidx = (1 + B[Q + [\"SPY\"]]).cumprod() * 100\nwi = idx.groupby(idx.index.to_period(\"W-FRI\")).last(); wi.index = wi.index.to_timestamp(how=\"end\").normalize()\ncum_neutral = (1 + W.weak.fillna(0)).cumprod() * 100\ncum_raw = (1 + W.LS.fillna(0)).cumprod() * 100\nrows = [{\"date\": str(d.date()), \"weakest\": round(float(r.Q1), 2), \"strongest\": round(float(r.Q5), 2), \"spy\": round(float(r.SPY), 2)} for d, r in wi.iterrows()]\nsave(\"index\", {\"rows\": rows, \"stress_weeks\": [str(d.date()) for d in stress[stress].index],\n               \"totals\": {q: round(float(idx[q].iloc[-1] - 100), 1) for q in Q + [\"SPY\"]},\n               \"cagr\": {q: round(float((idx[q].iloc[-1] / 100) ** (365.25 / (idx.index[-1] - idx.index[0]).days) - 1) * 100, 2) for q in Q + [\"SPY\"]},\n               \"start\": str(B.index[0].date()), \"end\": str(B.index[-1].date())},\n     \"Equal-weight daily total returns by interest-coverage fifth, rebalanced each June; 100 = first day. Stress = BAA10Y >= 0.50pp above its trailing 52-week low.\")\nsave(\"neutral_spread\", [{\"date\": str(d.date()), \"neutral\": round(float(cum_neutral[d]), 2), \"raw\": round(float(cum_raw[d]), 2),\n                         \"baa10y\": round(float(lvl[d]), 2), \"stress\": bool(stress[d])} for d in W.index],\n     \"Cumulative weekly beta-and-size-neutral weak-minus-strong return (Fama-MacBeth weak coefficient) and raw weakest-minus-strongest fifth, with BAA10Y.\")\n\n\n\n# ---------------------------------------------------------------- hedged weak-minus-strong (revised brief, 16 Dec 2026)\n# Daily LS = Q1 - Q5. Hedge = OLS betas of LS on the benchmark(s) over the W trading days before the date (ex ante),\n# benchmarks SPY, IWM, or SPY and IWM together; windows 252 and 504 days.\nimport pyarrow.parquet as pq\ndef etf_daily(sym):\n    tb = pq.read_table(f\"/Users/zach/Desktop/github/july-backtester/parquet_data/data/{sym}.parquet\", columns=[\"Datetime\", \"Close\"])\n    c = pd.Series(tb.column(\"Close\").to_numpy(), index=pd.DatetimeIndex(tb.column(\"Datetime\").to_pandas()).tz_convert(None).normalize())\n    return c[~c.index.duplicated(keep=\"last\")].sort_index().pct_change()\nFAC = pd.DataFrame({\"SPY\": spy, \"IWM\": etf_daily(\"IWM\")}).reindex(ret.index)\nLSd = (B.Q1 - B.Q5).rename(\"LS\")\nHEDGES = {\"SPY, 1-year beta\": ([\"SPY\"], 252), \"SPY, 2-year beta\": ([\"SPY\"], 504), \"IWM, 1-year beta\": ([\"IWM\"], 252),\n          \"SPY + IWM, 1-year betas\": ([\"SPY\", \"IWM\"], 252), \"SPY + IWM, 2-year betas\": ([\"SPY\", \"IWM\"], 504)}\nD = pd.concat([LSd, FAC], axis=1).loc[:END]\n\n\ndef betas_at(t, cols, win, min_obs=150):\n    \"\"\"OLS betas of daily LS on cols, using the win days strictly before t (LS exists only from July 2010).\"\"\"\n    h = D.loc[:t].iloc[:-1].dropna(subset=[\"LS\"] + cols).iloc[-win:]\n    if len(h) < min_obs: return None, len(h)\n    X = np.column_stack([np.ones(len(h))] + [h[c].values for c in cols])\n    return np.linalg.lstsq(X, h.LS.values, rcond=None)[0][1:], len(h)\n\n\ndef spy_window(lo, hi):\n    c = (1 + FAC.SPY.loc[lo:hi].fillna(0)).cumprod(); pk = c.idxmax(); tr = c.loc[pk:].idxmin(); return pk, tr\n\n\nEPI = {\"2011 debt ceiling, euro crisis\": spy_window(\"2011-03-01\", \"2011-12-31\"),\n       \"2015-16 energy credit stress\": spy_window(\"2015-04-01\", \"2016-03-31\"),\n       \"Q4 2018\": spy_window(\"2018-09-01\", \"2018-12-31\"),\n       \"2020 Covid crash\": spy_window(\"2020-01-01\", \"2020-04-30\"),\n       \"2022 rate shock\": spy_window(\"2022-01-01\", \"2022-12-31\"),\n       \"2026, since the high-yield low\": (pd.Timestamp(\"2026-08-28\"), END)}\n# episodes\neps = EPI\nep_rows = []\nfor k, (a, b_) in eps.items():\n    a, b_ = pd.Timestamp(a), pd.Timestamp(b_)\n    if B.loc[:a].shape[0] < 150: continue           # pre-window beta needs at least 150 days (2011 has ~210)\n    r = B.loc[(B.index > a) & (B.index <= b_)]\n    tot = (1 + r).prod() - 1\n    # pre-window betas (252 days) of each basket to SPY, then hedge\n    pre = B.loc[:a].iloc[-252:]\n    bet = {q: float(np.cov(pre[q], pre.SPY)[0, 1] / pre.SPY.var()) for q in (\"Q1\", \"Q5\")}\n    hedged = {q: float((1 + (r[q] - bet[q] * r.SPY)).prod() - 1) for q in (\"Q1\", \"Q5\")}\n    ba0, ba1 = baa.loc[:a].iloc[-1], baa.loc[:b_].iloc[-1]\n    ep_rows.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"weakest_pct\": round(float(tot.Q1 * 100), 1),\n                    \"strongest_pct\": round(float(tot.Q5 * 100), 1), \"spy_pct\": round(float(tot.SPY * 100), 1),\n                    \"beta_weakest\": round(bet[\"Q1\"], 2), \"beta_strongest\": round(bet[\"Q5\"], 2),\n                    \"hedged_weakest_pct\": round(hedged[\"Q1\"] * 100, 1), \"hedged_strongest_pct\": round(hedged[\"Q5\"] * 100, 1),\n                    \"baa10y_change_bp\": round(float((ba1 - ba0) * 100)),\n                    \"hy_oas_change_bp\": round(float((hy.loc[:b_].iloc[-1] - hy.loc[:a].iloc[-1]) * 100)) if a >= hy.index[0] else None,\n                    \"ccc_oas_change_bp\": round(float((ccc.loc[:b_].iloc[-1] - ccc.loc[:a].iloc[-1]) * 100)) if a >= ccc.index[0] else None,\n                    \"pre_window_days\": int(len(pre))})\nsave(\"episodes\", ep_rows, \"Cumulative basket returns over named stress windows; hedged = daily basket return minus pre-window 252-day beta x SPY, compounded. Same rule-based windows as episode_hedges.\")\n\neh = []\nfor k, (a, b_) in EPI.items():\n    seg = D.loc[(D.index > a) & (D.index <= b_)].dropna(subset=[\"LS\"])\n    n = len(seg)\n    for hname, (cols, win) in [(\"Unhedged\", ([], 0))] + list(HEDGES.items()):\n        if cols:\n            b, used = betas_at(a, cols, win)\n            if b is None: continue\n            h = seg.LS - seg[cols].fillna(0).values @ b\n        else:\n            b, used, h = [], 0, seg.LS\n        path = h.cumsum() * 100\n        sd = h.std(ddof=1) * np.sqrt(n) * 100\n        eh.append({\"episode\": k, \"start\": str(a.date()), \"end\": str(b_.date()), \"days\": int(n), \"hedge\": hname,\n                   \"betas\": [round(float(x), 2) for x in b], \"beta_days\": int(used),\n                   \"gap_pts\": round(float(path.iloc[-1]), 1), \"ci_low\": round(float(path.iloc[-1] - 1.96 * sd), 1),\n                   \"ci_high\": round(float(path.iloc[-1] + 1.96 * sd), 1),\n                   \"path_min_pts\": round(float(path.min()), 1), \"path_min_date\": str(path.idxmin().date()),\n                   \"path_max_pts\": round(float(path.max()), 1), \"path_max_date\": str(path.idxmax().date())})\nsave(\"episode_hedges\", eh, \"Cumulative weak-minus-strong gap over each episode = sum of daily (Q1 - Q5) returns, in percentage points, before and after \"\n     \"subtracting beta x benchmark; betas estimated on the days before the episode starts (fewer than the window when the sample is shorter: \"\n     \"2011 has about 210 days). CI = +/-1.96 x daily SD x sqrt(days), treating days as independent. Path min/max = the extremes of the running sum. \"\n     \"Episode windows: S&P 500 (SPY) closing peak to the following trough within each named period, found by rule; 2026 starts at the ICE HY OAS low.\")\n\n# weekly hedged gap with rolling ex-ante betas, by regime\nroll = {}\nfor hname, (cols, win) in HEDGES.items():\n    out = pd.Series(np.nan, index=D.index)\n    # re-estimate at each month start, apply through the month (ex ante)\n    for m0, idxs in D.groupby(D.index.to_period(\"M\")).groups.items():\n        t = idxs[0]\n        b, _ = betas_at(t, cols, win)\n        if b is None: continue\n        seg = D.loc[idxs]\n        out.loc[idxs] = seg.LS - seg[cols].fillna(0).values @ b\n    wk = (1 + out).groupby(out.index.to_period(\"W-FRI\")).prod(min_count=1) - 1\n    wk.index = wk.index.to_timestamp(how=\"end\").normalize()\n    roll[hname] = wk.reindex(W.index)\nrh = []\nfor hname, s_ in roll.items():\n    for g in ORDER:\n        m, l, h, n = ci(s_[W.regime == g])\n        rh.append({\"hedge\": hname, \"regime\": g, \"avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n})\n    a_, b2 = s_[W.regime == \"Widening\"].dropna(), s_[W.regime == \"Tightening\"].dropna()\n    d_ = a_.mean() - b2.mean(); se_ = np.sqrt(a_.var() / len(a_) + b2.var() / len(b2))\n    rh.append({\"hedge\": hname, \"regime\": \"Widening minus Tightening\", \"avg_weekly_pct\": round(float(d_ * 100), 3), \"t\": round(float(d_ / se_), 2)})\nm, l, h, n = ci(W.LS); rh.append({\"hedge\": \"Unhedged\", \"regime\": \"All weeks\", \"avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n})\nfor g in ORDER:\n    m, l, h, n = ci(W.LS[W.regime == g]); rh.append({\"hedge\": \"Unhedged\", \"regime\": g, \"avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n})\nsave(\"regime_hedged\", rh, \"Weekly weak-minus-strong return after hedging with betas re-estimated at each month start on the prior 252 or 504 days (ex ante), by Baa-Treasury regime; 95% CI.\")\nprint(pd.DataFrame(eh).to_string()); print(pd.DataFrame(rh).to_string())\n\n# recent overlay with ICE OAS, pilot definitions\nS = pd.DataFrame({\"hy\": wk_level(hy), \"ig\": wk_level(ig), \"ccc\": wk_level(ccc)}).diff() * 100\nJ = W.join(S, how=\"inner\").dropna(subset=[\"hy\", \"ig\", \"ccc\"])\ndef pilot_regime(r):\n    if r.hy >= 10 and r.ig >= 3: return \"Broad widening\"\n    if r.ccc >= 20 and r.ig < 3: return \"Narrow widening\"\n    if r.hy <= -10: return \"Tightening\"\n    return \"Quiet\"\nJ[\"pr\"] = J.apply(pilot_regime, axis=1)\nrec = []\nfor g in [\"Tightening\", \"Quiet\", \"Narrow widening\", \"Broad widening\"]:\n    x = J[J.pr == g]\n    for q in [\"Q1\", \"Q5\", \"weak\"]:\n        m, l, h, n = ci(x[q]); rec.append({\"regime\": g, \"series\": {\"weak\": \"Weak minus strong, beta and size neutral\"}.get(q, LAB.get(q)), \"avg_weekly_pct\": m, \"ci_low\": l, \"ci_high\": h, \"weeks\": n})\nsave(\"recent_overlay\", {\"rows\": rec, \"first_week\": str(J.index[0].date()), \"last_week\": str(J.index[-1].date())},\n     \"Dec 2023 - Dec 2026 weeks with ICE BofA OAS (FRED), pilot regime definitions, long-window universe.\")\n\n# robustness: large vs rest\nsub = []\nfor lab, sel in [(\"Largest 500 by dollar volume\", lambda U: U.top500), (\"Rest of universe\", lambda U: ~U.top500)]:\n    parts = []\n    for U in members:\n        U2 = U[sel(U)].copy()\n        if len(U2) < 100: continue\n        U2[\"q2\"] = pd.qcut(U2.coverage.rank(method=\"first\"), 5, labels=Q).astype(str)\n        r = ret.loc[(ret.index > U2.start.iloc[0]) & (ret.index <= U2.stop.iloc[0])]\n        parts.append(pd.DataFrame({q: r[U2.index[U2.q2 == q]].mean(axis=1) for q in (\"Q1\", \"Q5\")}))\n    bb = pd.concat(parts); ww = (1 + bb).groupby(bb.index.to_period(\"W-FRI\")).prod() - 1\n    ww.index = ww.index.to_timestamp(how=\"end\").normalize(); ww = ww.join(W[[\"regime\", \"SPY\", \"dBAA\"]], how=\"inner\")\n    ls = ww.Q1 - ww.Q5\n    b, se = nw_ols(ls * 100, [ww.SPY * 100, ww.dBAA / 10])\n    sub.append({\"universe\": lab, **{f\"LS_{g.lower()}_pct\": ci(ls[ww.regime == g])[0] for g in ORDER},\n                \"LS_per_10bp_after_mkt\": round(b[2], 3), \"t\": round(b[2] / se[2], 2)})\nsave(\"size_split\", sub, \"Weakest-minus-strongest fifth re-sorted inside each size group; regime averages and BAA10Y slope after SPY.\")\nsave(\"universe_summary\", {\"unique_stocks\": int(M.index.nunique()), \"unique_delisted_files\": int(sum(\"-\" in x for x in M.index.unique())),\n                          \"stock_years\": int(len(M)), \"died_in_holding_year_pct\": round(float(M.died.mean() * 100), 1),\n                          \"q1_lossmaking_pct\": round(float((M.ebit[M.q == \"Q1\"] < 0).mean() * 100), 1),\n                          \"q1_beta_mean\": round(float(M.beta[M.q == \"Q1\"].mean()), 2), \"q5_beta_mean\": round(float(M.beta[M.q == \"Q5\"].mean()), 2)},\n     \"Pooled across all yearly rebalances.\")\nsave(\"universe_diagnostics\", diag, \"Per-rebalance universe size and fifth characteristics.\")\n\nprint(pd.DataFrame(reg_rows).pivot(index=\"series\", columns=\"regime\", values=\"avg_weekly_pct\")[ORDER].to_string())\nprint(json.dumps(dif)); print(json.dumps(ts, indent=0)); print(pd.DataFrame(ep_rows).to_string()); print(pd.DataFrame(sub).to_string())\nprint(pd.DataFrame(rec).pivot(index=\"series\", columns=\"regime\", values=\"avg_weekly_pct\").to_string())\nprint(\"thresholds\", lo, hi, \"weeks\", len(W))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "Cumulative weekly beta-and-size-neutral weak-minus-strong return (Fama-MacBeth weak coefficient) and raw weakest-minus-strongest fifth, with BAA10Y."
+  }
+ ]
+}

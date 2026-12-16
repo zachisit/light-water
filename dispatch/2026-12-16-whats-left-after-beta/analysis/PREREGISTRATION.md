@@ -22,7 +22,9 @@ controlling for market beta and size?
   rebalance date and ended no more than 15 months before it (SEC XBRL companyfacts, `filed` date = point in time).
 - EBIT = OperatingIncomeLoss; if absent, pre-tax income from continuing operations + interest expense.
 - Interest expense: first available of InterestExpense, InterestAndDebtExpense, InterestExpenseNonoperating,
-  InterestExpenseDebt. Reported as zero: coverage set to the maximum (strongest). Not reported at all: excluded.
+  InterestExpenseDebt. Zero or not reported: excluded (coverage is undefined, and zero reported interest is not
+  proof of no debt). *Amended 2026-12-16, still before any long-window return was computed, after the pilot review
+  found zero-interest names with debt; the first draft set them to strongest.*
 - Fifths by coverage at each rebalance. Q1 = weakest, Q5 = strongest.
 
 ## Returns
@@ -58,3 +60,17 @@ controlling for market beta and size?
 - Daily returns clipped at +/-40% (pilot convention).
 - Coverage sort restricted to profitable firms (EBIT > 0), so "weak" means indebted rather than loss-making.
 - Same split inside the largest 500 and the rest of the universe.
+
+## Amendment 2 (16 Dec 2026, after the main results above had been seen)
+The article's framing was revised the same day (light-water issue #15): the beta test decides the thesis and the
+title. Added, after seeing the results of the tests above, so these are not blind:
+- Episode gaps before and after hedging the weak-minus-strong portfolio's own beta to SPY, IWM, and SPY + IWM, with
+  betas estimated on the 252 or 504 trading days before each episode, 95% intervals and the full path (running
+  minimum and maximum), not one end date.
+- Episode windows by rule: the S&P 500 (SPY) closing peak to the following trough within 2011, 2015-16, Q4 2018,
+  early 2020 and 2022; 2026 runs from the ICE HY spread low on 28 Aug 2026 to the last bar.
+- Weekly weak-minus-strong gap by regime after the same hedges, with betas re-estimated each month on prior data.
+- A high-yield proxy, HYG minus IEF weekly return, alongside BAA10Y.
+Title rule (fixed by the brief before these were run): "Junk Is a Bet on the Market, Not on Spreads" if the
+beta-adjusted gap disappears across episodes; "What's Left After Beta" if a gap remains; "Junk Is a Bet on Spreads"
+only if it holds up in several episodes.
