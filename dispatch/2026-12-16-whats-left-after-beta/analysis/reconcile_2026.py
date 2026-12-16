@@ -121,7 +121,7 @@ specs = [("0. This study: fifths as held (June 2025, then June 2026)", (pd.conca
          ("2. Row 1, daily returns clipped at +/-40%", (U26, True), None),
          ("3. Row 1, only tickers on today's S&P 500 + Russell 2000 lists", (universe(R26, True), False), None),
          ("4. Row 1, accounts filed before 15 Dec 2023 (same June 2026 screen)", (universe(pd.Timestamp("2023-12-15"), False, screen=R26), False), None),
-         ("5. Row 4, June 2023 price and liquidity screen (full Dec 2023 setup)", (universe(pd.Timestamp("2023-12-15"), False), False), None),
+         ("5. Row 4, June 2023 eligibility screen: history, price and liquidity (full Dec 2023 setup)", (universe(pd.Timestamp("2023-12-15"), False), False), None),
          ("6. Row 5, today's lists only", (universe(pd.Timestamp("2023-12-15"), True), False), None),
          ("7. Row 6, clipped (closest to the pilot)", (universe(pd.Timestamp("2023-12-15"), True), True), None)]
 rows = []
