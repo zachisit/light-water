@@ -1,7 +1,8 @@
-# Junk Is a Bet on Spreads: analysis
+# What's Left After Beta: analysis
 
 Every number in `../index.html` comes from a JSON file in `out/`; each file embeds the code that wrote it.
-The thresholds and tests were fixed in `PREREGISTRATION.md` (committed before any long-window return was run).
+The thresholds and tests were fixed in `PREREGISTRATION.md` (committed before any long-window return was run); its
+amendments list what was added or corrected afterwards.
 
 Run in order (Python 3, pandas, numpy, pyarrow, matplotlib). Intermediate data go to `$JUNK_WORK`
 (default: a scratch directory) and are not committed.
@@ -9,10 +10,12 @@ Run in order (Python 3, pandas, numpy, pyarrow, matplotlib). Intermediate data g
 | Step | Script | What it does |
 |---|---|---|
 | 1 | `map_cik.py` | Links each Norgate price file (listed and delisted) that traded since mid-2009 to its SEC filer (CIK) and SIC code through Polygon's ticker-as-of-date reference endpoint. |
-| 2 | `build_fundamentals.py` | Reads SEC XBRL `companyfacts.zip` and keeps annual 10-K EBIT and interest expense with the date each value was first filed. |
-| 3 | `build_panel.py` | Daily total-return closes and dollar volume from the Norgate Parquet corpus (july-backtester `parquet_data/data`). |
+| 2 | `build_fundamentals.py` | Reads SEC XBRL `companyfacts.zip` and keeps annual 10-K EBIT and interest expense with each filing's date. |
+| 3 | `build_panel.py` | Daily total-return closes from the Norgate Parquet corpus (july-backtester `parquet_data/data`; Norgate to 22 Apr 2026, Polygon daily updates after). |
+| 3b | `fetch_raw.py` | Unadjusted (as-traded) closes and dollar volume at each June rebalance, for the $1 floor and liquidity rank. |
 | 4 | FRED | `curl -o $JUNK_WORK/fred/<ID>.csv "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>"` for BAA10Y, BAMLH0A0HYM2, BAMLH0A3HYC, BAMLC0A0CM. |
-| 5 | `analyze.py` | Main run. `--profitable`, `--clip`, `--from2012` write the pre-registered robustness runs (suffix on each JSON). |
+| 5 | `analyze.py` | Main run. `--profitable` and `--clip` are pre-registered robustness runs; `--from2012` and `--delist30` are extra sensitivity checks (suffix on each JSON). |
+| 5b | `reconcile_2026.py` | Why the 2026 hedged gap differs from the pilot: one ingredient changed at a time (`out/reconcile_2026.json`). |
 | 6 | `mapping_coverage.py` | How many delistings could be linked to a filer. |
 | 7 | `charts.py` | The three figures and `og-preview.png`. |
 

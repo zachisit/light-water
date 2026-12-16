@@ -74,3 +74,20 @@ title. Added, after seeing the results of the tests above, so these are not blin
 Title rule (fixed by the brief before these were run): "Junk Is a Bet on the Market, Not on Spreads" if the
 beta-adjusted gap disappears across episodes; "What's Left After Beta" if a gap remains; "Junk Is a Bet on Spreads"
 only if it holds up in several episodes.
+
+## Amendment 3 (16 Dec 2026, corrections after an adversarial review; all results rerun)
+These fix implementation errors and departures from the text above. None changes a threshold or a test:
+- Eligibility. The $1 floor and the dollar-volume rank now use prices as traded (Polygon/Massive unadjusted daily
+  bars, re-fetched under earlier tickers after renames). The first run used back-adjusted closes, which overstate
+  past prices of stocks that later reverse-split. Where no unadjusted history matches the security (10% of the
+  liquid set in 2010, under 1% from 2023), the adjusted close with later splits undone is used instead (`fetch_raw.py`).
+- Filing date. "Filed on or before the rebalance date" is now strictly before it, so a 10-K filed on rebalance day is
+  not used. EBIT and interest come from the first filing for the latest fiscal year that reports both. The first run
+  took the latest filing, contrary to the article.
+- Stock betas (test 3) are matched-date OLS. The first run divided by full-window SPY variance even when a stock had
+  fewer observations.
+- Weekly cross-sections (test 3) skip weeks that straddle a June rebalance.
+- Confidence intervals for tests 1 and 3 and the hedged regime table: Newey-West, 4 lags, on the full weekly series
+  (instead of mean +/- 1.96 iid SE). Before/after-hedge comparisons use identical weeks.
+- Regime thresholds are fixed on the full Jul 2010 to Dec 2026 window for every run, including the 2012-start check.
+- The 2012-start run and a -30% delisting-return run are extra sensitivity checks, not pre-registered.
