@@ -42,7 +42,7 @@ p = pd.DataFrame(idxp["rows"]).assign(date=lambda d: pd.to_datetime(d.date)).set
 
 def chart1(path, w, h, dpi, og=False):
     fig = plt.figure(figsize=(w, h), dpi=dpi)
-    ax = fig.add_axes([0.065, 0.12, 0.70, 0.62] if not og else [0.065, 0.12, 0.70, 0.60])
+    ax = fig.add_axes([0.065, 0.12, 0.70, 0.62] if not og else [0.06, 0.12, 0.91, 0.56])
     for s0, s1 in stress_spans(idx["stress_weeks"]):
         ax.axvspan(s0, s1, color=SHADE, lw=0, zorder=0)
     series = [(a.strongest, BLUE, "Strongest fifth,\nall firms", idx["cagr"]["Q5"]),
@@ -56,7 +56,16 @@ def chart1(path, w, h, dpi, og=False):
     ax.set_ylim(70, 1300)
     ax.xaxis.set_major_locator(mdates.YearLocator(2)); ax.xaxis.set_major_formatter(mdates.DateFormatter("'%y"))
     ends = sorted([(s.iloc[-1], c, lab, cg) for s, c, lab, cg in series], key=lambda x: x[0])
-    ypos = [ends[0][0] * 0.80]
+    if og:   # social card: one-line legend above the plot instead of end labels, so nothing collides or runs off
+        short = {BLUE: "Strongest, all firms", TEAL: "Weakest, profitable firms", ORANGE: "Weakest, all firms"}
+        x0 = 0.06
+        for v, c, lab, cg in sorted(ends, key=lambda x: -x[0]):
+            fig.add_artist(plt.Line2D([x0, x0 + 0.028], [0.765, 0.765], color=c, lw=3, transform=fig.transFigure))
+            t = fig.text(x0 + 0.036, 0.765, f"{short[c]}  {cg:.1f}%/yr", fontsize=9.5, color=INK, va="center")
+            x0 = fig.transFigure.inverted().transform(t.get_window_extent(fig.canvas.get_renderer()))[1][0] + 0.035
+        ax.set_xlim(a.index[0], a.index[-1] + pd.Timedelta(days=10))
+        ends = []
+    ypos = [ends[0][0] * 0.80] if ends else []
     for e in ends[1:]: ypos.append(max(e[0], ypos[-1] * 1.55))
     for (v, c, lab, cg), y in zip(ends, ypos):
         ax.text(a.index[-1] + pd.Timedelta(days=60), y, f"{lab}\n{cg:.1f}% a year", fontsize=7.8 if not og else 9, color=INK, va="center")
@@ -66,8 +75,8 @@ def chart1(path, w, h, dpi, og=False):
     s1 = ("Growth of 100, July 2010 to December 2026, log scale. US stocks ranked each June by interest coverage (EBIT / |interest|)\n"
           "from 10-K data filed before then. Equal-weight, total return, delisted names included. Weekly closes, 2 Jul 2010 to 14 Dec 2026.\nShaded: credit-spread stress (Baa-Treasury spread 0.5 points or more above its 1-year low).")
     if og:
-        t1 = "What's Left After Beta"
-        s1 = "Growth of 100, 2010-2026: weakest vs strongest fifth of US stocks by interest coverage. Shaded: credit-spread stress."
+        t1 = "What's Left After Beta? Weak Balance Sheets When Credit Spreads Widen"
+        s1 = "Growth of 100, July 2010 to December 2026, log scale: US stocks ranked each June by interest coverage. Shaded: credit-spread stress."
     frame(fig, t1, s1, "Data: Norgate (listed and delisted; Massive after 22 Apr 2026), SEC XBRL filings, FRED. Light Water Capital analysis.")
     fig.savefig(path, facecolor="white"); plt.close(fig)
 
