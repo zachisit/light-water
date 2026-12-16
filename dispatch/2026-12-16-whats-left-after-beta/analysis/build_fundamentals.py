@@ -7,8 +7,8 @@ map_cik.py linked to a Norgate price file, keeps annual 10-K facts with their `f
 import json, os, zipfile
 import pandas as pd
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
-ZIP = os.environ.get("COMPANYFACTS_ZIP", "/private/tmp/claude-501/s/858678149708/scratchpad/sec/companyfacts.zip")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
+ZIP = os.environ.get("COMPANYFACTS_ZIP", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta/sec/companyfacts.zip"))
 IE_TAGS = ["InterestExpense", "InterestAndDebtExpense", "InterestExpenseNonoperating", "InterestExpenseDebt"]
 OI_TAG = "OperatingIncomeLoss"
 PRETAX_TAGS = ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",

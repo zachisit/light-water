@@ -17,7 +17,7 @@ Flags: --profitable, --clip, --from2012, --delist30 (each delisted exit takes an
 import json, os, sys
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 JB = "/Users/zach/Desktop/github/july-backtester"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = f"{HERE}/out"; os.makedirs(OUT, exist_ok=True)

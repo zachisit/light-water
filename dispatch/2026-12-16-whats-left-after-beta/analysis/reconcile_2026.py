@@ -18,7 +18,7 @@ gap is shown both ways. Output: out/reconcile_2026.json
 import json, os
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 JB = "/Users/zach/Desktop/github/july-backtester"
 A, Z = pd.Timestamp("2026-08-28"), pd.Timestamp("2026-12-14")

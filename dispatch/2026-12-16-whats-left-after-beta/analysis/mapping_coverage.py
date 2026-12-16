@@ -1,6 +1,6 @@
 """How many Norgate delistings since mid-2009 could be linked to an SEC filer (CIK)? Output: out/mapping_coverage.json"""
 import json, os, collections
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 r = json.load(open(f"{WORK}/cikmap.json"))
 tot, hit, cs = collections.Counter(), collections.Counter(), collections.Counter()

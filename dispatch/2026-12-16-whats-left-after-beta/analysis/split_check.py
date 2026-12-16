@@ -9,7 +9,7 @@ the ratio. Output: $WORK/unadjusted_splits.parquet and out/unadjusted_splits.jso
 import json, os, time, urllib.request, urllib.error, concurrent.futures as cf
 import numpy as np, pandas as pd
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = [l.split("=", 1)[1].strip().strip("\"'") for l in open("/Users/zach/Desktop/github/july-backtester/.env") if l.startswith("POLYGON_API_KEY=")][0]
 close = pd.read_parquet(f"{WORK}/close.parquet")

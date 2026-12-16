@@ -5,7 +5,9 @@ The thresholds and tests were fixed in `PREREGISTRATION.md` (committed before an
 amendments list what was added or corrected afterwards.
 
 Run in order (Python 3, pandas, numpy, pyarrow, matplotlib). Intermediate data go to `$JUNK_WORK`
-(default: a scratch directory) and are not committed.
+(default: `~/Desktop/github/light-water-research-data/whats-left-after-beta`, outside this repo, about 1.6 GB
+with the SEC zip) and are not committed. That folder holds the exact inputs behind the published numbers; if it is
+lost, steps 1-4 below rebuild it (Polygon/Massive and SEC calls, no paid vendors beyond the existing subscription).
 
 | Step | Script | What it does |
 |---|---|---|

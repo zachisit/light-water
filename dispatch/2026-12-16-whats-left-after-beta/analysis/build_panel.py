@@ -6,7 +6,7 @@ Output: $WORK/close.parquet, $WORK/dvol.parquet (wide: date x symbol)
 import json, os, concurrent.futures as cf
 import pandas as pd, pyarrow.parquet as pq
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 PQ = "/Users/zach/Desktop/github/july-backtester/parquet_data/data"
 START = "2009-01-01"
 cmap = json.load(open(f"{WORK}/cikmap.json"))

@@ -13,7 +13,7 @@ Output: $WORK/raw_screens.parquet (one row per symbol x rebalance)
 import json, os, time, urllib.request, urllib.error, concurrent.futures as cf
 import numpy as np, pandas as pd
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 ENV = "/Users/zach/Desktop/github/july-backtester/.env"
 KEY = [l.split("=", 1)[1].strip().strip("\"'") for l in open(ENV) if l.startswith("POLYGON_API_KEY=")][0]
 close = pd.read_parquet(f"{WORK}/close.parquet").drop(columns="SPY")

@@ -9,7 +9,7 @@ Output: $WORK/cikmap.json
 import json, os, re, time, urllib.request, urllib.error, concurrent.futures as cf
 import pandas as pd, pyarrow.parquet as pq
 
-WORK = os.environ.get("JUNK_WORK", "/private/tmp/claude-501/s/858678149708/scratchpad/junk")
+WORK = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 PQ = "/Users/zach/Desktop/github/july-backtester/parquet_data/data"
 ENV = "/Users/zach/Desktop/github/july-backtester/.env"
 KEY = [l.split("=", 1)[1].strip().strip("\"'") for l in open(ENV) if l.startswith("POLYGON_API_KEY=")][0]
