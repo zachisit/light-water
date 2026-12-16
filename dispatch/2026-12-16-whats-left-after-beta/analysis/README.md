@@ -12,7 +12,8 @@ Run in order (Python 3, pandas, numpy, pyarrow, matplotlib). Intermediate data g
 | 1 | `map_cik.py` | Links each Norgate price file (listed and delisted) that traded since mid-2009 to its SEC filer (CIK) and SIC code through Polygon's ticker-as-of-date reference endpoint. |
 | 2 | `build_fundamentals.py` | Reads SEC XBRL `companyfacts.zip` and keeps annual 10-K EBIT and interest expense with each filing's date. |
 | 3 | `build_panel.py` | Daily total-return closes from the Norgate Parquet corpus (july-backtester `parquet_data/data`; Norgate to 22 Apr 2026, Polygon daily updates after). |
-| 3b | `fetch_raw.py` | Unadjusted (as-traded) closes and dollar volume at each June rebalance, for the $1 floor and liquidity rank. |
+| 3b | `fetch_raw.py` | Unadjusted (as-traded) closes and dollar volume at each June rebalance, for the $1 floor and liquidity rank; renamed tickers re-fetched; otherwise rebuilt by undoing later splits and dividends (validated in `out/raw_fallback_validation.json`). |
+| 3c | `split_check.py` | Splits the price files did not adjust for after the April 2026 seam (`out/unadjusted_splits.json`); `analyze.py` repairs them. |
 | 4 | FRED | `curl -o $JUNK_WORK/fred/<ID>.csv "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>"` for BAA10Y, BAMLH0A0HYM2, BAMLH0A3HYC, BAMLC0A0CM. |
 | 5 | `analyze.py` | Main run. `--profitable` and `--clip` are pre-registered robustness runs; `--from2012` and `--delist30` are extra sensitivity checks (suffix on each JSON). |
 | 5b | `reconcile_2026.py` | Why the 2026 hedged gap differs from the pilot: one ingredient changed at a time (`out/reconcile_2026.json`). |

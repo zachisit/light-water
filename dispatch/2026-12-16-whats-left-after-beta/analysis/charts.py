@@ -68,7 +68,7 @@ def chart1(path, w, h, dpi, og=False):
     if og:
         t1 = "What's Left After Beta"
         s1 = "Growth of 100, 2010-2026: weakest vs strongest fifth of US stocks by interest coverage. Shaded: credit-spread stress."
-    frame(fig, t1, s1, "Data: Norgate (listed and delisted), SEC XBRL filings, FRED. Light Water Capital analysis.")
+    frame(fig, t1, s1, "Data: Norgate (listed and delisted; Massive after 22 Apr 2026), SEC XBRL filings, FRED. Light Water Capital analysis.")
     fig.savefig(path, facecolor="white"); plt.close(fig)
 
 
@@ -102,10 +102,10 @@ for ax, d, c, ttl in [(axes[0], EH, ORANGE, "All firms"), (axes[1], EHP, TEAL, "
 from matplotlib.lines import Line2D
 fig.legend(handles=[Line2D([], [], marker=m, color=MUTED if h == "Unhedged" else INK, ls="none", ms=5, mfc="white" if h == "Unhedged" else INK, label=("Hedged with " + l) if h != "Unhedged" else l)
                     for h, l, m, _ in SHOW], loc="upper left", bbox_to_anchor=(0.015, 0.79), ncol=4, frameon=False, fontsize=7.8, handletextpad=0.3)
-frame(fig, "After hedging, the episode gaps shrink for all firms but not for profitable ones",
+frame(fig, "Hedging shrinks most all-firm episode gaps, not profitable ones",
       "Weakest minus strongest fifth over each episode (sum of daily gaps), before and after hedging the gap's own beta over the\n"
       "prior year. Episodes: S&P 500 peak to trough by rule, picked after seeing the data; 2026 from the high-yield spread low.\nLines: 95% intervals (Newey-West; beta estimation error not included).",
-      "2-year betas give similar results (see table). Data: Norgate (listed and delisted), SEC XBRL filings, FRED. Light Water Capital analysis.")
+      "2-year betas in the table. Data: Norgate (Massive after 22 Apr 2026), SEC XBRL filings, FRED. Light Water Capital analysis.")
 fig.savefig(f"{POST}/fig-episodes.png", facecolor="white"); plt.close(fig)
 
 # ---------------------------------------------------------------- chart 3: hedged gap by regime
@@ -128,9 +128,9 @@ axes[0].set_ylabel("Weak minus strong, % a week")
 fig.legend(handles=[Patch(color=GREY, label="Before hedging"), Patch(color=ORANGE, label="After hedging, all firms"), Patch(color=TEAL, label="After hedging, profitable firms")],
            loc="upper left", bbox_to_anchor=(0.015, 0.815), ncol=3, frameon=False, fontsize=7.8, handlelength=1, handleheight=1)
 th = J("regime_returns")["thresholds_bp"]
-frame(fig, "Hedge the market and the gap shrinks, except in profitable firms",
+frame(fig, "Hedging cuts the widening-week gap more for all firms",
       f"Weekly weakest-minus-strongest return by the week's Baa-Treasury spread change (Widening: top 10%, +{th['widening_at_or_above']:.1f}bp or more;\n"
       f"Tightening: bottom 10%, {th['tightening_at_or_below']:.1f}bp or less; rule set in advance). Hedge: SPY and IWM betas, re-estimated monthly on the prior year.",
-      f"{J('regime_hedged')['first_week'][:4]}-2026, same weeks before and after hedging. Lines: 95% intervals (Newey-West). Data: Norgate, SEC XBRL, FRED BAA10Y.")
+      f"{J('regime_hedged')['first_week'][:4]}-2026, same weeks before and after hedging. Lines: 95% intervals (Newey-West). Data: Norgate/Massive, SEC XBRL, FRED BAA10Y.")
 fig.savefig(f"{POST}/fig-regimes.png", facecolor="white"); plt.close(fig)
 print("charts written")

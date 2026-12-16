@@ -1,13 +1,19 @@
 """Reconcile the 28 Aug - 14 Dec 2026 weak-minus-strong gap with the 3-year pilot (which found ~0 after a 1-year SPY hedge).
 
-Starting from this study's setup, change one ingredient at a time toward the pilot's:
-  universe   all liquid listed+delisted names  ->  only tickers on today's S&P 500 + Russell 2000 lists
-  sort       June 2026 rebalance (10-Ks filed by 30 Jun 2026)  ->  one sort on 15 Dec 2023 (10-Ks filed by then), held
-  clipping   none  ->  daily returns clipped at +/-40%
-  hedge      the gap's own SPY+IWM betas, sum of daily gaps  vs  each fifth's own SPY beta, compounded (the pilot's method)
-Both hedges, and the unhedged gap, are reported for every row. Betas: the 252 trading days to 28 Aug 2026.
-The pilot's own daily baskets (pilot_reference/daily_baskets.csv, Polygon price-only closes, 90-day fiscal-lag sort)
-are run through the same arithmetic as a last row. Output: out/reconcile_2026.json
+Each row changes one ingredient relative to the row it names:
+  0  this study exactly: fifths as held (June 2025 fifths before 30 Jun 2026, June 2026 fifths after), so the betas are
+     estimated on the portfolio as it was actually held
+  1  June 2026 fifths applied to the whole beta window (fixed membership, as the pilot did)
+  2  row 1 + daily returns clipped at +/-40%
+  3  row 1 restricted to tickers on today's S&P 500 + Russell 2000 lists (re-sorted within them)
+  4  row 1 with accounts as of 15 Dec 2023 (10-Ks filed before then), same June 2026 price/liquidity screen
+  5  row 4 with the June 2023 price/liquidity screen instead (the full Dec 2023 setup)
+  6  row 5 restricted to today's lists
+  7  row 6 + clipping (closest to the pilot)
+  8  the pilot's own daily baskets (pilot_reference/daily_baskets.csv: Polygon price-only closes, its own fundamentals)
+Hedges (betas on the 252 trading days before 28 Aug 2026): the gap's own SPY + IWM betas and its own SPY beta, both as
+sums of daily hedged gaps; and the pilot's method, each fifth hedged with its own SPY beta and compounded. The unhedged
+gap is shown both ways. Output: out/reconcile_2026.json
 """
 import json, os
 import numpy as np, pandas as pd, pyarrow.parquet as pq
@@ -24,7 +30,11 @@ cmap = json.load(open(f"{WORK}/cikmap.json"))
 fund = pd.read_parquet(f"{WORK}/fundamentals.parquet").sort_values(["cik", "end", "filed"])
 fund_by = {c: g for c, g in fund.groupby("cik")}
 raw = close.pct_change(fill_method=None)
-raw = raw.mask(raw > 3.0)
+# repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio
+for _, u in pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= '2026-04-22'").iterrows():   # Norgate data before the seam is adjusted
+    if u.sym in raw.columns and u.date in raw.index and pd.notna(raw.loc[u.date, u.sym]):
+        raw.loc[u.date, u.sym] = (1 + raw.loc[u.date, u.sym]) / u.ratio - 1
+raw = raw.mask(raw.gt(3.0) & ((1 + raw) * (1 + raw.shift(-1))).le(1.5))   # same spike rule as analyze.py
 spy = raw.pop("SPY"); close = close.drop(columns="SPY")
 
 
@@ -54,11 +64,11 @@ def coverage(c, R):
     return None
 
 
-def universe(R, only_lists):
-    """Fundamentals as of R. Price and liquidity screen from the latest June rebalance on or before R, using prices as
-    traded (fetch_raw.py writes screens only at June rebalances; for the Dec 2023 sort that is 30 Jun 2023)."""
+def universe(R, only_lists, screen=None):
+    """Fundamentals as of R. Price and liquidity screen (prices as traded) from the June rebalance `screen`, default the
+    latest June rebalance on or before R (fetch_raw.py writes screens only at June rebalances)."""
     R = close.index[close.index <= R][-1]
-    S = scr[scr.R <= R].R.max()
+    S = scr[scr.R <= (pd.Timestamp(screen) if screen else R)].R.max()
     win = close.loc[:S].iloc[-252:]
     x = scr[scr.R == S].set_index("sym")
     valid = x.raw_close.notna() & x.raw_dvol.notna() & (x.ratio_cv <= 0.02)
@@ -79,45 +89,50 @@ def universe(R, only_lists):
 
 
 def measure(Q1, Q5, m_spy, m_iwm):
-    """Q1, Q5: daily basket returns covering the beta window and the episode."""
-    d = pd.concat([Q1, Q5, m_spy, m_iwm], axis=1, keys=["Q1", "Q5", "SPY", "IWM"]).dropna()
-    pre = d.loc[:A].iloc[-252:]; post = d.loc[(d.index > A) & (d.index <= Z)]
+    d = pd.concat([Q1, Q5, m_spy, m_iwm], axis=1, keys=["Q1", "Q5", "SPY", "IWM"]).sort_index().dropna()
+    pre = d[d.index < A].iloc[-252:]; post = d[(d.index > A) & (d.index <= Z)]
     ls_pre, ls = pre.Q1 - pre.Q5, post.Q1 - post.Q5
-    X = np.column_stack([np.ones(len(pre)), pre.SPY, pre.IWM]); b = np.linalg.lstsq(X, ls_pre.values, rcond=None)[0][1:]
-    own = (ls - post[["SPY", "IWM"]].values @ b).sum() * 100
+    X = np.column_stack([np.ones(len(pre)), pre.SPY, pre.IWM]); b2 = np.linalg.lstsq(X, ls_pre.values, rcond=None)[0][1:]
+    b1 = float(np.polyfit(pre.SPY, ls_pre, 1)[0])
     bq = {q: float(np.polyfit(pre.SPY, pre[q], 1)[0]) for q in ("Q1", "Q5")}
     hq = {q: ((1 + post[q] - bq[q] * post.SPY).prod() - 1) * 100 for q in ("Q1", "Q5")}
     tot = {q: ((1 + post[q]).prod() - 1) * 100 for q in ("Q1", "Q5")}
-    return {"weakest_pct": round(tot["Q1"], 1), "strongest_pct": round(tot["Q5"], 1), "gap_unhedged_pts": round(tot["Q1"] - tot["Q5"], 1),
-            "gap_own_spy_iwm_betas_sum_pts": round(float(own), 1), "own_betas": [round(float(x), 2) for x in b],
+    return {"weakest_pct": round(tot["Q1"], 1), "strongest_pct": round(tot["Q5"], 1),
+            "gap_unhedged_compounded_pts": round(tot["Q1"] - tot["Q5"], 1), "gap_unhedged_sum_pts": round(float(ls.sum() * 100), 1),
+            "gap_own_spy_iwm_sum_pts": round(float((ls - post[["SPY", "IWM"]].values @ b2).sum() * 100), 1), "own_spy_iwm_betas": [round(float(x), 2) for x in b2],
+            "gap_own_spy_sum_pts": round(float((ls - b1 * post.SPY).sum() * 100), 1), "own_spy_beta": round(b1, 2),
             "beta_weakest_spy": round(bq["Q1"], 2), "beta_strongest_spy": round(bq["Q5"], 2),
-            "hedged_weakest_pct": round(hq["Q1"], 1), "hedged_strongest_pct": round(hq["Q5"], 1),
-            "gap_per_fifth_spy_beta_pts": round(hq["Q1"] - hq["Q5"], 1), "days": int(len(post))}
+            "gap_per_fifth_spy_compounded_pts": round(hq["Q1"] - hq["Q5"], 1), "days": int(len(post)), "beta_days": int(len(pre))}
 
 
-def baskets(U, clip):
+def baskets(U, clip, lo=None, hi=None):
     r = raw.clip(-0.4, 0.4) if clip else raw
-    r = r.loc[(r.index > A - pd.Timedelta(days=400)) & (r.index <= Z)]
+    r = r.loc[(r.index > (lo or A - pd.Timedelta(days=400))) & (r.index <= (hi or Z))]
     return r[U.index[U.q == "Q1"]].mean(axis=1), r[U.index[U.q == "Q5"]].mean(axis=1)
 
 
+R25, R26 = close.index[close.index <= "2025-06-30"][-1], close.index[close.index <= "2026-06-30"][-1]
+U25, U26 = universe(R25, False), universe(R26, False)
+a1, a5 = baskets(U25, False, hi=R26); b1_, b5 = baskets(U26, False, lo=R26)
+specs = [("0. This study: fifths as held (June 2025, then June 2026)", (pd.concat([a1, b1_]), pd.concat([a5, b5])), len(U26)),
+         ("1. June 2026 fifths held fixed over the beta window", (U26, False), None),
+         ("2. Row 1, daily returns clipped at +/-40%", (U26, True), None),
+         ("3. Row 1, only tickers on today's S&P 500 + Russell 2000 lists", (universe(R26, True), False), None),
+         ("4. Row 1, accounts filed before 15 Dec 2023 (same June 2026 screen)", (universe(pd.Timestamp("2023-12-15"), False, screen=R26), False), None),
+         ("5. Row 4, June 2023 price and liquidity screen (full Dec 2023 setup)", (universe(pd.Timestamp("2023-12-15"), False), False), None),
+         ("6. Row 5, today's lists only", (universe(pd.Timestamp("2023-12-15"), True), False), None),
+         ("7. Row 6, clipped (closest to the pilot)", (universe(pd.Timestamp("2023-12-15"), True), True), None)]
 rows = []
-specs = [("This study: June 2026 sort, all liquid names, no clip", "2026-06-30", False, False),
-         ("+ clip daily returns at +/-40%", "2026-06-30", False, True),
-         ("June 2026 sort, today's S&P 500 + Russell 2000 lists only", "2026-06-30", True, False),
-         ("Dec 2023 sort (10-Ks filed before 15 Dec 2023; June 2023 liquidity screen), all liquid names", "2023-12-15", False, False),
-         ("Dec 2023 sort, today's lists only", "2023-12-15", True, False),
-         ("Dec 2023 sort, today's lists only, clipped (closest to the pilot)", "2023-12-15", True, True)]
-for lab, R, only, clip in specs:
-    U = universe(pd.Timestamp(R), only)
-    q1, q5 = baskets(U, clip)
-    m = measure(q1, q5, spy, iwm)
-    rows.append({"setup": lab, "names": int(len(U)), "q1_names": int((U.q == "Q1").sum()), **m})
-    print(rows[-1], flush=True)
+for lab, arg, n in specs:
+    if n is None:
+        U, clip = arg; q1, q5 = baskets(U, clip); n = len(U); q1n = int((U.q == "Q1").sum())
+    else:
+        (q1, q5), q1n = arg, int((U26.q == "Q1").sum())
+    rows.append({"setup": lab, "names": int(n), "q1_names": q1n, **measure(q1, q5, spy, iwm)}); print(rows[-1], flush=True)
 P = pd.read_csv(f"{HERE}/pilot_reference/daily_baskets.csv", index_col=0, parse_dates=True)
-m = measure(P.Q1, P.Q5, P.SPY, iwm.reindex(P.index))
-rows.append({"setup": "Pilot's own baskets (Polygon price-only, 90-day fiscal lag sort, clipped; ends 14 Dec here)", "names": None, "q1_names": None, **m})
+rows.append({"setup": "8. Pilot's own baskets (Polygon price-only, its own fundamentals, clipped; ends 14 Dec here)", "names": None, "q1_names": None,
+             **measure(P.Q1, P.Q5, P.SPY, iwm.reindex(P.index))})
 print(rows[-1])
 json.dump({"rows": rows, "meta": [{"label": "reconcile_2026.py", "value": open(os.path.abspath(__file__)).read(), "type": "code", "lang": "python"},
-                                  {"label": "Input", "value": "28 Aug - 14 Dec 2026. Betas on the 252 trading days to 28 Aug 2026. Unhedged and per-fifth gaps compound each fifth; the own-beta gap sums daily Q1-Q5 after the hedge."}]},
+                                  {"label": "Input", "value": "28 Aug - 14 Dec 2026. Betas on the 252 trading days before 28 Aug 2026. Row 0 should reproduce episode_hedges.json (2026, SPY + IWM 1-year)."}]},
           open(f"{HERE}/out/reconcile_2026.json", "w"), indent=1)

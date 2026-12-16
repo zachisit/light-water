@@ -91,3 +91,10 @@ These fix implementation errors and departures from the text above. None changes
   (instead of mean +/- 1.96 iid SE). Before/after-hedge comparisons use identical weeks.
 - Regime thresholds are fixed on the full Jul 2010 to Dec 2026 window for every run, including the 2012-start check.
 - The 2012-start run and a -30% delisting-return run are extra sensitivity checks, not pre-registered.
+
+Round-2 corrections (same day): the rebuilt fallback price now undoes later splits by dividing by the split ratio
+(the first version multiplied) and also undoes cash dividends; it is checked against rows with real unadjusted bars
+(`out/raw_fallback_validation.json`). Reverse splits that the price files did not adjust for after the 22 Apr 2026
+seam are repaired (`split_check.py`). The +300% rule above is narrowed: a gain above +300% is dropped only if the
+next close is back within 1.5x the pre-jump close; no held stock-day met that test. The hedge tests applied to the
+profitable subsample belong to Amendment 2 (added after results), not to the pre-registered robustness list.

@@ -51,8 +51,17 @@ def etf_daily(sym):
 
 baa = fred("BAA10Y"); hy = fred("BAMLH0A0HYM2"); ccc = fred("BAMLH0A3HYC"); ig = fred("BAMLC0A0CM")
 ret = close.pct_change(fill_method=None)
-dropped_300 = ret.gt(3.0)
-ret = ret.mask(dropped_300)                       # >+300% in a day: treated as a data error (audited in out/)
+# repair splits the corpus did not adjust for (split_check.py): divide that day's move by the split ratio
+for _, u in pd.read_parquet(f"{WORK}/unadjusted_splits.parquet").query("date >= '2026-04-22'").iterrows():   # Norgate data before the seam is adjusted
+    if u.sym in ret.columns and u.date in ret.index and pd.notna(ret.loc[u.date, u.sym]):
+        ret.loc[u.date, u.sym] = (1 + ret.loc[u.date, u.sym]) / u.ratio - 1
+big = ret.gt(3.0)
+# A daily gain above +300% is dropped only when the next close is back within 1.5x the close before the jump (a one-day
+# spike); sustained jumps (takeovers, trial results, AMC in Jan 2021) are kept. Every case in a held stock is listed
+# in universe_summary.
+nxt_ret = ret.shift(-1)
+dropped_300 = big & ((1 + ret) * (1 + nxt_ret)).le(1.5)
+ret = ret.mask(dropped_300)
 if CLIP: ret = ret.clip(-0.4, 0.4)
 spy = ret.pop("SPY"); close = close.drop(columns="SPY")
 days = close.index
@@ -134,7 +143,7 @@ for i, R in enumerate(rebal):
     U["start"], U["stop"] = R, nxt
     members.append(U)
     diag.append({"rebalance": str(R.date()), "traded_without_valid_raw_price": int(no_raw.sum()), "liquid_candidates": int(len(cand)), **drop,
-                 "names": int(len(U)), "issuers": int(U.cik.nunique()), "split_only_price_pct": round(float((U.px_src == "split_only").mean() * 100), 1),
+                 "names": int(len(U)), "issuers": int(U.cik.nunique()), "rebuilt_price_pct": round(float((U.px_src == "rebuilt").mean() * 100), 1),
                  **{f"{q}_median_coverage": round(float(U.coverage[U.q == q].median()), 2) for q in Q},
                  **{f"{q}_beta": round(float(U.beta[U.q == q].mean()), 2) for q in ("Q1", "Q5")},
                  **{f"{q}_lossmaking_pct": round(float((U.ebit[U.q == q] < 0).mean() * 100), 1) for q in ("Q1", "Q5")},
@@ -347,7 +356,7 @@ save("episode_hedges", eh, "Weak-minus-strong gap over each episode = sum of dai
      "estimation error in the betas. Path min/max = extremes of the running sum.")
 
 # weekly hedged series, betas re-estimated each month start on prior data; identical weeks for every hedge and the unhedged gap
-dl = {"Unhedged": D.LS.copy()}
+dl = {"Unhedged": D.LS.copy()}  # masked below to the days every hedge covers
 for hname, (cols, win) in HEDGES.items():
     out = pd.Series(np.nan, index=D.index)
     for _, ix in D.groupby(D.index.to_period("M")).groups.items():
@@ -355,7 +364,8 @@ for hname, (cols, win) in HEDGES.items():
         if bb is None: continue
         seg = D.loc[ix]; out.loc[ix] = seg.LS - seg[cols].fillna(0).values @ bb
     dl[hname] = out
-WH = pd.DataFrame({k: weekly(v) for k, v in dl.items()}).reindex(W.index)
+DL = pd.DataFrame(dl); DL = DL[DL.notna().all(axis=1)]          # identical daily observations for every series
+WH = pd.DataFrame({k: weekly(DL[k]) for k in DL.columns}).reindex(W.index)
 common = WH.notna().all(axis=1)
 WH = WH[common]
 rh = []
@@ -368,21 +378,26 @@ save("regime_hedged", {"rows": rh, "first_week": str(WH.index[0].date()), "weeks
      "all on the same weeks (those where every hedge is defined). Newey-West 4 lags.")
 
 # ---------------------------------------------------------------- 5. recent overlay (ICE OAS, pilot definitions)
-S = pd.DataFrame({k: wk_level(v) for k, v in {"hy": hy, "ig": ig, "ccc": ccc}.items()}).diff() * 100
-J = W.join(S, how="inner").join(WH[["Unhedged", "SPY + IWM, 1-year betas"]], how="inner").dropna(subset=["hy", "ig", "ccc"])
+def lvl_p(v):
+    v = v.dropna(); g = v.groupby(v.index.to_period("W-FRI")).last(); return g
+S = pd.DataFrame({k: lvl_p(v) for k, v in {"hy": hy, "ig": ig, "ccc": ccc}.items()}).diff() * 100   # indexed by calendar week
+Jw = W.join(WH[["Unhedged", "SPY + IWM, 1-year betas"]], how="left")
+Jw.index = Jw.index.to_period("W-FRI")
+J = Jw.join(S, how="inner").dropna(subset=["hy", "ig", "ccc"])
+J = J[J.index >= J.index[0]]
 J["pr"] = np.select([(J.hy >= 10) & (J.ig >= 3), (J.ccc >= 20) & (J.ig < 3), J.hy <= -10], ["Broad widening", "Narrow widening", "Tightening"], "Quiet")
+PR = ["Tightening", "Quiet", "Narrow widening", "Broad widening"]
 rec = []
-for g in ["Tightening", "Quiet", "Narrow widening", "Broad widening"]:
-    x = J[J.pr == g]
-    for q, lab in [("Q1", "Weakest fifth"), ("Q5", "Strongest fifth"), ("Unhedged", "Weak minus strong, unhedged"),
-                   ("SPY + IWM, 1-year betas", "Weak minus strong, SPY + IWM hedge"), ("weak", "Weak minus strong, beta and size neutral (rank slope)")]:
-        y = x[q].dropna()
-        if len(y) > 5:
-            b, se, _ = nw_ols(y.values * 100, [], lags=4)
-            rec.append({"regime": g, "series": lab, "avg_weekly_pct": round(float(b[0]), 3), "ci_low": round(float(b[0] - 1.96 * se[0]), 3),
-                        "ci_high": round(float(b[0] + 1.96 * se[0]), 3), "weeks": int(len(y))})
-save("recent_overlay", {"rows": rec, "first_week": str(J.index[0].date()), "last_week": str(J.index[-1].date())},
-     "Dec 2023 - Dec 2026 weeks with ICE BofA OAS (FRED), pilot regime definitions, long-window universe. CI: Newey-West 4 lags within the regime's weeks (approximate).")
+for q, lab in [("Q1", "Weakest fifth"), ("Q5", "Strongest fifth"), ("Unhedged", "Weak minus strong, unhedged"),
+               ("SPY + IWM, 1-year betas", "Weak minus strong, SPY + IWM hedge"), ("weak", "Weak minus strong, beta and size neutral (rank slope)")]:
+    d = J[[q, "pr"]].copy(); d[q] = d[q].fillna(0); d["miss"] = J[q].isna()   # keep calendar spacing; missing weeks get a dummy
+    X = [(d.pr == g).astype(float).values * (~d.miss).values for g in PR] + ([d.miss.astype(float).values] if d.miss.any() else [])
+    b, se, _ = nw_ols(d[q].values * 100, X, lags=4, const=False)
+    for j, g in enumerate(PR):
+        rec.append({"regime": g, "series": lab, "avg_weekly_pct": round(float(b[j]), 3), "ci_low": round(float(b[j] - 1.96 * se[j]), 3),
+                    "ci_high": round(float(b[j] + 1.96 * se[j]), 3), "weeks": int(((d.pr == g) & ~d.miss).sum())})
+save("recent_overlay", {"rows": rec, "first_week": str(J.index[0].end_time.date()), "last_week": str(J.index[-1].end_time.date()), "weeks": int(len(J))},
+     "Dec 2023 - Dec 2026 calendar weeks with ICE BofA OAS (FRED), pilot regime definitions, long-window universe. Regime means estimated jointly with regime dummies on the consecutive weekly series; Newey-West 4 lags.")
 
 # ---------------------------------------------------------------- 6. size split (pre-registered robustness)
 sub = []
@@ -402,10 +417,13 @@ save("size_split", sub, "Weakest-minus-strongest fifth re-sorted inside each siz
 # ---------------------------------------------------------------- 7. diagnostics
 held = {q: set(M.index[M.q == q]) for q in ("Q1", "Q5")}
 audit = []
-for (d0, s) in dropped_300.stack()[lambda x: x].index:
+for (d0, s) in big.stack()[lambda x: x].index:
     if s == "SPY": continue
     m_ = [U for U in members if U.start.iloc[0] < d0 <= U.stop.iloc[0] and s in U.index]
-    if m_: audit.append({"date": str(d0.date()), "sym": s, "fifth": m_[0].loc[s, "q"], "close_before": round(float(close[s].loc[:d0].iloc[-2]), 4), "close": round(float(close.loc[d0, s]), 4)})
+    if m_:
+        cs = close[s].dropna(); k = cs.index.get_loc(d0)
+        audit.append({"date": str(d0.date()), "sym": s, "fifth": m_[0].loc[s, "q"], "close_before": round(float(cs.iloc[k - 1]), 4), "close": round(float(cs.iloc[k]), 4),
+                      "close_next": round(float(cs.iloc[k + 1]), 4) if k + 1 < len(cs) else None, "dropped_as_spike": bool(dropped_300.loc[d0, s])})
 save("universe_summary", {"unique_securities": int(M.index.nunique()), "unique_issuers": int(M.cik.nunique()),
                           "unique_delisted_securities": int(sum("-" in x for x in M.index.unique())),
                           "unique_delisted_issuers": int(M[[("-" in x) for x in M.index]].cik.nunique()),
@@ -413,7 +431,7 @@ save("universe_summary", {"unique_securities": int(M.index.nunique()), "unique_i
                           "q1_lossmaking_pct": round(float((M.ebit[M.q == "Q1"] < 0).mean() * 100), 1),
                           "q1_beta_mean": round(float(M.beta[M.q == "Q1"].mean()), 2), "q5_beta_mean": round(float(M.beta[M.q == "Q5"].mean()), 2),
                           "stock_years_ebit_from_pretax_pct": round(float((M.ebit_src == "pretax").mean() * 100), 1),
-                          "dropped_over_300pct_in_held_names": audit},
+                          "over_300pct_days_in_held_names": audit},
      "Pooled across all yearly rebalances.")
 save("universe_diagnostics", diag, "Per-rebalance universe size and fifth characteristics.")
 
