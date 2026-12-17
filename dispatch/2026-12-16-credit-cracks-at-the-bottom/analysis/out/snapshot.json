@@ -908,6 +908,57 @@
    "profitable_hedged_clearly_negative": 0
   }
  ],
+ "full_period_widening_weeks": {
+  "all": {
+   "weeks": 824,
+   "first_week": "2011-03-04",
+   "unhedged": {
+    "hedge": "Unhedged",
+    "regime": "Widening",
+    "avg_weekly_pct": -0.719,
+    "ci_low": -1.155,
+    "ci_high": -0.283,
+    "weeks": 82
+   },
+   "spy_iwm_1y": {
+    "hedge": "SPY + IWM, 1-year betas",
+    "regime": "Widening",
+    "avg_weekly_pct": -0.267,
+    "ci_low": -0.662,
+    "ci_high": 0.128,
+    "weeks": 82
+   },
+   "hedged_range": [
+    -0.364,
+    -0.232
+   ]
+  },
+  "profitable": {
+   "weeks": 824,
+   "first_week": "2011-03-04",
+   "unhedged": {
+    "hedge": "Unhedged",
+    "regime": "Widening",
+    "avg_weekly_pct": -0.549,
+    "ci_low": -0.869,
+    "ci_high": -0.228,
+    "weeks": 82
+   },
+   "spy_iwm_1y": {
+    "hedge": "SPY + IWM, 1-year betas",
+    "regime": "Widening",
+    "avg_weekly_pct": -0.467,
+    "ci_low": -0.735,
+    "ci_high": -0.2,
+    "weeks": 82
+   },
+   "hedged_range": [
+    -0.517,
+    -0.442
+   ]
+  },
+  "widening_threshold_bp": 6.2
+ },
  "baa10y_weekly": [
   {
    "date": "2010-07-02",

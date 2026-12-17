@@ -111,8 +111,16 @@ for _, e in ep.iterrows():
                  "hedged_clearly_negative": int((a.ci_high < 0).sum()), "hedged_clearly_positive": int((a.ci_low > 0).sum()), "hedges": int(len(a)),
                  "profitable_hedged_gap_range_pts": [float(p.gap_pts.min()), float(p.gap_pts.max())],
                  "profitable_hedged_clearly_negative": int((p.ci_high < 0).sum())})
+full = {}
+for tag, fn in (("all", "regime_hedged"), ("profitable", "regime_hedged_profitable")):
+    rh = json.load(open(f"{RI}/{fn}.json"))["rows"]
+    w = [r for r in rh["rows"] if r["regime"] == "Widening"]
+    full[tag] = {"weeks": rh["weeks"], "first_week": rh["first_week"], "unhedged": next(r for r in w if r["hedge"] == "Unhedged"),
+                 "spy_iwm_1y": next(r for r in w if r["hedge"] == "SPY + IWM, 1-year betas"),
+                 "hedged_range": [min(r["avg_weekly_pct"] for r in w if r["hedge"] != "Unhedged"), max(r["avg_weekly_pct"] for r in w if r["hedge"] != "Unhedged")]}
+full["widening_threshold_bp"] = json.load(open(f"{RI}/regime_returns.json"))["rows"]["thresholds_bp"]["widening_at_or_above"]
 baa_m = weekly_last(S["BAA10Y"].loc["2010-07-01":last])
-json.dump({"spreads": spreads, "stocks": stocks, "history": hist,
+json.dump({"spreads": spreads, "stocks": stocks, "history": hist, "full_period_widening_weeks": full,
            "baa10y_weekly": [{"date": str(d.date()), "v": round(float(v), 2)} for d, v in baa_m.items()],
            "spread_changes_daily": [{"date": str(d.date()), **{k: round(float((S[k].loc[:d].iloc[-1] - S[k].loc[:YE].iloc[-1]) * 100), 1) for k in ("CCC", "HY", "IG")}}
                                     for d in S["HY"].loc["2026-01-01":last].index]},
