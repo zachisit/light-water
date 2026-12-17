@@ -19,6 +19,7 @@ MR = os.environ.get("MR_DATA", os.path.expanduser("~/Desktop/github/light-water-
 JW = os.environ.get("JUNK_WORK", os.path.expanduser("~/Desktop/github/light-water-research-data/whats-left-after-beta"))
 OUT = f"{HERE}/out"; os.makedirs(OUT, exist_ok=True)
 YE, LOW = "2025-12-31", "2026-08-28"
+END, PANEL_END = pd.Timestamp("2026-12-15"), pd.Timestamp("2026-12-14")   # pinned: this note is dated to these closes
 
 
 def fred(i):
@@ -26,9 +27,17 @@ def fred(i):
     return pd.to_numeric(d, errors="coerce").dropna()
 
 
-S = {k: fred(i) for k, i in [("CCC", "BAMLH0A3HYC"), ("B", "BAMLH0A2HYB"), ("BB", "BAMLH0A1HYBB"), ("HY", "BAMLH0A0HYM2"),
+S0 = {k: fred(i) for k, i in [("CCC", "BAMLH0A3HYC"), ("B", "BAMLH0A2HYB"), ("BB", "BAMLH0A1HYBB"), ("HY", "BAMLH0A0HYM2"),
                               ("IG", "BAMLC0A0CM"), ("BAA10Y", "BAA10Y"), ("T10", "DGS10")]}
-last = min(s.index[-1] for s in S.values())
+assert all(s.index[-1] >= END for s in S0.values()), "FRED data ends before the pinned date"
+S = {k: s.loc[:END] for k, s in S0.items()}
+last = END
+
+
+def weekly_last(s):
+    """Friday weeks, each labelled by its last actual observation (so an unfinished week is not dated in the future)."""
+    g = s.groupby(s.index.to_period("W-FRI"))
+    out = g.last(); out.index = pd.DatetimeIndex(g.apply(lambda x: x.index[-1]).values); return out
 spreads = {}
 for k, s in S.items():
     s = s.loc[:last]; y26 = s.loc["2026"]; win = s.loc["2023-12-18":]
@@ -45,11 +54,12 @@ spreads["BAA10Y"]["episode_peaks"] = {k: {"peak": round(float(b.loc[a:z].max()),
                                       for k, (a, z) in {"2015-16": ("2015-01-01", "2016-12-31"), "2018-19": ("2018-09-01", "2019-03-31"),
                                                         "2020": ("2020-01-01", "2020-12-31"), "2022": ("2022-01-01", "2022-12-31")}.items()}
 ccc = S["CCC"].loc[LOW:last]
-spreads["CCC"]["weekly_since_aug28"] = {str(d.date()): round(float(v), 2) for d, v in ccc.resample("W-FRI").last().items()}
+spreads["CCC"]["weekly_since_aug28"] = {str(d.date()): round(float(v), 2) for d, v in weekly_last(ccc).items()}
 
 # ---------------------------------------------------------------- stocks: June 2026 fifths since 28 Aug
 m = pd.read_csv(f"{RI}/members_2026.csv", index_col=0)
-close = pd.read_parquet(f"{JW}/close.parquet", columns=list(m.index) + ["SPY"]).astype(float)
+close = pd.read_parquet(f"{JW}/close.parquet", columns=list(m.index) + ["SPY"]).astype(float).loc[:PANEL_END]
+assert close.index[-1] == PANEL_END, "price panel does not end on the pinned date"
 r = close.pct_change(fill_method=None)
 for _, u in pd.read_parquet(f"{JW}/unadjusted_splits.parquet").query("date >= '2026-04-22'").iterrows():
     if u.sym in r.columns and u.date in r.index and pd.notna(r.loc[u.date, u.sym]):
@@ -67,7 +77,7 @@ for e in ("SPY", "IWM"):
     tb = pq.read_table(os.path.expanduser(f"~/Desktop/github/july-backtester/parquet_data/data/{e}.parquet"), columns=["Datetime", "Close"])
     c = pd.Series(tb.column("Close").to_numpy(), index=pd.DatetimeIndex(tb.column("Datetime").to_pandas()).tz_convert(None).normalize())
     c = c[~c.index.duplicated(keep="last")].sort_index()
-    er = c.pct_change().loc["2026-08-29":]
+    er = c.loc[:PANEL_END].pct_change().loc["2026-08-29":]
     er.loc[pd.Timestamp("2026-12-15")] = g["2026-12-15"][e] / g["2026-12-14"][e] - 1
     daily[e] = er
 path = (1 + daily.fillna(0)).cumprod() * 100
@@ -78,10 +88,13 @@ stocks = {"from": LOW, "to": str(path.index[-1].date()),
           "path": [{"date": str(d.date()), **{k: round(float(v), 2) for k, v in row.items()}} for d, row in path.iterrows()]}
 diag = json.load(open(f"{RI}/universe_diagnostics.json"))["rows"][-1]
 stocks["june2026"] = {k: diag[k] for k in ("names", "Q1_beta", "Q5_beta", "Q1_lossmaking_pct", "Q5_lossmaking_pct",
-                                           "Q1_median_coverage", "Q5_median_coverage")}
+                                           "Q1_median_coverage", "Q5_median_coverage", "ebit_from_pretax_pct")}
 eh = pd.DataFrame(json.load(open(f"{RI}/episode_hedges.json"))["rows"])
 h26 = eh[eh.episode.str.startswith("2026")]
 stocks["hedged_2026_to_dec14"] = h26[["hedge", "gap_pts", "ci_low", "ci_high", "betas"]].to_dict("records")
+un = eh[(eh.episode.str.startswith("2026")) & (eh.hedge == "Unhedged")].iloc[0]
+stocks["unhedged_daily_sum_2026_to_dec14_pts"] = float(un.gap_pts)
+stocks["hedge_windows"] = h26[["hedge", "beta_days"]].to_dict("records")
 
 # ---------------------------------------------------------------- history: the study's episodes
 ep = pd.DataFrame(json.load(open(f"{RI}/episodes.json"))["rows"])
@@ -95,7 +108,7 @@ for _, e in ep.iterrows():
                  "hedged_clearly_negative": int((a.ci_high < 0).sum()), "hedged_clearly_positive": int((a.ci_low > 0).sum()), "hedges": int(len(a)),
                  "profitable_hedged_gap_range_pts": [float(p.gap_pts.min()), float(p.gap_pts.max())],
                  "profitable_hedged_clearly_negative": int((p.ci_high < 0).sum())})
-baa_m = S["BAA10Y"].loc["2010-07-01":last].resample("W-FRI").last()
+baa_m = weekly_last(S["BAA10Y"].loc["2010-07-01":last])
 json.dump({"spreads": spreads, "stocks": stocks, "history": hist,
            "baa10y_weekly": [{"date": str(d.date()), "v": round(float(v), 2)} for d, v in baa_m.items()],
            "spread_changes_daily": [{"date": str(d.date()), **{k: round(float((S[k].loc[:d].iloc[-1] - S[k].loc[:YE].iloc[-1]) * 100), 1) for k in ("CCC", "HY", "IG")}}
