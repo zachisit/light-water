@@ -48,6 +48,9 @@ for k, s in S.items():
                   "low_2026": round(float(y26.min()), 2), "low_2026_date": str(y26.idxmin().date()),
                   "high_2026": round(float(y26.max()), 2), "high_2026_date": str(y26.idxmax().date()),
                   "high_since_dec2023": round(float(win.max()), 2), "high_since_dec2023_date": str(win.idxmax().date())}
+ccc_low = spreads["CCC"]["low_2026_date"]
+for k in ("HY", "BB", "IG"):   # what the rest of the market did while CCC rose from its January low to 28 Aug
+    spreads[k]["change_ccc_low_to_aug28_bp"] = round((S[k].loc[:LOW].iloc[-1] - S[k].loc[:ccc_low].iloc[-1]) * 100)
 b = S["BAA10Y"].loc["2010":last]
 spreads["BAA10Y"]["pct_of_days_since_2010_at_or_below"] = round(float((b <= b.iloc[-1]).mean() * 100), 1)
 spreads["BAA10Y"]["episode_peaks"] = {k: {"peak": round(float(b.loc[a:z].max()), 2), "date": str(b.loc[a:z].idxmax().date())}

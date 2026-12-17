@@ -59,7 +59,8 @@
    "high_2026": 2.41,
    "high_2026_date": "2026-12-15",
    "high_since_dec2023": 3.06,
-   "high_since_dec2023_date": "2025-04-07"
+   "high_since_dec2023_date": "2025-04-07",
+   "change_ccc_low_to_aug28_bp": -15
   },
   "HY": {
    "last_date": "2026-12-15",
@@ -73,7 +74,8 @@
    "high_2026": 3.91,
    "high_2026_date": "2026-12-15",
    "high_since_dec2023": 4.61,
-   "high_since_dec2023_date": "2025-04-07"
+   "high_since_dec2023_date": "2025-04-07",
+   "change_ccc_low_to_aug28_bp": -12
   },
   "IG": {
    "last_date": "2026-12-15",
@@ -87,7 +89,8 @@
    "high_2026": 1.03,
    "high_2026_date": "2026-12-15",
    "high_since_dec2023": 1.21,
-   "high_since_dec2023_date": "2025-04-09"
+   "high_since_dec2023_date": "2025-04-09",
+   "change_ccc_low_to_aug28_bp": 6
   },
   "BAA10Y": {
    "last_date": "2026-12-15",
