@@ -26,7 +26,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="July Backtester v1.19 - correct metrics, clean data. Light Water Capital.">
   <meta property="article:published_time" content="2026-12-22">
-  <meta property="article:author" content="Zach Smith">
+  <meta property="article:author" content="Light Water Capital">
   <meta property="article:section" content="Engineering">
   <meta property="article:tag" content="Open Source">
   <meta property="article:tag" content="Python">
@@ -47,9 +47,9 @@
     "datePublished": "2026-12-22",
     "dateModified": "2026-12-22",
     "author": {
-      "@type": "Person",
-      "name": "Zach Smith",
-      "url": "https://github.com/zachisit"
+      "@type": "Organization",
+      "name": "Light Water Capital",
+      "url": "https://lightwaterdispatch.com"
     },
     "publisher": {
       "@type": "Organization",
@@ -144,11 +144,11 @@
         <!-- BYLINE -->
         <div class="byline">
           <div class="byline-avatar" aria-hidden="true">
-            <img src="../../assets/zach-smith-avatar.jpg" alt="Zach Smith" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+            <span class="byline-avatar-initials">LW</span>
           </div>
           <div class="byline-text">
-            <div class="byline-name">Zach Smith</div>
-            <div class="byline-role">Engineering, Light Water Capital</div>
+            <div class="byline-name">Light Water Capital</div>
+            <div class="byline-role">Engineering</div>
           </div>
         </div>
       </div>
@@ -217,11 +217,11 @@
           </tbody>
         </table>
 
-        <p><strong><a href="https://github.com/Aditya060806" target="_blank" rel="noopener noreferrer">Aditya Pandey</a></strong>, Quantitative Developer Intern, wrote the SPY comparison fix (<a href="https://github.com/zachisit/july-backtester/pull/563" target="_blank" rel="noopener noreferrer">#563</a>), the API key masking (<a href="https://github.com/zachisit/july-backtester/pull/621" target="_blank" rel="noopener noreferrer">#621</a>) and the fix that gives each strategy call its own data (<a href="https://github.com/zachisit/july-backtester/pull/614" target="_blank" rel="noopener noreferrer">#614</a>), a problem Aditya had found while reviewing another change. Aditya&rsquo;s reviews break the code on purpose to see whether the tests notice: on the screener portfolio engine, all 39 of the deliberate faults that should have failed a test did. Aditya also opened 24 issues before the release, most of them now scheduled for the next two versions.</p>
+        <p><strong><a href="https://www.linkedin.com/in/aditya-pandey-p1002/" target="_blank" rel="noopener noreferrer">Aditya Pandey</a></strong> (<a href="https://github.com/Aditya060806" target="_blank" rel="noopener noreferrer">@Aditya060806</a>), Quantitative Developer Intern, wrote the SPY comparison fix (<a href="https://github.com/zachisit/july-backtester/pull/563" target="_blank" rel="noopener noreferrer">#563</a>), the API key masking (<a href="https://github.com/zachisit/july-backtester/pull/621" target="_blank" rel="noopener noreferrer">#621</a>) and the fix that gives each strategy call its own data (<a href="https://github.com/zachisit/july-backtester/pull/614" target="_blank" rel="noopener noreferrer">#614</a>), a problem Aditya had found while reviewing another change. Aditya&rsquo;s reviews break the code on purpose to see whether the tests notice: on the screener portfolio engine, all 39 of the deliberate faults that should have failed a test did. Aditya also opened 24 issues before the release, most of them now scheduled for the next two versions.</p>
 
-        <p><strong><a href="https://github.com/elajeff" target="_blank" rel="noopener noreferrer">Nikolaos Sofronas</a></strong>, Quantitative Developer Intern, took the sensitivity sweep (<a href="https://github.com/zachisit/july-backtester/pull/580" target="_blank" rel="noopener noreferrer">#580</a>) and Parquet lookup (<a href="https://github.com/zachisit/july-backtester/pull/581" target="_blank" rel="noopener noreferrer">#581</a>) fixes from the contributors&rsquo; first drafts to merge, working through the review findings on both and adding tests. In reviewing the API key fix, Nikolaos found two modules that could still print the key when used on their own, and sent it back. Once that was fixed, Nikolaos tested 189 combinations of request, logging setup and server response, and the key appeared in none of them. Nikolaos also has the most work lined up for the next release: nine pull requests are already open for v1.20, including fixes for price files stored newest-first, market impact on partial exits and the initial risk recorded on equity shorts, and two speed improvements.</p>
+        <p><strong><a href="https://www.linkedin.com/in/nikolaos-sofronas-b08464408/" target="_blank" rel="noopener noreferrer">Nikolaos Sofronas</a></strong> (<a href="https://github.com/elajeff" target="_blank" rel="noopener noreferrer">@elajeff</a>), Quantitative Developer Intern, took the sensitivity sweep (<a href="https://github.com/zachisit/july-backtester/pull/580" target="_blank" rel="noopener noreferrer">#580</a>) and Parquet lookup (<a href="https://github.com/zachisit/july-backtester/pull/581" target="_blank" rel="noopener noreferrer">#581</a>) fixes from the contributors&rsquo; first drafts to merge, working through the review findings on both and adding tests. In reviewing the API key fix, Nikolaos found two modules that could still print the key when used on their own, and sent it back. Once that was fixed, Nikolaos tested 189 combinations of request, logging setup and server response, and the key appeared in none of them. Nikolaos also has the most work lined up for the next release: nine pull requests are already open for v1.20, including fixes for price files stored newest-first, market impact on partial exits and the initial risk recorded on equity shorts, and two speed improvements.</p>
 
-        <p><strong><a href="https://github.com/Ujjansh05" target="_blank" rel="noopener noreferrer">Ujjansh Sundram</a></strong>, Open Source Maintainer, found and fixed the missing last day in CSV and Parquet data (<a href="https://github.com/zachisit/july-backtester/pull/562" target="_blank" rel="noopener noreferrer">#562</a>), then reported the same problem in Polygon futures and fixed that too (<a href="https://github.com/zachisit/july-backtester/pull/575" target="_blank" rel="noopener noreferrer">#575</a>). As second reviewer on five pull requests, Ujjansh checked the new Sortino against an independent calculation on 2,000 randomized cases, and the new sensitivity sweep on all seven bar sizes.</p>
+        <p><strong><a href="https://www.linkedin.com/in/ujjansh-sundram-b69b08288/" target="_blank" rel="noopener noreferrer">Ujjansh Sundram</a></strong> (<a href="https://github.com/Ujjansh05" target="_blank" rel="noopener noreferrer">@Ujjansh05</a>), Open Source Maintainer, found and fixed the missing last day in CSV and Parquet data (<a href="https://github.com/zachisit/july-backtester/pull/562" target="_blank" rel="noopener noreferrer">#562</a>), then reported the same problem in Polygon futures and fixed that too (<a href="https://github.com/zachisit/july-backtester/pull/575" target="_blank" rel="noopener noreferrer">#575</a>). As second reviewer on five pull requests, Ujjansh checked the new Sortino against an independent calculation on 2,000 randomized cases, and the new sensitivity sweep on all seven bar sizes.</p>
 
         <h3>Open-Source Contributors</h3>
 
@@ -263,15 +263,15 @@
     <div class="author-card-wrap">
       <div class="author-card" role="complementary" aria-label="About the author">
         <div class="author-card-avatar" aria-hidden="true">
-          <img src="../../assets/zach-smith-avatar.jpg" alt="Zach Smith" style="width:100%;height:100%;object-fit:cover;">
+          <span class="author-card-avatar-initials">LW</span>
         </div>
         <div class="author-card-body">
-          <span class="author-card-label">About the author</span>
-          <div class="author-card-name">Zach Smith</div>
-          <div class="author-card-title">Engineering, Light Water Capital</div>
-          <p class="author-card-bio">Zach builds quantitative research infrastructure at Light Water. He created July Backtester to solve internal research needs and open-sourced it to lower barriers for the quantitative trading community. He's passionate about making professional-grade trading tools accessible.</p>
-          <a href="https://github.com/zachisit" target="_blank" rel="noopener noreferrer" class="author-card-linkedin" aria-label="View Zach Smith on GitHub">
-            GitHub
+          <span class="author-card-label">About the firm</span>
+          <div class="author-card-name">Light Water Capital</div>
+          <div class="author-card-title">Private Capital Management</div>
+          <p class="author-card-bio">Light Water Capital is a private investment firm and family office. We manage capital for a select number of clients - carefully, deliberately, and with a long horizon.</p>
+          <a href="https://www.linkedin.com/company/light-water" target="_blank" rel="noopener noreferrer" class="author-card-linkedin" aria-label="View Light Water Capital on LinkedIn">
+            LinkedIn
             <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
               <path d="M1 4h10M7.5 1l3 3-3 3" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
